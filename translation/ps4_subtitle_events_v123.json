@@ -1,0 +1,615 @@
+{
+ "/dqh1/": [
+  {
+   "ps4": 151,
+   "text": "So this is a monster medal, is it?",
+   "movie": 10,
+   "file": "mv010",
+   "ps4_time": [
+    2050,
+    2200
+   ],
+   "after": 149,
+   "start": 2030,
+   "end": 2200,
+   "flag": 1,
+   "times": [],
+   "hero": [
+    [
+     149,
+     0
+    ]
+   ]
+  },
+  {
+   "ps4": 195,
+   "text": "Indeed yes.",
+   "movie": 8,
+   "file": "mv008",
+   "ps4_time": [
+    320,
+    390
+   ],
+   "after": 192,
+   "start": 322,
+   "end": 390,
+   "flag": 255,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 214,
+   "text": "Right!",
+   "movie": 8,
+   "file": "mv008",
+   "ps4_time": [
+    3590,
+    3660
+   ],
+   "after": 210,
+   "start": 3592,
+   "end": 3660,
+   "flag": 255,
+   "times": [
+    [
+     210,
+     3400,
+     3590
+    ]
+   ],
+   "hero": []
+  },
+  {
+   "ps4": 234,
+   "text": "Full steam ahead!",
+   "movie": 8,
+   "file": "mv008",
+   "ps4_time": [
+    9160,
+    9270
+   ],
+   "after": 229,
+   "start": 9160,
+   "end": 9270,
+   "flag": 255,
+   "times": [
+    [
+     229,
+     9010,
+     9150
+    ]
+   ],
+   "hero": []
+  },
+  {
+   "ps4": 268,
+   "text": "B-But, wait!",
+   "movie": 11,
+   "file": "mv011",
+   "ps4_time": [
+    11010,
+    11120
+   ],
+   "after": 262,
+   "start": 11010,
+   "end": 11120,
+   "flag": 255,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 316,
+   "text": "I do.",
+   "movie": 13,
+   "file": "mv013",
+   "ps4_time": [
+    2445,
+    2500
+   ],
+   "after": 309,
+   "start": 2446,
+   "end": 2500,
+   "flag": 255,
+   "times": [
+    [
+     309,
+     2315,
+     2444
+    ],
+    [
+     310,
+     2502,
+     2590
+    ]
+   ],
+   "hero": []
+  },
+  {
+   "ps4": 910,
+   "text": "Thank you.",
+   "movie": 24,
+   "file": "mv024",
+   "ps4_time": [
+    22930,
+    23015
+   ],
+   "after": 902,
+   "start": 22930,
+   "end": 23015,
+   "flag": 1,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 917,
+   "text": "Let it go, lad. It's already too late...",
+   "movie": 25,
+   "file": "mv025",
+   "ps4_time": [
+    3520,
+    3690
+   ],
+   "before": 909,
+   "start": 3520,
+   "end": 3690,
+   "flag": 0,
+   "times": [],
+   "hero": [
+    [
+     909,
+     1
+    ]
+   ]
+  },
+  {
+   "ps4": 962,
+   "text": "She is true hero blessed with mighty powers indeed!",
+   "movie": 26,
+   "file": "mv026",
+   "ps4_time": [
+    7420,
+    7590
+   ],
+   "after": 952,
+   "start": 7420,
+   "end": 7560,
+   "flag": 1,
+   "times": [],
+   "hero": [
+    [
+     952,
+     0
+    ]
+   ]
+  },
+  {
+   "ps4": 964,
+   "text": "Hmmm... Is she now, I wonder?",
+   "movie": 26,
+   "file": "mv026",
+   "ps4_time": [
+    7610,
+    7790
+   ],
+   "after": 953,
+   "start": 7570,
+   "end": 7770,
+   "flag": 1,
+   "times": [],
+   "hero": [
+    [
+     953,
+     0
+    ]
+   ]
+  },
+  {
+   "ps4": 988,
+   "text": "We must wait for him here, my dear.",
+   "movie": 27,
+   "file": "mv027",
+   "ps4_time": [
+    1530,
+    1700
+   ],
+   "before": 977,
+   "start": 1530,
+   "end": 1690,
+   "flag": 0,
+   "times": [],
+   "hero": [
+    [
+     977,
+     1
+    ]
+   ]
+  },
+  {
+   "ps4": 1323,
+   "text": "Oh, yes...",
+   "movie": 32,
+   "file": "mv032",
+   "ps4_time": [
+    11640,
+    11800
+   ],
+   "after": 1310,
+   "start": 11600,
+   "end": 11710,
+   "flag": 255,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 1363,
+   "text": "Here goes nothing!",
+   "movie": 34,
+   "file": "mv034",
+   "ps4_time": [
+    340,
+    410
+   ],
+   "before": 1350,
+   "start": 340,
+   "end": 410,
+   "flag": 255,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 1675,
+   "text": "Healix has shown us the way.",
+   "movie": 41,
+   "file": "mv041",
+   "ps4_time": [
+    16320,
+    16420
+   ],
+   "before": 1661,
+   "start": 16280,
+   "end": 16400,
+   "flag": 255,
+   "times": [
+    [
+     1661,
+     16410,
+     16520
+    ]
+   ],
+   "hero": []
+  },
+  {
+   "ps4": 769,
+   "text": "So if we go there, we might be able to save Yggdrasil,",
+   "movie": 22,
+   "file": "mv022",
+   "ps4_time": [
+    10100,
+    10290
+   ],
+   "after": 762,
+   "start": 10080,
+   "end": 10160,
+   "flag": 1,
+   "times": [],
+   "hero": [
+    [
+     762,
+     0
+    ]
+   ],
+   "variant": true
+  },
+  {
+   "ps4": 827,
+   "text": "The ‘true’ power...?",
+   "movie": 24,
+   "file": "mv024",
+   "ps4_time": [
+    6880,
+    7070
+   ],
+   "after": 820,
+   "start": 6850,
+   "end": 7060,
+   "flag": 1,
+   "times": [],
+   "hero": [
+    [
+     820,
+     0
+    ]
+   ],
+   "variant": true
+  }
+ ],
+ "/dqh2/": [
+  {
+   "ps4": 58,
+   "text": "Me\\eFH",
+   "movie": 2,
+   "file": "EV01",
+   "ps4_time": [
+    11606,
+    11656
+   ],
+   "after": 57,
+   "start": 11606,
+   "end": 11656,
+   "flag": 0,
+   "times": [
+    [
+     57,
+     11429,
+     11602
+    ]
+   ],
+   "hero": []
+  },
+  {
+   "ps4": 69,
+   "text": "Here.",
+   "movie": 2,
+   "file": "EV01",
+   "ps4_time": [
+    13864,
+    13897
+   ],
+   "after": 67,
+   "start": 13864,
+   "end": 13897,
+   "flag": 0,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 129,
+   "text": "Me\\eFH",
+   "movie": 2,
+   "file": "EV01W",
+   "ps4_time": [
+    11457,
+    11503
+   ],
+   "after": 126,
+   "start": 11457,
+   "end": 11503,
+   "flag": 1,
+   "times": [
+    [
+     126,
+     11278,
+     11452
+    ]
+   ],
+   "hero": []
+  },
+  {
+   "ps4": 140,
+   "text": "Here.",
+   "movie": 2,
+   "file": "EV01W",
+   "ps4_time": [
+    13713,
+    13770
+   ],
+   "after": 136,
+   "start": 13713,
+   "end": 13770,
+   "flag": 1,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 154,
+   "text": "Let's\\eFG",
+   "movie": 4,
+   "file": "EV02",
+   "ps4_time": [
+    1464,
+    1499
+   ],
+   "after": 149,
+   "start": 1464,
+   "end": 1499,
+   "flag": 255,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 156,
+   "text": "Here you go.",
+   "movie": 4,
+   "file": "EV02",
+   "ps4_time": [
+    2054,
+    2109
+   ],
+   "after": 150,
+   "start": 2054,
+   "end": 2109,
+   "flag": 255,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 188,
+   "text": "Come on\\eFG",
+   "movie": 6,
+   "file": "EV04",
+   "ps4_time": [
+    300,
+    380
+   ],
+   "after": 181,
+   "start": 302,
+   "end": 380,
+   "flag": 255,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 291,
+   "text": "Shut up\\eFG",
+   "movie": 7,
+   "file": "EV05",
+   "ps4_time": [
+    12558,
+    12594
+   ],
+   "after": 283,
+   "start": 12558,
+   "end": 12594,
+   "flag": 255,
+   "times": [
+    [
+     283,
+     12410,
+     12553
+    ],
+    [
+     284,
+     12599,
+     12736
+    ]
+   ],
+   "hero": []
+  },
+  {
+   "ps4": 855,
+   "text": "EEEEEEP\\eFG",
+   "movie": 19,
+   "file": "EV16",
+   "ps4_time": [
+    909,
+    1004
+   ],
+   "after": 845,
+   "start": 909,
+   "end": 1004,
+   "flag": 255,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 1203,
+   "text": "We are\\eFG",
+   "movie": 26,
+   "file": "EV24",
+   "ps4_time": [
+    9256,
+    9276
+   ],
+   "after": 1188,
+   "start": 9256,
+   "end": 9276,
+   "flag": 255,
+   "times": [
+    [
+     1188,
+     9143,
+     9251
+    ]
+   ],
+   "hero": []
+  },
+  {
+   "ps4": 1214,
+   "text": "Agreed.",
+   "movie": 26,
+   "file": "EV24",
+   "ps4_time": [
+    10510,
+    10540
+   ],
+   "after": 1198,
+   "start": 10510,
+   "end": 10540,
+   "flag": 255,
+   "times": [
+    [
+     1198,
+     10358,
+     10506
+    ]
+   ],
+   "hero": []
+  },
+  {
+   "ps4": 1321,
+   "text": "What\\eFG\\eFH",
+   "movie": 31,
+   "file": "EV30",
+   "ps4_time": [
+    4292,
+    4363
+   ],
+   "after": 1299,
+   "start": 4294,
+   "end": 4363,
+   "flag": 255,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 1456,
+   "text": "What\\eFG\\eFH",
+   "movie": 32,
+   "file": "EV31",
+   "ps4_time": [
+    17149,
+    17197
+   ],
+   "after": 1432,
+   "start": 17151,
+   "end": 17195,
+   "flag": 255,
+   "times": [],
+   "hero": []
+  },
+  {
+   "ps4": 1462,
+   "text": "Yes.",
+   "movie": 33,
+   "file": "EV33",
+   "ps4_time": [
+    650,
+    680
+   ],
+   "after": 1436,
+   "start": 650,
+   "end": 680,
+   "flag": 255,
+   "times": [
+    [
+     1436,
+     599,
+     645
+    ]
+   ],
+   "hero": []
+  },
+  {
+   "ps4": 1912,
+   "text": "And I'll help\\eFG",
+   "movie": 43,
+   "file": "EV40",
+   "ps4_time": [
+    15753,
+    15775
+   ],
+   "after": 1884,
+   "start": 15683,
+   "end": 15728,
+   "flag": 255,
+   "times": [
+    [
+     1885,
+     15730,
+     15775
+    ]
+   ],
+   "hero": []
+  }
+ ]
+}

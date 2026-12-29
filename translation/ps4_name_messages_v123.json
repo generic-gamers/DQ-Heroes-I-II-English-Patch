@@ -1,0 +1,1171 @@
+{
+"TT-03544": [
+"Congratulations! That's \\eC9\\eG1\\eR \\eC9\\eI1B0\\eR defeated, and \\eC9\\eG2\\eR \\eE502medal\\eE600medals\\eE700 to collect!",
+{}
+],
+"TT-03596": [
+"Let's see now... \\eE501\\eI870\\eE600\\eG1 \\eI170\\eE700, eh? Shall we say...\\eC9\\eG2 gold \\eE502coin\\eE600coins\\eE700\\eR? Any good to you?",
+{}
+],
+"TT-03638": [
+"\\eF4\\eI000 receives \\eC9\\eG0 \\eE500\\eI070\\eE600\\eI170\\eE700\\eR!",
+{}
+],
+"TT-03642": [
+"\\eF4\\eI000 receives \\eC9\\eG0 \\eMK\\eE500\\eI070\\eE600\\eI170\\eE700\\eR!",
+{}
+],
+"TT-03649": [
+"You've been sent a parcel containing \\eC9\\eG0 \\eMK\\eE500\\eI070\\eE600\\eI170\\eE700\\eR!",
+{}
+],
+"TT-03732": [
+"\\eF4\\eI000 receives \\eE500\\eI870\\eE600\\eG0 \\eI170\\eE700!",
+{}
+],
+"TT-03771": [
+"\\eE501\\eI870\\eE600\\eG1 \\eI170\\eE700, eh? I'll give you \\eCA\\eE502one gold coin\\eE600\\eG2 gold coins\\eE700\\eR. Deal?",
+{}
+],
+"TT-18954": [
+"\\eE5R1\\eF4\\eI8M1\\eE601\\eGR1 \\eI1M1\\eE701, eh? I'll give you \\eE5O1one gold coin\\eE601%d gold coins\\eE701. Deal?",
+{}
+],
+"TT-18967": [
+"Reckon I can get \\eE5R1\\eI8F1\\eE601\\eGR1 \\eI1F1\\eE701 out o' \\eEHA1these\\eEI01this\\eEJ01 for ya. It'll cost you \\eE5O1one gold coin\\eE601%d gold coins\\eE701. Deal?",
+{
+"A1": 0,
+"F1": 1
+}
+],
+"TT-18995": [
+"\\eE5R1\\eF4\\eI8C1\\eE601\\eGR1 \\eI1C1\\eE701, eh? That will be \\eE5O1one gold coin\\eE601%d gold coins\\eE701. Does that sound reasonable?",
+{}
+],
+"TT-19010": [
+"\\eE5R1\\eF4\\eI8M1\\eE601\\eGR1 \\eI1M1\\eE701? I'll buy \\eE5R1it\\eE601them\\eE701 off you for \\eE5O1one gold coin\\eE601%d gold coins\\eE701. Does that sound acceptable?",
+{}
+],
+"TT-19025": [
+"Congratulations! You've been awarded the '\\eI0K1' accolade, and a bonus of \\eE5P0one mini medal\\eE601%w mini medals\\eE701!",
+{}
+],
+"TT-19074": [
+"Grinding \\eEHE1those\\eEI01that\\eEJ01 down will get you \\eE5R1\\eI8F1\\eE601\\eGR1 \\eI1F1\\eE701. Does that sound good to you, duckie?",
+{}
+],
+"TT-19249": [
+"Hm? \\eE861An\\eE961A\\eEA61 %s? But \\eF4\\eI041 already treads the path of that particular profession, my child.",
+{
+"41": 0,
+"61": 1,
+"%s0": 1
+},
+"%s%s"
+],
+"TT-19548": [
+"\\eE5R1\\eF4\\eI8E1\\eE601\\eGR1 \\eI1E1\\eE701? I'll take \\eE5R1\\eEHE1them\\eEI01it\\eEJ01\\eE601them\\eE701 off you for \\eE5O1one gold coin\\eE601%d gold coins\\eE701. Sound alright, love?",
+{}
+],
+"TT-19555": [
+"Grinding \\eE5R1\\eI8E1\\eE601\\eGR1 \\eI1E1\\eE701 down will get you \\eE5R2\\eI8F1\\eE602\\eGR2 \\eI1F1\\eE702. Does that sound good to you, duckie?",
+{}
+],
+"TT-20103": [
+"Received the \\eI0D0 costume for \\eF4\\eI041.",
+{
+"D0": 1,
+"41": 0
+}
+],
+"TT-21820": [
+"\\eF4\\eI041 is frozen!",
+{
+"41": 16
+}
+],
+"TT-21821": [
+"\\eF4\\eI041 is poisoned!",
+{
+"41": 16
+}
+],
+"TT-21826": [
+"\\eF4\\eI041 divides!",
+{
+"41": 16
+}
+],
+"TT-21831": [
+"\\eF4\\eI041 falls asleep!",
+{
+"41": 16
+}
+],
+"TT-21832": [
+"\\eF4\\eI041 is bedazzled!",
+{
+"41": 16
+}
+],
+"TT-21834": [
+"\\eF4\\eI041 can't stop dancing!",
+{
+"41": 16
+}
+],
+"TT-21835": [
+"\\eF4\\eI041 can't move!",
+{
+"41": 16
+}
+],
+"TT-21838": [
+"\\eF4\\eI041 clones \\eE041himself\\eE341herself\\eE441!",
+{
+"41": 16
+}
+],
+"TT-23224": [
+"\\eF4\\eI041 tries to read the sign... But \\eEK00he\\eEL00she\\eEM00's standing on the wrong side of it, and can't see what it says!",
+{
+"41": 16
+}
+],
+"TT-23744": [
+"\\eF4\\eI041 examines the chest...but it's empty...",
+{
+"41": 16
+}
+],
+"TT-24107": [
+"There's a message written on the sign...but the writing is so worn and weathered that \\eF4\\eI041 can't read what it says.",
+{
+"41": 16
+}
+],
+"TT-24503": [
+"\\eF4\\eI041 is now attuned to this Zoomstone!",
+{
+"41": 16
+}
+],
+"TT-02644": [
+"You picked up \\eI8B0 medal!",
+{}
+],
+"TT-02661": [
+"\\eF4\\eI000 acquires  \\eI670!",
+{}
+],
+"TT-02662": [
+"\\eF4\\eI000 acquires \\eI670 weapon!",
+{}
+],
+"TT-02671": [
+"Failed to properly protect \\eI640!",
+{}
+],
+"TT-02875": [
+"\\eF4\\eI000 pores over \\eI670!",
+{}
+],
+"TT-03161": [
+"\\eF4\\eI6B0 has summoned a swarm of monsters!",
+{}
+],
+"TT-03171": [
+"A group of monsters led by \\eI8B0 has appeared!",
+{}
+],
+"TT-03172": [
+"A group of monsters led by \\eI8B0 has appeared!",
+{}
+],
+"TT-03175": [
+"\\eF4\\eI640 has opened the gate!",
+{}
+],
+"TT-03177": [
+"\\eF4\\eI6B0 has resumed fire!",
+{}
+],
+"TT-03178": [
+"\\eF4\\eI640 won't last much longer!",
+{}
+],
+"TT-03179": [
+"\\eF4\\eI640 \\eEH40are\\eEI00is\\eEJ00 almost done for!",
+{}
+],
+"TT-03180": [
+"\\eF4\\eI640 \\eEH40are\\eEI00is\\eEJ00 finished!",
+{}
+],
+"TT-03182": [
+"\\eF4\\eI640 won't be able to hold out much longer!",
+{}
+],
+"TT-03183": [
+"Escort \\eI640 to the spot marked on your map!",
+{}
+],
+"TT-03189": [
+"\\eF4\\eI6B0 has summoned a mawkeeper!",
+{}
+],
+"TT-03191": [
+"Quickly escort \\eI640 to the place marked on your map!",
+{}
+],
+"TT-03192": [
+"Defeat the monsters and rescue \\eI640!",
+{}
+],
+"TT-03193": [
+"Follow \\eI640!",
+{}
+],
+"TT-03201": [
+"\\eF4\\eI6B0 has been weakened!",
+{}
+],
+"TT-03203": [
+"Lure out \\eI6B0!",
+{}
+],
+"TT-03204": [
+"\\eF4\\eI6B0 is attacking!",
+{}
+],
+"TT-03205": [
+"\\eF4\\eI6B0 has lost interest!",
+{}
+],
+"TT-03208": [
+"\\eF4\\eI6B0 is attempting to slink off unnoticed!",
+{}
+],
+"TT-03209": [
+"Defeat \\eI6B0 before it can escape!",
+{}
+],
+"TT-03210": [
+"\\eF4\\eI6B0 is getting away!",
+{}
+],
+"TT-03211": [
+"\\eF4\\eI6B0 got away!",
+{}
+],
+"TT-03212": [
+"Drat! \\eF4\\eI6B0 wasn't carrying anything.",
+{}
+],
+"TT-03213": [
+"\\eF4\\eI6B0 dropped the Elder's ancient tome!",
+{}
+],
+"TT-03216": [
+"\\eF4\\eI640 has run away!",
+{}
+],
+"TT-03217": [
+"\\eF4\\eI6B0 is attempting to slink off unnoticed!",
+{}
+],
+"TT-03218": [
+"\\eF4\\eI6B0 has summoned a swarm of monsters!",
+{}
+],
+"TT-03221": [
+"The bandit you were looking for was \\eI8B0!",
+{}
+],
+"TT-03222": [
+"\\eF4\\eI6B0 starts rooting around for treasure!",
+{}
+],
+"TT-03224": [
+"\\eF4\\eI6B0 has gone into hiding!",
+{}
+],
+"TT-03225": [
+"Track down \\eI6B0!",
+{}
+],
+"TT-03226": [
+"\\eF4\\eI6B0 has plundered the contents of the chest!",
+{}
+],
+"TT-03227": [
+"\\eF4\\eI6B0 has summoned some serious-looking backup!",
+{}
+],
+"TT-03228": [
+"\\eF4\\eI8B0 has appeared!",
+{}
+],
+"TT-03229": [
+"\\eF4\\eI6B0 flees.",
+{}
+],
+"TT-03231": [
+"Protect \\eI640!",
+{}
+],
+"TT-03233": [
+"Use the ballistas to help you beat \\eI6B0!",
+{}
+],
+"TT-03235": [
+"Defeat the monsters so that \\eI640 can pass!",
+{}
+],
+"TT-03236": [
+"Protect \\eI640!",
+{}
+],
+"TT-03239": [
+"Protect \\eI640 and press on!",
+{}
+],
+"TT-03240": [
+"\\eF4\\eI640 has opened the door!",
+{}
+],
+"TT-03241": [
+"Protect \\eI640!",
+{}
+],
+"TT-03245": [
+"\\eF4\\eI6B0 suddenly looks very serious indeed!",
+{}
+],
+"TT-03246": [
+"Defeat \\eI6B0!",
+{}
+],
+"TT-03247": [
+"A group of monsters led by \\eI8B0 has appeared!",
+{}
+],
+"TT-03248": [
+"A group of monsters led by \\eI8B0 has appeared!",
+{}
+],
+"TT-03249": [
+"\\eF4\\eI6B0 has been revived!",
+{}
+],
+"TT-03250": [
+"\\eF4\\eI6B0 has been revived!",
+{}
+],
+"TT-03251": [
+"\\eF4\\eI640 won't be able to hold out much longer!",
+{}
+],
+"TT-03252": [
+"\\eF4\\eI640 won't be able to hold out much longer!",
+{}
+],
+"TT-03253": [
+"\\eF4\\eI8B0 has appeared!",
+{}
+],
+"TT-03254": [
+"\\eF4\\eI8B0 has appeared!",
+{}
+],
+"TT-03257": [
+"You need to go and protect \\eI640!",
+{}
+],
+"TT-03270": [
+"The monster is incensed at \\eI640!",
+{}
+],
+"TT-03276": [
+"\\eF4\\eI6B0 has sucked up all the dark energy around it!",
+{}
+],
+"TT-03277": [
+"\\eF4\\eI6B0's HP are restored!",
+{}
+],
+"TT-03278": [
+"Send \\eI6B0 flying over the edge!",
+{}
+],
+"TT-03284": [
+"\\eF4\\eI6B0 has erected a protective barrier!",
+{}
+],
+"TT-03285": [
+"\\eF4\\eI6B0 is healing the boss troll!",
+{}
+],
+"TT-03286": [
+"\\eF4\\eI640 is frozen with surprise!",
+{}
+],
+"TT-03287": [
+"\\eF4\\eI640 is making a run for the castle!",
+{}
+],
+"TT-03288": [
+"\\eF4\\eI6B0 is defeated.",
+{}
+],
+"TT-03290": [
+"The monster controlling \\eI6B0 is knocked out!",
+{}
+],
+"TT-03295": [
+"\\eF4\\eI640 is making a run for it!",
+{}
+],
+"TT-03296": [
+"Escort \\eI640 to the castle!",
+{}
+],
+"TT-03297": [
+"Help \\eI640 search for his wife!",
+{}
+],
+"TT-03299": [
+"Defeat \\eI6B0 and its entourage!",
+{}
+],
+"TT-03300": [
+"\\eF4\\eI640 has run off in search of his wife again!",
+{}
+],
+"TT-03303": [
+"The barrier protecting \\eI6B0 has disappeared!",
+{}
+],
+"TT-03309": [
+"The mysterious swordsman has defeated \\eI8B0!",
+{}
+],
+"TT-03310": [
+"The mysterious swordsman has defeated the group led by \\eI6B0!",
+{}
+],
+"TT-03313": [
+"\\eF4\\eI6B0 has gone mad with rage!",
+{}
+],
+"TT-03314": [
+"\\eF4\\eI6B0 has lost interest.",
+{}
+],
+"TT-03315": [
+"\\eF4\\eI6B0 takes a deep, deep breath...",
+{}
+],
+"TT-03325": [
+"\\eF4\\eI6B0 is escaping! After them!",
+{}
+],
+"TT-03326": [
+"You chased down \\eI6B0!",
+{}
+],
+"TT-03327": [
+"\\eF4\\eI8B0 is blocking the gates!",
+{}
+],
+"TT-03333": [
+"\\eF4\\eI8B0 falls out of the sky!",
+{}
+],
+"TT-03334": [
+"\\eF4\\eI640 has come to help!",
+{}
+],
+"TT-03337": [
+"A horde of monsters led by \\eI8B0 has appeared!",
+{}
+],
+"TT-03390": [
+"Well, would you look at that! \\eF4\\eC9\\eI870\\eR with the \\eC9\\eI060\\eR effect! How lovely!",
+{}
+],
+"TT-03391": [
+"There we go\\eMU\\eC9\\eI870\\eR! And \\eC9\\eI062\\eR has replaced \\eC9\\eI061\\eR!",
+{}
+],
+"TT-03392": [
+"There we go\\eMU\\eC9\\eI870\\eR! And \\eC9\\eI062\\eR has replaced \\eC9\\eI061\\eR!",
+{}
+],
+"TT-03431": [
+"Success! Behold: \\eC9\\eI870\\eR!",
+{}
+],
+"TT-03432": [
+"Ah, sweet success! Behold: \\eC9\\eI870\\eR, and with the \\eC9\\eI060\\eR effect to boot!",
+{}
+],
+"TT-03441": [
+"\\eF4\\eI040 equips \\eI670!",
+{}
+],
+"TT-03542": [
+"It looks like you've collected all the rewards for beating \\eI1B0 already. Is there any other kind of monster that you'd like to claim a reward for?",
+{}
+],
+"TT-03543": [
+"\\eF4\\eI1B0? You need to defeat \\eG0 more before you can claim a reward, I'm afraid.",
+{}
+],
+"TT-03580": [
+"\\eF4\\eI870, is it? That'll be \\eC9\\eG0 gold coins\\eR, dear.",
+{}
+],
+"TT-03595": [
+"\\eF4\\eI870, you say? I'll give you \\eC9\\eG0 gold \\eE500coin\\eE600coins\\eE700\\eR. How does that sound?",
+{}
+],
+"TT-03602": [
+"\\eF4\\eI000 acquires \\eC9\\eI870\\eR!",
+{}
+],
+"TT-03603": [
+"Splendid! \\eF4\\eI000, I hereby bestow upon you the incomparable gift of \\eC9\\eI870\\eR!",
+{}
+],
+"TT-03606": [
+"\\eF4\\eC9\\eI870\\eR, is it? This treasure can be yours for a mere \\eC9\\eG0 \\eE500mini medal\\eE600mini medals\\eE700\\eR. Do we have an agreement?",
+{}
+],
+"TT-03637": [
+"\\eF4\\eI000 receives \\eC9\\eI870\\eR!",
+{}
+],
+"TT-03640": [
+"\\eF4\\eI000 receives \\eC9\\eML\\eI870\\eR!",
+{}
+],
+"TT-03641": [
+"\\eF4\\eI000 receives \\eC9\\eMK\\eI870\\eR!",
+{}
+],
+"TT-03648": [
+"You've been sent a parcel containing \\eI870!",
+{}
+],
+"TT-03721": [
+"\\eF4\\eI000 receives \\eI870!",
+{}
+],
+"TT-03722": [
+"\\eF4\\eI000 receives \\eI871 and \\eI872!",
+{}
+],
+"TT-03754": [
+"\\eF4\\eI040 equips \\eI870 and \\eI870!",
+{}
+],
+"TT-03770": [
+"\\eF4\\eI870, eh? I'll take \\eEH70them\\eEI00that\\eEJ00 off yer 'ands for \\eCA\\eE500one gold coin\\eE600\\eG0 gold coins\\eE700\\eR. Deal?",
+{}
+],
+"TT-03496": [
+"\\eF4\\eI040 may now reassign \\eE040his\\eE340her\\eE440 skill points. May new and wondrous paths open before \\eE040him\\eE340her\\eE440!",
+{}
+],
+"TT-03545": [
+"You've earned \\eC9\\eG0\\eR mini \\eE500medal\\eE600medals\\eE700 to date! I'm expecting great things from you!",
+{}
+],
+"TT-03546": [
+"You've earned \\eC9\\eG0\\eR mini \\eE500medal\\eE600medals\\eE700 to date! I can't wait to see what feats you'll accomplish next!",
+{}
+],
+"TT-03547": [
+"You've earned \\eC9\\eG0\\eR mini \\eE500medal\\eE600medals\\eE700 to date! What a phenomenal achievement!",
+{}
+],
+"TT-03560": [
+"You've claimed \\eC9\\eG0\\eR \\eE500accolade\\eE600accolades\\eE700 to date. Show us what you can do!",
+{}
+],
+"TT-03561": [
+"You've claimed \\eC9\\eG0\\eR \\eE500accolade\\eE600accolades\\eE700 to date. I can't wait to see what feats you'll perform next!",
+{}
+],
+"TT-03562": [
+"You've claimed \\eC9\\eG0\\eR \\eE500accolade\\eE600accolades\\eE700 to date. It truly is a privilege to witness such an amazing accomplishment!",
+{}
+],
+"TT-03563": [
+"You've claimed \\eG0 \\eE500accolade\\eE600accolades\\eE700 so far. Which would you like to claim today?",
+{}
+],
+"TT-03565": [
+"You've claimed \\eG0 \\eE500accolade\\eE600accolades\\eE700 so far. Which would you like to claim today?",
+{}
+],
+"TT-03614": [
+"Let's see now... It appears that you currently have \\eC9\\eG0 \\eE500medal\\eE600medals\\eE700\\eR in your possession. Intriguing...",
+{}
+],
+"TT-03639": [
+"\\eF4\\eI000 receives \\eCA\\eG0 \\eE500gold coin\\eE600gold coins\\eE700\\eR!",
+{}
+],
+"TT-03644": [
+"\\eF4\\eI000 receives \\eC9\\eG0 \\eE500mini medal\\eE600mini medals\\eE700\\eR!",
+{}
+],
+"TT-03658": [
+"Oh no! You've run out of space for all your letters and parcels! You'll need to throw away \\eE500at least one piece of mail\\eE600at least \\eC9\\eG0 pieces of mail\\eE700\\eR before I can start taking deliveries for you again.",
+{}
+],
+"TT-03723": [
+"\\eF4\\eI000 now has \\eE500an additional monster minion slot\\eE600\\eG0 additional monster minion slots\\eE700!",
+{}
+],
+"TT-03729": [
+"\\eF4\\eI000 acquires \\eE500an additional Healstone\\eE600\\eG0 additional Healstones\\eE700!",
+{}
+],
+"TT-03733": [
+"\\eF4\\eI000 receives \\eE500one gold coin\\eE600\\eG0 gold coins\\eE700!",
+{}
+],
+"TT-03735": [
+"\\eF4\\eI000 receives \\eE500a mini medal\\eE600\\eG0 mini medals\\eE700!",
+{}
+],
+"TT-03757": [
+"You can 'ave \\eEH70these\\eEI00this\\eEJ00 \\eI070 fer \\eCA\\eE500one gold coin\\eE600\\eG0 gold coins\\eE700\\eR. We got a deal?",
+{}
+],
+"TT-18821": [
+"As an added bonus, each party member will also receive \\eGR1 \\eE5R1skill point\\eE601skill points\\eE701.",
+{}
+],
+"TT-18901": [
+"Whoa, it's da hero of da realm \\eE000himself\\eE300herself\\eE400\\eFG You wanna talk mini medals\\eFH I wanna talk mini medals\\eFG",
+{}
+],
+"TT-18902": [
+"Hmm... Lemme see here... Right now, you got, uh...\\eE5P1just da one\\eE601%w o' dem shiny little beauties\\eE701.",
+{}
+],
+"TT-18909": [
+"Alright, \\eE5P1one mini medal\\eE601%w mini medals\\eE701, and dat's my final offer. Deal\\eFH",
+{}
+],
+"TT-18913": [
+"You ain't no schmuck, kiddo. Dat's \\eE5P1one mini medal\\eE601%w mini medals\\eE701 you've brought me now. Here, consider dis a token of my appreciation.",
+{}
+],
+"TT-18914": [
+"Dat's all I got\\eFG You cleaned me out, kiddo\\eFG Thanks for gettin' me all dem mini medals. You're a real stand-up \\eE000guy\\eE300gal\\eE400\\eFG",
+{}
+],
+"TT-18936": [
+"You can 'ave \\eEHA1these\\eEI01this\\eEJ01 \\eI0A1 fer \\eE5O1one gold coin\\eE601%d gold coins\\eE701. We got a deal\\eFH",
+{}
+],
+"TT-18947": [
+"'Ang abaht\\eFG Someone's usin' \\eEHM1them\\eEI01that\\eEJ01 \\eI0M1\\eFG You sure you wanna sell \\eEHM1'em\\eEI01it\\eEJ01\\eFH",
+{}
+],
+"TT-18957": [
+"Hmm, let's see... That'll cost ya...\\eE5O1one gold coin\\eE601%d gold coins\\eE701, I reckon. Deal\\eFH",
+{}
+],
+"TT-18969": [
+"If you've got the right shards, I can use \\eE5R1one of 'em\\eE601\\eGR1 of 'em\\eE701 to make you a weapon if you want.",
+{}
+],
+"TT-18971": [
+"Got any more shards for me\\eFH Gimme \\eE5R1one\\eE601\\eGR1\\eE701, an' I'll make you somethin' lovely\\eFG",
+{}
+],
+"TT-18988": [
+"Well\\eFG The hero of the realm \\eE000himself\\eE300herself\\eE400\\eFG This is quite the honour\\eMVI do hope my orbs are up to scratch\\eFG",
+{}
+],
+"TT-19004": [
+"Ahem... It seems someone is using \\eEHM1those\\eEI01that\\eEJ01 \\eI0M1. Are you quite sure you wish to sell \\eEHM1them\\eEI01it\\eEJ01\\eFH",
+{}
+],
+"TT-19006": [
+"Goodness\\eFG Are you sure, \\eE000young man\\eE300young lady\\eE400\\eFH Items of this kind don't grow on trees, you know.",
+{}
+],
+"TT-19014": [
+"It is always a pleasure and a privilege to serve such a widely admired \\eE000young gentleman\\eE300young lady\\eE400\\eFG",
+{}
+],
+"TT-19016": [
+"Why\\eMV\\eFG However did you spot my little secret\\eFG\\eFH Good eye, young \\eE000sir\\eE300lady\\eE400\\eFG It's yours for \\eE5O1one gold coin\\eE601%d gold coins\\eE701. Does that sound reasonable\\eFH",
+{}
+],
+"TT-19026": [
+"\\eF4\\eI000 receives \\eE5O1one mini medal\\eE601%d mini medals\\eE701\\eFG",
+{}
+],
+"TT-19075": [
+"Looks like you're a little short on gold, duckie. You need \\eE5O1one gold coin\\eE601%d gold coins\\eE701.",
+{}
+],
+"TT-19207": [
+"It looks like we've got \\eE5R1one bonus ball\\eE601\\eGR1 bonus balls\\eE701 for you.",
+{}
+],
+"TT-19208": [
+"Do you want to claim one\\eFH\n(This will leave \\eE5R1one bonus ball\\eE601a total of \\eGR1 bonus balls\\eE701, which can be claimed from any adventure log.)",
+{}
+],
+"TT-19209": [
+"It looks like we've got \\eE5R1one quicksilver key\\eE601\\eGR1 quicksilver keys\\eE701 for you.",
+{}
+],
+"TT-19210": [
+"Do you want to claim one\\eFH\n(This will leave \\eE5R1one quicksilver key\\eE601a total of \\eGR1 quicksilver keys\\eE701, which can be claimed from any adventure log.)",
+{}
+],
+"TT-19238": [
+"Welcome\\eFG It is an honour indeed to aid such an accomplished hero in finding \\eE000his\\eE300her\\eE400 true calling.",
+{}
+],
+"TT-19244": [
+"Very well\\eFG \\eF4\\eI041, fill your heart with visions of becoming \\eE861an\\eE961a\\eEA61 %s, and join me in prayer\\eFG",
+{
+"41": 0,
+"61": 1,
+"%s0": 1
+}
+],
+"TT-19253": [
+"\\eF4\\eI041, hm\\eFH Very well. I must ask for a small donation of \\eE5O1one gold coin\\eE601%d gold coins\\eE701. Does that seem acceptable\\eFH",
+{}
+],
+"TT-19255": [
+"It is done. May \\eF4\\eI041's reassignment of the gifts received from on high propel \\eE041him\\eE341her\\eE441 to newer and greater heights\\eFG",
+{}
+],
+"TT-19293": [
+"\\eF4\\eI000 receives \\eE5O1one gold coin\\eE601%d gold coins\\eE701\\eFG",
+{}
+],
+"TT-19295": [
+"\\eF4\\eI000 receives \\eE5P1a mini medal\\eE601%w mini medals\\eE701\\eFG",
+{}
+],
+"TT-19353": [
+"\\eF4\\eI000 receives \\eE5O1one gold coin\\eE601%d gold coins\\eE701\\eFG",
+{}
+],
+"TT-19354": [
+"\\eF4\\eI000 receives %w \\eE5P1mini medal\\eE601mini medals\\eE701\\eFG",
+{
+"%0": 0,
+"P1": 0
+}
+],
+"TT-19498": [
+"You need to be \\eE861an\\eE961a\\eEA61 %s to begin this battle\\eFG",
+{
+"61": 0,
+"%s0": 0
+}
+],
+"TT-19573": [
+"You received a daily bonus of \\eE5P1a mini medal\\eE601%w mini medals\\eE701\\eFG",
+{}
+],
+"TT-20043": [
+"Looking for \\eE5R1one more person\\eE601\\eGR1 more people\\eE701 to help.",
+{}
+],
+"TT-20046": [
+"You can play with \\eE5R1one more person\\eE601\\eGR1 more people\\eE701.",
+{}
+],
+"TT-20048": [
+"All interdimensional adventurers assembled.\nPlease respond within \\eGR1 \\eE5R1second\\eE601seconds\\eE701.",
+{}
+],
+"TT-20188": [
+"You can play with \\eE5R1one more person\\eE601\\eGR1 more people\\eE701.",
+{}
+],
+"TT-22883": [
+"\\eF4\\eI000 lifts up \\eE000his\\eE300her\\eE400 hand and loudly shouts ‘YES’\\eFG",
+{}
+],
+"TT-22913": [
+"\\eF4\\eI000 raises \\eE000his\\eE300her\\eE400 hand.",
+{}
+],
+"TT-22942": [
+"\\eF4\\eI000 raises \\eE000his\\eE300her\\eE400 hand...",
+{}
+],
+"TT-23203": [
+"...Hm\\eFH What's that, \\eE000boy\\eE300girl\\eE401\\eFH Speak up\\eFG I can't hear a word you're saying.",
+{}
+],
+"TT-23211": [
+"I'm sorry, \\eE000sir\\eE300ma'am\\eE401, but I am afraid I must ask you to make any enquiries from the other side of the counter.",
+{}
+],
+"TT-23354": [
+"I have a task for you\\eMV'tis the perfect opportunity for an aspiring hero such as yourself to prove \\eEK00his\\eEL00her\\eEM00 worth.",
+{}
+],
+"TT-23375": [
+"Prithee accept this humble gift, \\eEK00milord\\eEL00milady\\eEM00. I look forward to seeing what wondrous heights your renown will reach next\\eFG",
+{}
+],
+"TT-23433": [
+"Good day, \\eEK00sir\\eEL00milady\\eEM00. The monsters of Greena Pastures are making a nuisance of themselves again today. Take care on the road to Harba.",
+{}
+],
+"TT-23885": [
+"If you catch sight of me out on your travels, come and say hello\\eFG Right then, I'm off. See you around, \\eEK00lad\\eEL00lass\\eEM00.",
+{}
+],
+"TT-23939": [
+"Ah, \\eEK00Lord\\eEL00Lady\\eEM00 \\eF4\\eI001. ...Hm\\eFH Do you find the title strange\\eFH 'Tis the fitting form of address for a hero such as yourself\\eFG",
+{}
+],
+"TT-23940": [
+"\\eEK00Lord\\eEL00Lady\\eEM00 \\eF4\\eI001\\eFG 'Tis an honour and a privilege to have met such an illustrious hero as yourself\\eFG",
+{}
+],
+"TT-24125": [
+"Good to see you again, \\eEK00lad\\eEL00lass\\eEM00\\eFG I've just got back from my travels in the wide blue yonder, brushing up on my smithing skills as ever\\eFG",
+{}
+],
+"TT-24134": [
+"Thank you\\eFG I always knew you were the right \\eEK00lad\\eEL00lass\\eEM00 for the job\\eFG",
+{}
+],
+"TT-24599": [
+"Somethin' big is brewin', \\eE000boy\\eE300girl\\eE401\\eMVmark my words. I'd sort me gear out good an' proper if I was you. There's no tellin' wot might 'appen\\eFG",
+{}
+],
+"TT-24635": [
+"Oh, my... For a minute there, I thought our goose was cooked\\eFG But it seems I was wrong\\eMVand all thanks to you, young \\eE000man\\eE300lady\\eE401\\eFG",
+{}
+],
+"TT-25526": [
+"What is the meaning of this\\eFG\\eFH Slain, and in a mere \\eGR1 \\eE5R1minute\\eE601minutes\\eE701 and \\eGR2 \\eE5R2second\\eE602seconds\\eE702\\eFG\\eFH Impossible\\eFG",
+{}
+],
+"TT-25527": [
+"You may have defeated me, but it took you \\eGR1 \\eE5R1minute\\eE601minutes\\eE701 and \\eGR2 \\eE5R2second\\eE602seconds\\eE702... Were you to have slain me within \\eGR3 minutes, then perhaps...",
+{}
+],
+"TT-18907": [
+"\\eI8M1\\eFH Okay, dat's \\eE5P1one mini medal\\eE601%w mini medals\\eE701. You got the stuff\\eFH",
+{}
+],
+"TT-18908": [
+"\\eF4\\eI8M1\\eFH Ya came to the right place, kid\\eMVda only place, even\\eFG",
+{}
+],
+"TT-18911": [
+"Alright, \\eI6M1 is yours. Nice doin' business witcha.",
+{}
+],
+"TT-18912": [
+"\\eF4\\eI000 receives \\eI8M1\\eFG",
+{}
+],
+"TT-18942": [
+"\\eF4\\eI041 equips \\eI6A1\\eFG",
+{}
+],
+"TT-18952": [
+"\\eF4\\eI8M1, eh\\eFH I'll take \\eEHM1those\\eEI01that\\eEJ01 off yer 'ands for \\eE5O1one gold coin\\eE601%d gold coins\\eE701. Deal\\eFH",
+{}
+],
+"TT-18963": [
+"It's only \\eI8A1\\eFG",
+{}
+],
+"TT-18972": [
+"\\eF4\\eI8M1, eh\\eFH I can do you that for...ooh, \\eE5O1one gold coin\\eE601%d gold coins\\eE701. Deal\\eFH",
+{}
+],
+"TT-18975": [
+"'Ere we are\\eMV\\eI8A1 of yer very own\\eFG",
+{}
+],
+"TT-18997": [
+"\\eF4\\eI6C1 was equipped.",
+{}
+],
+"TT-19009": [
+"\\eF4\\eI8M1\\eFH I'll buy \\eEHM1those\\eEI01that\\eEJ01 off you for \\eE5O1one gold coin\\eE601%d gold coins\\eE701. Does that sound acceptable\\eFH",
+{}
+],
+"TT-19323": [
+"\\eF4\\eI000 receives \\eI8M1\\eFG",
+{}
+],
+"TT-19324": [
+"\\eF4\\eI000 receives \\eI8M1 and \\eI8M2\\eFG",
+{}
+],
+"TT-19402": [
+"So when you equip \\eI8B1, you want \\eEHB1them\\eEI01it\\eEJ01 to look like \\eI8A1, do you, do you\\eFH You sure, you sure\\eFH",
+{}
+],
+"TT-19424": [
+"Failed to properly protect \\eI641\\eFG",
+{}
+],
+"TT-19449": [
+"\\eF4\\eI6C1 was cursed\\eFG",
+{}
+],
+"TT-19530": [
+"You picked up \\eI850 medal\\eFG",
+{}
+],
+"TT-19571": [
+"Start spreadin' da news\\eFG \\eF4\\eI1E1 available now\\eFG See your friendly neighbourhood platypunk for details\\eFG",
+{}
+],
+"TT-20101": [
+"You were unable to receive \\eI6A1, as your inventory is full.",
+{}
+],
+"TT-20102": [
+"Received \\eI8A1.",
+{}
+],
+"TT-20123": [
+"Acquired \\eI8M1\\eFG",
+{}
+],
+"TT-20165": [
+"Obtained \\eI8M1\\eFG",
+{}
+],
+"TT-20166": [
+"Used \\eI8M1\\eFG",
+{}
+],
+"TT-21573": [
+"\\eF4\\eI851 has appeared\\eFG",
+{}
+],
+"TT-21574": [
+"\\eF4\\eI851 has appeared\\eFG",
+{}
+],
+"TT-21575": [
+"A group of monsters led by \\eI851 has appeared\\eFG",
+{}
+],
+"TT-21576": [
+"A group of monsters led by \\eI851 has appeared\\eFG",
+{}
+],
+"TT-21578": [
+"\\eF4\\eI651 has summoned baddies from beyond\\eFG",
+{}
+],
+"TT-21580": [
+"\\eF4\\eI651 has summoned a swarm of monsters\\eFG",
+{}
+],
+"TT-21583": [
+"Uh-oh\\eFG \\eF4\\eI851 has leapt out from the bushes\\eFG",
+{}
+],
+"TT-21584": [
+"Well done\\eFG You took out \\eI651 before he could attack\\eFG",
+{}
+],
+"TT-21586": [
+"\\eF4\\eI641 is advancing\\eFG",
+{}
+],
+"TT-21587": [
+"\\eF4\\eI651 has entered the fray\\eFG",
+{}
+],
+"TT-21588": [
+"\\eF4\\eI641 has drawn to a halt\\eFG",
+{}
+],
+"TT-21589": [
+"Defeat \\eI651\\eFG",
+{}
+],
+"TT-21603": [
+"Defeat \\eI651 and clear the way forward\\eFG",
+{}
+],
+"TT-21621": [
+"Some \\eI151 have appeared out of nowhere\\eFG",
+{}
+],
+"TT-21632": [
+"\\eF4\\eI651 has called for reinforcements\\eFG",
+{}
+],
+"TT-21633": [
+"\\eF4\\eI651 has beaten a tactical retreat\\eFG",
+{}
+],
+"TT-21634": [
+"\\eF4\\eI651 has rejoined the fray\\eFG",
+{}
+],
+"TT-21641": [
+"The forces led by \\eI641 are on the move\\eFG",
+{}
+],
+"TT-21643": [
+"Keep \\eI651 at bay\\eFG",
+{}
+],
+"TT-21646": [
+"What luck\\eFG \\eF4\\eI651 dropped the key\\eFG",
+{}
+],
+"TT-21647": [
+"\\eF4\\eI651 is defeated\\eFG",
+{}
+],
+"TT-21655": [
+"\\eF4\\eI651 dropped the key\\eFG",
+{}
+],
+"TT-21660": [
+"A group led by \\eI851 is attacking the messenger on the eastern front\\eFG",
+{}
+],
+"TT-21661": [
+"A group led by \\eI851 is advancing on the central front\\eFG",
+{}
+],
+"TT-21665": [
+"Save \\eI741\\eFG",
+{}
+],
+"TT-21666": [
+"\\eF4\\eI641 is saved\\eFG",
+{}
+],
+"TT-21668": [
+"A group of monsters led by \\eI851 are heading east\\eFG",
+{}
+],
+"TT-21669": [
+"A group of monsters led by \\eI851 are heading west\\eFG",
+{}
+],
+"TT-21671": [
+"The messenger has reached \\eI641\\eFG",
+{}
+],
+"TT-21674": [
+"\\eF4\\eI641 opens the door\\eFG",
+{}
+],
+"TT-21684": [
+"\\eF4\\eI651's blood is boiling\\eFG",
+{}
+],
+"TT-21685": [
+"Protect \\eI651 until the time runs out\\eFG",
+{}
+],
+"TT-21690": [
+"Follow \\eI641\\eFG",
+{}
+],
+"TT-21693": [
+"Uh-oh\\eFG Those chests weren't chests\\eMVthey were \\eI151\\eFG",
+{}
+],
+"TT-21704": [
+"\\eF4\\eI651 has summoned a swarm of monsters\\eFG",
+{}
+],
+"TT-21707": [
+"A group of monsters led by \\eI851 is heading east\\eFG",
+{}
+],
+"TT-21708": [
+"A group of monsters led by \\eI851 is heading west\\eFG",
+{}
+],
+"TT-21719": [
+"\\eF4\\eI641 is on \\eE041his\\eE141her\\eE241its\\eE441 way to help Healix\\eFG",
+{}
+],
+"TT-21721": [
+"\\eF4\\eI641 is helping Healix to cast the spell\\eFG",
+{}
+],
+"TT-21725": [
+"\\eF4\\eI951 are blocking the path\\eFG",
+{}
+],
+"TT-21727": [
+"Look out\\eFG It's raining \\eI151\\eFG",
+{}
+],
+"TT-21733": [
+"\\eF4\\eI641 is on the move again\\eFG",
+{}
+],
+"TT-21735": [
+"\\eF4\\eI651 goes off to give the guards some grief\\eFG",
+{}
+],
+"TT-21739": [
+"Save \\eI641\\eFG",
+{}
+],
+"TT-21741": [
+"Protect \\eI651\\eFG",
+{}
+],
+"TT-21746": [
+"Protect \\eI651 until \\eE051he\\eE151she\\eE251it\\eE451 reaches \\eE051his\\eE151her\\eE251its\\eE451 destination\\eFG",
+{}
+],
+"TT-21748": [
+"What luck\\eFG \\eF4\\eI651 dropped a bracing bough\\eFG",
+{}
+],
+"TT-21749": [
+"Defeat \\eI651 and all \\eE051his\\eE151her\\eE251its\\eE451 followers\\eFG",
+{}
+],
+"TT-21763": [
+"Lionidas summons \\eI851\\eFG",
+{}
+],
+"TT-21764": [
+"\\eF4\\eI641 has defeated a mawkeeper\\eFG",
+{}
+],
+"TT-21765": [
+"\\eF4\\eI651 suddenly looks very serious indeed\\eFG",
+{}
+],
+"TT-21787": [
+"\\eF4\\eI651 orders \\eE051his\\eE151her\\eE251its\\eE451 underlings to redouble their attack\\eFG",
+{}
+]
+}

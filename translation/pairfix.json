@@ -1,0 +1,6338 @@
+{
+"TT-03954": [
+"Going Online",
+false
+],
+"TT-03955": [
+"Contact Us",
+true
+],
+"TT-21422": [
+"Hee hee\\eFG Don't give up the day job, Healix\\eFG",
+false
+],
+"TT-21423": [
+"I almost feel bad beating up sanguinis, don't you\\eFH They're so pink and fluffy and sweet\\eFG",
+false
+],
+"TT-21424": [
+"What about me\\eFH I'm blue and squishy and sweet\\eFG",
+false
+],
+"TT-21425": [
+"Yeah, you are\\eFG Don't worry, Healix\\eMVyou're way better than any sanguini\\eFG",
+false
+],
+"TT-21426": [
+"Better watch yourself around those dark brownies. They come on all cute at first, and then...POW\\eFG",
+false
+],
+"TT-21427": [
+"Hmm... Cute but deadly... Maybe I can learn something from them...",
+false
+],
+"TT-21428": [
+"Yeah\\eFG I'll toughen up my tentacles so I can bash things like a brownie\\eFG",
+false
+],
+"TT-21429": [
+"Only one enemy remains\\eFG Wait for an opening, and slime your strike to perfection\\eFG",
+false
+],
+"TT-21430": [
+"Hmm... He's not gooing to goo down easily\\eFG Try beating the weaker ones first\\eFG (slurp)",
+false
+],
+"TT-21431": [
+"Begin by showing me that you know the basic forms. This one first...",
+false
+],
+"TT-21432": [
+"That's it\\eFG Next, have a goo at this one...",
+false
+],
+"TT-21433": [
+"Good. It seems your attacking is in order. Now for defence\\eFG",
+false
+],
+"TT-21434": [
+"Stop\\eFG STOP\\eFG You're gooing to hurt each other if you carry on like that\\eFG",
+false
+],
+"TT-21435": [
+"I can't stop\\eFG I'm on fire\\eFG HIII-YA\\eFG\\eFG\\eFG",
+false
+],
+"TT-21436": [
+"I can't stop\\eFG I'm on fire\\eFG HIII-YA\\eFG\\eFG\\eFG",
+false
+],
+"TT-21437": [
+"The fight's gone out of them\\eFG The Dunisians are faltering\\eFG",
+false
+],
+"TT-21438": [
+"And most of the townspeople have been evacuated to safety\\eFG We should fall back behind the gates ourselves\\eFG",
+false
+],
+"TT-21439": [
+"Company, halt\\eFG Stand fast here, and prepare to attack\\eFG",
+false
+],
+"TT-21440": [
+"Let us regroup here. I'll use the party door!",
+true
+],
+"TT-21441": [
+"Heeelp\\eFG",
+false
+],
+"TT-21442": [
+"I'm doomed\\eFG Doomed, I tell you\\eFG",
+false
+],
+"TT-21443": [
+"Oh, th-thank you so much\\eFG",
+false
+],
+"TT-21444": [
+"Heeelp\\eFG",
+false
+],
+"TT-21445": [
+"I'm doomed\\eFG Doomed, I tell you\\eFG",
+false
+],
+"TT-21446": [
+"Oh, th-thank you so much\\eFG",
+false
+],
+"TT-21447": [
+"Heeelp\\eFG",
+false
+],
+"TT-21448": [
+"I'm doomed\\eFG Doomed, I tell you\\eFG",
+false
+],
+"TT-21449": [
+"Oh, th-thank you so much\\eFG",
+false
+],
+"TT-21450": [
+"Must I face these fiends alone\\eFG\\eFH",
+false
+],
+"TT-21451": [
+"Please\\eFG Help me\\eFG",
+false
+],
+"TT-21452": [
+"I am in your debt.",
+false
+],
+"TT-21453": [
+"I, I am in need of succour\\eFG",
+false
+],
+"TT-21454": [
+"I require your aid\\eFG",
+false
+],
+"TT-21455": [
+"Thank you. You saved my life.",
+false
+],
+"TT-21456": [
+"Lend me your aid, I beg of you\\eFG",
+false
+],
+"TT-21457": [
+"Must I face these beasts alone\\eFH",
+false
+],
+"TT-21458": [
+"You have my thanks\\eFG",
+false
+],
+"TT-21459": [
+"HELP MEEE\\eFG",
+false
+],
+"TT-21460": [
+"P-Please, somebody\\eFG",
+false
+],
+"TT-21461": [
+"Oh... Thank you so much\\eFG",
+false
+],
+"TT-21462": [
+"Goowee... I really don't want to get poisoned... Ooh, I know\\eFG",
+false
+],
+"TT-21463": [
+"We need a bubble slime monster medal\\eFG With one of those, the poison won't be able to get us\\eFG",
+false
+],
+"TT-21464": [
+"Alright, soldier\\eFG You'll need a bubble slime monster medal to get through this next bit\\eFG",
+false
+],
+"TT-21465": [
+"Excellent work, soldier\\eFG Variety is the spice of battle, so use all kinds of attacks\\eFG",
+false
+],
+"TT-21466": [
+"Your foe has exhausted himself\\eFG Quickly, goo all out while you have the chance\\eFG",
+false
+],
+"TT-21467": [
+"Hey\\eFG It's dangerous gooing off on your own\\eFG Stick close to your friends\\eFG",
+false
+],
+"TT-21468": [
+"Oooh\\eFG This isn't looking good\\eFG",
+false
+],
+"TT-21469": [
+"Quickly, soldier\\eFG Take down that mawkeeper\\eFG",
+false
+],
+"TT-21470": [
+"What's the King of Al-Khazam doing here\\eFH (slurp) Oh no, that's not him.",
+false
+],
+"TT-21471": [
+"That's a cloud surfer. Watch out for its wind magic\\eMVthat's their speciality, and it hurts when it hits\\eFG",
+false
+],
+"TT-21472": [
+"If an enemy puts up its guard, don't goo barging in\\eFG Try a long-range attack instead\\eFG",
+false
+],
+"TT-21473": [
+"Wow\\eFG It's a chimaera monster medal\\eFG If you use that, you'll be able to fly\\eFG",
+false
+],
+"TT-21474": [
+"If you can't walk where you want to goo, just fly instead\\eFG (slurp)",
+false
+],
+"TT-21475": [
+"Eep\\eFG Those fans are really strong\\eFG I wonder if we can make them blow us where we want to goo...",
+false
+],
+"TT-21476": [
+"I can see the seeea\\eFG ...I mean\\eMVthe ocean here in Harba is teeming with fine fishes.",
+false
+],
+"TT-21477": [
+"The cathedral is my favourite place in Harba\\eFG The view from the top is the gooreatest\\eFG",
+false
+],
+"TT-21478": [
+"This is where they have the market. People bring things here to sell from all over the world\\eFG",
+false
+],
+"TT-21479": [
+"Wh\\eMV All of them...dead...\\eFH Their bravery will not be forgotten...",
+false
+],
+"TT-21480": [
+"Use my power, and use it well\\eFG",
+false
+],
+"TT-21481": [
+"Don't mind if I do\\eFG Here goes nothing\\eFG",
+false
+],
+"TT-21490": [
+"Ragnar! Hey, Ragnar!",
+true
+],
+"TT-21491": [
+"...Hee hee, I just wanted to call your name!",
+true
+],
+"TT-21495": [
+"Eek! Loads of them have popped out!",
+true
+],
+"TT-21497": [
+"Wow, amazing! You beat all those enemies single-handed!",
+true
+],
+"TT-21505": [
+"Eek! Loads more have popped out!",
+true
+],
+"TT-21514": [
+"Eek! They've gathered round again!",
+true
+],
+"TT-21515": [
+"Three directions at once is troublesome. But we must hold them off here!",
+true
+],
+"TT-21524": [
+"That's the monster that kidnapped the girl! Eek... the soldier's getting pushed back!",
+true
+],
+"TT-21525": [
+"We'll not let them have their way any longer! Healix, we shall lend a hand too!",
+true
+],
+"TT-21529": [
+"There's nothing for it now. Let us finish them off all at once!",
+true
+],
+"TT-21530": [
+"Oh no! The soldier's about to be beaten!",
+true
+],
+"TT-21533": [
+"Right! You can count on me!",
+true
+],
+"TT-21534": [
+"Eek... Oh no! The king's in danger!",
+true
+],
+"TT-21535": [
+"Hmm... I cannot overlook this situation, not as a proud warrior!",
+true
+],
+"TT-21536": [
+"Phew... Thank goodness! It looks like somebody helped the king!",
+true
+],
+"TT-21537": [
+"Right, we mustn't lose either! Let's push on towards the enemy boss!",
+true
+],
+"TT-21538": [
+"Eek! More have turned up! We can't get away like this!",
+true
+],
+"TT-21539": [
+"Leave these ones to me! Go, now!",
+true
+],
+"TT-21541": [
+"What are you doing, all of you!? Leave this to me and flee at once!",
+true
+],
+"TT-21544": [
+"Leave this place to me! Quickly, flee beyond the town walls!",
+true
+],
+"TT-21545": [
+"Mister warrior! Thanks for last time! This time we'll fight with you!",
+true
+],
+"TT-21547": [
+"...But this is no time for that! Let us strike down these villains together!",
+true
+],
+"TT-21549": [
+"That our old companions should gather again... Some great incident must be afoot, is it not?",
+true
+],
+"TT-21555": [
+"Hmph! This one's gone all out! Let us redouble our efforts too!",
+true
+],
+"TT-21558": [
+"Right! I'll dash up at a trot! Hrrrgh!!",
+true
+],
+"TT-21563": [
+"Right! Let us blast the enemy aside, traps and all!",
+true
+],
+"TT-21569": [
+"Hmm. The air is strangely tense. Could something be waiting ahead...!",
+true
+],
+"TT-21571": [
+"Hmm... I cannot overlook this situation, not as a proud warrior!",
+true
+],
+"TT-25535": [
+"Long have I awaited this moment. Come\\eFG Take thy rightful place at my side\\eFG Do so, and I will grant unto thee dominion over half this world\\eFG What say'st thou\\eFH Wilt thou rule beside me\\eFH",
+false
+],
+"TT-25536": [
+"So be it. Come, fool\\eFG Know thy insignificance\\eFG",
+false
+],
+"TT-25537": [
+"The Dragonlord reveals his terrifying true form\\eFG",
+false
+],
+"TT-25540": [
+"Long have I awaited this moment. Come\\eFG Take thy rightful place at my side\\eFG Do so, and I will grant unto thee dominion over half this world\\eFG What say'st thou\\eFH Wilt thou rule beside me\\eFH",
+false
+],
+"TT-25541": [
+"Very well\\eFG This world shall be cleft in twain, and its blackest pits and dankest recesses rendered unto thee\\eFG",
+false
+],
+"TT-25542": [
+"Yea, and to signify the peace between us, I offer unto thee the gift of death and despair\\eFG Mwahahahahahahah\\eFG",
+false
+],
+"TT-25544": [
+"That thou wouldst see me slain in but a mere \\eGR1 \\eE5R1minute\\eE601minutes\\eE701 and \\eGR2 \\eE5R2second\\eE602seconds\\eE702... I can scarce believe it...",
+false
+],
+"TT-25545": [
+"\\eF4\\eGR1 \\eE5R1minute\\eE601minutes\\eE701 and \\eGR2 \\eE5R2second\\eE602seconds\\eE702\\eFH Hmph... Hadst thou defeated me within but \\eGR3 minutes, I might have been impressed...",
+false
+],
+"TT-25546": [
+"Impossible... Defeated within a mere \\eGR1 \\eE5R1minute\\eE601minutes\\eE701 and \\eGR2 \\eE5R2second\\eE602seconds\\eE702... And while at my most powerful... Grr...",
+false
+],
+"TT-25547": [
+"Verily, thou art brave and skilful beyond measure\\eFG The bards shall sing songs of thy victory down through the ages\\eFG",
+false
+],
+"TT-25548": [
+"\\eF4\\eI001 receives the Dragonlord's sceptre\\eFG",
+false
+],
+"TT-25549": [
+"\\eF4\\eI001 receives a map to the Adventurer's Arena\\eFG",
+false
+],
+"TT-25550": [
+"\\eF4\\eI001 receives a map to the Devastating Dragonlord's Den\\eFG",
+false
+],
+"TT-25551": [
+"Thou hast...bested mine ultimate form... And in...\\eGR1 \\eE5R1minute\\eE601minutes\\eE701 and \\eGR2 \\eE5R2second\\eE602seconds\\eE702, no less... Verily, thy...strength is...beyond compare\\eFG",
+false
+],
+"TT-25570": [
+"Yes! I was really scared... but I just knew you'd come for me! Mister Soldier really is my hero!",
+true
+],
+"TT-25578": [
+"Right, that seems to be the lot. ...Hm?",
+true
+],
+"TT-25594": [
+"What a masterful display! And yet, that back view... I feel I've seen it somewhere before...",
+true
+],
+"TT-25597": [
+"Hmm. The air feels strangely tense. Might something be happening up ahead...!",
+true
+],
+"TT-25599": [
+"He might even join our party! Hey, hey, let's go after him!",
+true
+],
+"TT-25602": [
+"You're... Thank goodness, you're safe!",
+true
+],
+"TT-25606": [
+"Now that you've reached Rank 10, you can play competitive multiplayer at your real level\\eFG",
+false
+],
+"TT-25607": [
+"You can choose all your own skills and equipment too, so be sure to set things up just how you want them\\eFG",
+false
+],
+"TT-25608": [
+"Huh...? They're gone. Where did that warrior go, I wonder?",
+true
+],
+"TT-25610": [
+"Everyone, we're almost there. If I recall, the room just ahead is where we're... Hm?!",
+true
+],
+"TT-25612": [
+"Forgive me for barging in. I was searching for someone on an urgent matter... though it seems they were not here after all.",
+true
+],
+"TT-25614": [
+"Ah, wait! ...He's gone. It was too dark to see properly, but I feel I've seen that person somewhere before...",
+true
+],
+"TT-25631": [
+"Ragnar has joined the party!",
+true
+],
+"TT-25645": [
+"Healix! Keep up with me! Hnnngh!!",
+true
+],
+"TT-25646": [
+"I'll follow you anywhere, sir! Hnnngh!!",
+true
+],
+"TT-25664": [
+"Those poor souls can do nothing but wander their homeland, lost in darkness... We shall avenge them with our own hands, without fail!",
+true
+],
+"TT-25724": [
+"W-What!? Soldier, what on earth do you mean?",
+true
+],
+"TT-25737": [
+"Here, this is for you! I made it myself, a proof that you're a hero! Keep on protecting me, Hero!",
+true
+],
+"TT-15666": [
+"The Crown Duel",
+false
+],
+"TT-15668": [
+"Slippery with Occasional Yetis",
+false
+],
+"TT-15677": [
+"Taking Back the Town",
+false
+],
+"TT-15684": [
+"The Floating Fortress",
+false
+],
+"TT-15686": [
+"Onward and Upward",
+false
+],
+"TT-15687": [
+"The Greater Goo",
+false
+],
+"TT-15688": [
+"Inches from Evil",
+false
+],
+"TT-15694": [
+"Battle of the Great Divide (N)",
+false
+],
+"TT-15696": [
+"Battle of the Great Divide (S)",
+false
+],
+"TT-15698": [
+"The Battle of Neverest",
+false
+],
+"TT-15702": [
+"Battle of the Pinnacle\\eFI Base",
+false
+],
+"TT-15704": [
+"Battle of the Pinnacle\\eFI Centre",
+false
+],
+"TT-15706": [
+"Battle of the Pinnacle\\eFI Top",
+false
+],
+"TT-15708": [
+"Tales of Herring-Do",
+false
+],
+"TT-15715": [
+"Prison Break-In",
+false
+],
+"TT-15717": [
+"Prison Break-In",
+false
+],
+"TT-15722": [
+"A Hard Day's Night Clubber",
+false
+],
+"TT-15724": [
+"Special Live Battle",
+false
+],
+"TT-15725": [
+"To Blacka Pastures\\eFG",
+false
+],
+"TT-15727": [
+"To the Damned Dunes\\eFG",
+false
+],
+"TT-15729": [
+"To the Darkwood\\eFG",
+false
+],
+"TT-15731": [
+"To Blackrock Ravine\\eFG",
+false
+],
+"TT-15733": [
+"To the Fetid Foothills\\eFG",
+false
+],
+"TT-15735": [
+"To Dead Man's Land\\eFG",
+false
+],
+"TT-15737": [
+"To the Tomb of the Sun\\eFG",
+false
+],
+"TT-15743": [
+"A Warrior in the Woods",
+true
+],
+"TT-15691": [
+"Have at the monsters in Harba\\eFG",
+false
+],
+"TT-15693": [
+"Annihilate the monsters in Ingenia\\eFG",
+false
+],
+"TT-15695": [
+"Do battle with the monsters in the north of the Great Divide\\eFG",
+false
+],
+"TT-15697": [
+"Do battle with the monsters in the south of the Great Divide\\eFG",
+false
+],
+"TT-15699": [
+"Maul the monsters on Mount Neverest\\eFG",
+false
+],
+"TT-15701": [
+"Accost the monsters in Accordia\\eFG",
+false
+],
+"TT-15703": [
+"Make war with the monsters in the base of the Pinnacle of Peace\\eFG",
+false
+],
+"TT-15705": [
+"Make war with the monsters in the middle floors of the Pinnacle of Peace\\eFG",
+false
+],
+"TT-15707": [
+"Make war with the monsters upstairs in the Pinnacle of Peace\\eFG",
+false
+],
+"TT-15716": [
+"\\eF4\\eI001 has been chosen for a challenge given only to the greatest of thieves. Should \\eE000he\\eE300she\\eE401 excel in this trial, \\eE000he\\eE300she\\eE401 will receive a reward that will prove invaluable in \\eE000his\\eE300her\\eE401 line of...‘work’.",
+false
+],
+"TT-15719": [
+"Make your way to Gragwort's Grotto.",
+false
+],
+"TT-15721": [
+"Gragwort's got a new challenge for you\\eMVone that will open up a certain secret area in the Frosty Foothills. But be warned\\eMVyou can only take this one alone\\eFG",
+false
+],
+"TT-15723": [
+"A massive monster with a colossal club has appeared out of nowhere. If someone doesn't stop it soon, Harba's going to have one heck of a problem\\eFG",
+false
+],
+"TT-15726": [
+"Make your way to Blacka Pastures by teleportal.",
+false
+],
+"TT-15728": [
+"Make your way to the Damned Dunes by teleportal.",
+false
+],
+"TT-15730": [
+"Make your way to the Darkwood by teleportal.",
+false
+],
+"TT-15732": [
+"Make your way to Blackrock Ravine by teleportal.",
+false
+],
+"TT-15734": [
+"Make your way to the Fetid Foothills by teleportal.",
+false
+],
+"TT-15736": [
+"Make your way to Dead Man's Land by teleportal.",
+false
+],
+"TT-15738": [
+"Make your way to the Chamber of Prophecy by teleportal.",
+true
+],
+"TT-15744": [
+"Somewhere in the fearsome Wildwood, you can find a beautiful stone to use as material for a present. Explore the forest in place of the spirited girl and find the material she's after!",
+true
+],
+"TT-16542": [
+"Dragon Quest I",
+false
+],
+"TT-16543": [
+"Dragon Quest I",
+false
+],
+"TT-16544": [
+"Dragon Quest II",
+true
+],
+"TT-16545": [
+"Dragon Quest II",
+true
+],
+"TT-17192": [
+"would-be weapon of wonder shards",
+true
+],
+"TT-17183": [
+"Have this appraised to see what weapon it can become.",
+false
+],
+"TT-17191": [
+"Have this appraised to see what weapon it can become.",
+false
+],
+"TT-17193": [
+"Collect enough of these to restore a weapon.",
+true
+],
+"TT-17230": [
+"crystal shard",
+true
+],
+"TT-17232": [
+"handmade medal",
+true
+],
+"TT-18309": [
+"Defensive Effects Boosted with Swords",
+true
+],
+"TT-18669": [
+"Critical crazy\\eFG Critical hit chance greatly increased\\eFG",
+false
+],
+"TT-18670": [
+"Free spells and abilities\\eFG 0 MP cost for all skills\\eFG",
+false
+],
+"TT-18671": [
+"Turbo tension\\eFG Tension will build up faster\\eFG",
+false
+],
+"TT-18672": [
+"Active ingredients\\eFG Foes will drop loads more ingredients\\eFG",
+false
+],
+"TT-18737": [
+"Healing and Reviving",
+false
+],
+"TT-18738": [
+"Spoils",
+false
+],
+"TT-18740": [
+"The World Between Dimensions",
+false
+],
+"TT-18741": [
+"Multiplayer",
+false
+],
+"TT-18742": [
+"Story Co-Op Mode",
+false
+],
+"TT-18743": [
+"Ragnar",
+true
+],
+"TT-18744": [
+"Support",
+true
+],
+"TT-18751": [
+"Setting Out on an Adventure",
+true
+],
+"TT-19602": [
+"Adventure in \"DRAGON QUEST HEROES II: Twin Kings and the Prophecy's End\"?",
+true
+],
+"TT-19613": [
+"Lv.",
+false
+],
+"TT-20276": [
+"\\eP3 Release All",
+true
+],
+"TT-21776": [
+"Dhuran and the jamirus are cloaked in the Cover of Darkness\\eFG",
+false
+],
+"TT-21777": [
+"Unused",
+false
+],
+"TT-21778": [
+"Unused",
+false
+],
+"TT-21779": [
+"Unused",
+false
+],
+"TT-21780": [
+"Unused",
+false
+],
+"TT-21781": [
+"Unused",
+false
+],
+"TT-21783": [
+"\\eF4\\eI651 is down to half health\\eFG",
+false
+],
+"TT-21784": [
+"\\eF4\\eI651 is on \\eE051his\\eE151her\\eE251its\\eE451 last legs\\eFG",
+false
+],
+"TT-21785": [
+"\\eF4\\eI651 has teleported to somewhere else\\eFG",
+false
+],
+"TT-21786": [
+"Defeat the dungeon master within 15 minutes\\eFG",
+false
+],
+"TT-21787": [
+"\\eF4\\eI651 orders \\eE051his\\eE151her\\eE251its\\eE451 underlings to redouble their attack\\eFG",
+false
+],
+"TT-21788": [
+"The monsters' strength goes through the roof\\eFG",
+false
+],
+"TT-21795": [
+"Press on down the path in search of the crystal shards!",
+true
+],
+"TT-21799": [
+"Head east through the forest!",
+true
+],
+"TT-21800": [
+"The entrance has been sealed!",
+true
+],
+"TT-21802": [
+"%s has lent Healix their strength!",
+true
+],
+"TT-21803": [
+"%s and the others have lent Healix their strength!",
+true
+],
+"TT-21804": [
+"Dunisian ambushers have appeared!",
+true
+],
+"TT-21869": [
+"I'm casting Kazapple\\eFG",
+false
+],
+"TT-21870": [
+"I'm with you\\eFG",
+false
+],
+"TT-21871": [
+"Not enough tension!",
+true
+],
+"TT-21874": [
+"Unused",
+true
+],
+"TT-21878": [
+"Weakened the enemy's strength!",
+true
+],
+"TT-22054": [
+"Defeat the masked marauder in the woods\\eFG",
+false
+],
+"TT-22056": [
+"Unused",
+true
+],
+"TT-22058": [
+"Meet up with the kind-hearted soldier!",
+true
+],
+"TT-26373": [
+"A tree that took root in the underworld many millennia ago, and developed into a deciduous demon.",
+false
+],
+"TT-26375": [
+"These monstrous muggers are particularly persistent, pursuing their prey to the ends of the earth.",
+false
+],
+"TT-26377": [
+"Reptilian all-rounders who aren't only experts in sword and shield, but at slinging spells too.",
+false
+],
+"TT-26379": [
+"Hadean horsemen who ride hell-sent steeds, and condemn enemies to death with their lethal lances.",
+false
+],
+"TT-26381": [
+"Don't be fooled by its avian appearance\\eMVthis beast is no birdbrain. It excels at arts both martial and liberal.",
+false
+],
+"TT-26383": [
+"A malevolent minister who preaches at the pulpit of pain, converting his congregation to ashes with unholy hexes.",
+false
+],
+"TT-26385": [
+"A titanic, tree-trunk-wielding fiend that strikes terror into the hearts of even the hardiest adventurers.",
+false
+],
+"TT-26387": [
+"An abandoned suit of blood-red armour infused with evil energies in order to bring it back to life.",
+false
+],
+"TT-26389": [
+"The biggest, baddest member of the flying feline family. It shreds its enemies without showing any remorse at all.",
+false
+],
+"TT-26391": [
+"A monstrous monarch who was sealed inside a magic lamp. He'll grant your wishes, but at a painful price.",
+false
+],
+"TT-26393": [
+"Wearing crimson cowls and wielding golden bows, these bodkin bowmasters turn their prey into pincushions.",
+false
+],
+"TT-26395": [
+"The cursed incantation Kazammle given physical form. Being made of pure magic, it can sling the strongest spells.",
+false
+],
+"TT-26397": [
+"The fiend who fomented the War of Kings, and brought the Seven Realms to the brink of obliteration.",
+false
+],
+"TT-26399": [
+"A fire-breathing beast with shining cerulean scales. They live the longest of all the dragon family.",
+false
+],
+"TT-26401": [
+"Demonic dictators who bully other beasts with their superior strength and magical might.",
+false
+],
+"TT-26403": [
+"Fun-loving fiends who love nothing better than whacking away with their massive mallets.",
+false
+],
+"TT-26405": [
+"A tyrant among trolls who rules over his fellow fiends with an iron fist...and a wooden club.",
+false
+],
+"TT-26407": [
+"War-like lizards who wield incendiary axes. Their scarlet scales are so strong, only the hardest hits can hurt them.",
+false
+],
+"TT-26409": [
+"After plunging the corrupted Cup of Kings into his chest, Fractos took on this ferocious final form.",
+false
+],
+"TT-26411": [
+"Buried bodies brought back to some semblance of life. Strike and slice all you like\\eMVtheir undead flesh feels no pain.",
+false
+],
+"TT-26413": [
+"Empty suits of armour possessed by the souls of soldiers, and fated to fight till their deaths are avenged.",
+false
+],
+"TT-26415": [
+"Half bat, half baboon, all bad. They're so aggressive, they'll attack anything they see.",
+false
+],
+"TT-26417": [
+"Rage-fuelled relatives of the hellion whose furiously flailing arms are a heck of a health hazard.",
+false
+],
+"TT-26419": [
+"The undisputed champion of the underworld. His mastery of magic and martial arts is a result of his tireless training.",
+false
+],
+"TT-26421": [
+"A hirsute hustler who creates incorporeal copies of himself to confuse and confound his enemies.",
+false
+],
+"TT-26423": [
+"A dread demon who desires nothing but power, and seeks out the strongest sparring partners to perfect his art.",
+false
+],
+"TT-26425": [
+"One of the four gruesome guardians who watch over the entrance to the throne room of the Black Manse.",
+false
+],
+"TT-26427": [
+"Ferocious felines with bright white coats who pounce on passing adventurers and put them through their paces.",
+false
+],
+"TT-26429": [
+"The Supreme Sovereign of the Seven Realms. His benevolence has been replaced by brutal ambition.",
+false
+],
+"TT-26431": [
+"The ultimate in automatic mayhem. It draws its enemies in before annihilating them in one fell swoop.",
+false
+],
+"TT-26433": [
+"As Lord of the Underworld, he discovered the Secret of Evolution, and used it to become the ultimate life form.",
+false
+],
+"TT-26435": [
+"The terrifying true form of the doyen of dragons, whose blistering breath obliterates all who oppose him.",
+false
+],
+"TT-26437": [
+"A legendary god of destruction said to bring ruin to the world. Its blows from four hands pulverise everything in their path.",
+true
+],
+"TT-26374": [
+"Some believe its leaves can grant eternal life, and pluck them from its crown, creating an ever-expanding bald spot.",
+false
+],
+"TT-26378": [
+"Some say they studied sorcery under a wicked wight king in their quest to become the strongest saurian soldiers.",
+false
+],
+"TT-26380": [
+"Their mounts are a magnificent maroon, and enjoy making mincemeat of any who get in their way.",
+false
+],
+"TT-26382": [
+"It once served a demon king, stirring its fellow fiends into a frenzy with its rousing oration.",
+false
+],
+"TT-26384": [
+"He was once a faithful servant of the Goddess, till his lust for power made him stray from the pious path.",
+false
+],
+"TT-26386": [
+"One once served the Master of Monsterkind, and used wicked wiles to hoodwink the hero who was after its head.",
+false
+],
+"TT-26388": [
+"It's far too big to fit a normal knight, but the mystery of who once wore it is one that has yet to be solved.",
+false
+],
+"TT-26390": [
+"Its cruel claws and ferocious fangs can rip any armour to ribbons\\eMVso watch out\\eFG",
+false
+],
+"TT-26392": [
+"Though he's called a ‘high’ djinks, his position in the pecking order of powerful monsters is pretty low overall.",
+false
+],
+"TT-26394": [
+"Some say their scarlet snoods are dyed with the blood of their enemies, while others insist it's just beetroot.",
+false
+],
+"TT-26396": [
+"The foremost mages in the netherworld combined their powers to beget this being. No wonder it's so puffed-up.",
+false
+],
+"TT-26398": [
+"He became a demon, and after biding his time for a thousand years, returned to exact his revenge.",
+false
+],
+"TT-26400": [
+"It's not known if they're born with blue scales, or if they change as they age\\eMVnobody's ever seen a baby one.",
+false
+],
+"TT-26402": [
+"When their horns drop off, it's a sign that their time is nigh, so they slip off to a secluded spot and meet their maker.",
+false
+],
+"TT-26404": [
+"Their dinky, inky eyes are deep enough to swim in, and blend beautifully with their jet-black bodies.",
+false
+],
+"TT-26406": [
+"They're engaged in a ceaseless struggle with their ‘stout’ cousins over who has the top spot in troll society.",
+false
+],
+"TT-26408": [
+"They've acquired a reputation as expert axemen, but actually, they just wave their weapons around willy-nilly.",
+false
+],
+"TT-26410": [
+"Now that his strength exceeds that of the gods themselves, he plans to reduce the Seven Realms to rubble.",
+false
+],
+"TT-26412": [
+"They may be teeming with toxins, but their bodies are so rotten anyway that it doesn't make a difference.",
+false
+],
+"TT-26414": [
+"The armour itself was forged in an infernal furnace\\eMVrumour has it that they mass produce them in purgatory.",
+false
+],
+"TT-26418": [
+"They're beastly brutes who love nothing better than ripping their enemies limb from limb. Stay well away.",
+false
+],
+"TT-26420": [
+"He cuts a fine figure in his crimson cape\\eMVa monstrous matador who makes all the other monsters say ‘olé\\eFG’",
+false
+],
+"TT-26422": [
+"He was once beaten black and blue by a petite princess, and dreams of the day that he can return the favour.",
+false
+],
+"TT-26424": [
+"Was once allied with a certain Archfiend, but was bested by a worthy warrior in his flying fortress.",
+false
+],
+"TT-26426": [
+"His master, Fractos, keeps him hungry for human flesh, so his tummy is always rumbling.",
+false
+],
+"TT-26428": [
+"They blind unwary adversaries with their beauty before sealing the deal with their talons and teeth.",
+false
+],
+"TT-26430": [
+"Fractos disguised himself as the King's twin as part of his plot to trick him into annihilating humankind.",
+false
+],
+"TT-26432": [
+"Its inventor feared its apocalyptic power, so production never passed the prototype phase.",
+false
+],
+"TT-26434": [
+"Fearing his new-found power, the forces of good sealed him away in an endless slumber, sabres still in hand.",
+false
+],
+"TT-26436": [
+"He often offers heroes half the world in return for their allegiance\\eMVbut anyone who accepts is never seen again...",
+false
+],
+"TT-26438": [
+"Its favourite meal is the lives of those who worship it. The more lives it devours, the stronger it is said to grow.",
+true
+],
+"TT-26724": [
+"It seems you are in need of succour\\eFG",
+false
+],
+"TT-26727": [
+"I won't lose, mojya!",
+true
+],
+"TT-26729": [
+"I won't lose, copy!",
+true
+],
+"TT-26730": [
+"Hrrrngh!",
+true
+],
+"TT-26732": [
+"Consider it done!",
+true
+],
+"TT-26734": [
+"Let's play again!",
+true
+],
+"TT-13284": [
+"there was a very special world where humans and monsters",
+false
+],
+"TT-13285": [
+"lived together in peace.",
+false
+],
+"TT-13286": [
+"In the majestic city of Arba, which stood at the centre of that world,",
+false
+],
+"TT-13287": [
+"the most important festival of the year was just beginning,",
+false
+],
+"TT-13306": [
+"I will circle around to the rear of the castle",
+false
+],
+"TT-13307": [
+"and assess the situation.",
+false
+],
+"TT-13308": [
+"You, meanwhile, will approach from the front, and\\eMU",
+false
+],
+"TT-13320": [
+"Right. You and I must stand fast",
+false
+],
+"TT-13321": [
+"while His Majesty and Healix fall back toward the throne.",
+false
+],
+"TT-13324": [
+"The other will hold position,",
+false
+],
+"TT-13325": [
+"and protect King Doric from any who make it through the onslaught.",
+false
+],
+"TT-13327": [
+"If my assessment of the situation is correct, they will divide their forces into several groups,",
+false
+],
+"TT-13328": [
+"and attack in waves.",
+false
+],
+"TT-13329": [
+"Each time they do so, one of us must guard His Majesty while the other renews the onslaught.",
+false
+],
+"TT-13330": [
+"By alternating our roles,",
+false
+],
+"TT-13331": [
+"we shall be able to conserve energy, and keep the enemy at bay indefinitely. Only\\eMU",
+false
+],
+"TT-13332": [
+"Really? You're still talking?",
+false
+],
+"TT-13333": [
+"Thanks for the master plan, but if it's all the same to you,",
+false
+],
+"TT-13334": [
+"I'm going to go and batter those monsters before they get to the King!",
+false
+],
+"TT-13335": [
+"Why, you\\eMU!",
+false
+],
+"TT-13336": [
+"To rush in without a sound strategy is pure folly!",
+false
+],
+"TT-13339": [
+"Nay, let we three",
+false
+],
+"TT-13340": [
+"stand and fight side by side!",
+false
+],
+"TT-13341": [
+"Now, to arms, friends!",
+false
+],
+"TT-13342": [
+"For Arba!",
+false
+],
+"TT-13343": [
+"Ahhh!",
+false
+],
+"TT-13344": [
+"Not much further now!",
+false
+],
+"TT-13355": [
+"If I am not much mistaken,",
+false
+],
+"TT-13356": [
+"this battle was but the first of many.",
+false
+],
+"TT-13357": [
+"We have rid the capital of monsters, yes\\eMUbut",
+false
+],
+"TT-13358": [
+"this is no more than a temporary solution.",
+false
+],
+"TT-13359": [
+"It is but a matter of time before their allies outside the city launch another assault.",
+false
+],
+"TT-13361": [
+"Which means...",
+true
+],
+"TT-13363": [
+"What you're saying is,",
+false
+],
+"TT-13364": [
+"all the other towns and villages in the world may be in trouble too.",
+false
+],
+"TT-13367": [
+"Fear not, Your Majesty.",
+false
+],
+"TT-13368": [
+"I have devised the perfect strategy.",
+false
+],
+"TT-13370": [
+"But of course!",
+false
+],
+"TT-13371": [
+"Caliburgh! Home of mages, inventors and workers of wonder!",
+false
+],
+"TT-13382": [
+"Into the town we go!",
+true
+],
+"TT-13392": [
+"That was a close shave, wasn't it?",
+false
+],
+"TT-13393": [
+"Confound it.",
+false
+],
+"TT-13394": [
+"My strategy did not account for the intervention of a third party...",
+false
+],
+"TT-13395": [
+"Oh wow! That was amazing!",
+false
+],
+"TT-13396": [
+"You really saved our bacon! Thank you so much!",
+false
+],
+"TT-13397": [
+"Fool! We have yet to establish if this woman is friend or foe!",
+false
+],
+"TT-13399": [
+"I don't believe we've had the pleasure, have we?",
+true
+],
+"TT-13414": [
+"But first,",
+false
+],
+"TT-13415": [
+"you must help us find our way around Caliburgh.",
+false
+],
+"TT-13416": [
+"If we are to protect this place,",
+false
+],
+"TT-13417": [
+"we shall have need of your incomparable talents!",
+false
+],
+"TT-13420": [
+"This town is brimming with my research.",
+true
+],
+"TT-13421": [
+"And to watch my darling inventions being smashed to pieces, one by one...",
+true
+],
+"TT-13422": [
+"I'm not about to stand by and watch while these monsters dismantle this town.",
+false
+],
+"TT-13423": [
+"Oh! I've got a little something for you.",
+false
+],
+"TT-13427": [
+"and it pops right out at you.",
+true
+],
+"TT-13428": [
+"You can use these coins, or ‘monster medals’, as I call them,",
+false
+],
+"TT-13429": [
+"to summon those same monsters",
+false
+],
+"TT-13430": [
+"to fight for you whenever you feel like it.",
+false
+],
+"TT-13433": [
+"Okay, time to put the theory into practice!",
+false
+],
+"TT-13434": [
+"Well, go on! Give your new-found friend a call!",
+false
+],
+"TT-13435": [
+"Ha! That's the end of that!",
+false
+],
+"TT-13445": [
+"Begone with you!",
+false
+],
+"TT-13446": [
+"Yahoooy! Did you witness my prowess?",
+false
+],
+"TT-13454": [
+"Besides, do you mean to inform your tsarevna",
+false
+],
+"TT-13455": [
+"that you are without belief in her?",
+false
+],
+"TT-13457": [
+"I have admired\\eMU Ah, I mean, of course, witnessed,",
+false
+],
+"TT-13458": [
+"at first hand many times your\\eMU",
+false
+],
+"TT-13476": [
+"I see. The thing is, there's no such place.",
+false
+],
+"TT-13477": [
+"Not in our world, at any rate...",
+false
+],
+"TT-13484": [
+"Disregard his babblings.",
+false
+],
+"TT-13485": [
+"These monsters\\eMUyou say they were not always so much crazed, yes?",
+false
+],
+"TT-13489": [
+"Having managed to avert a crisis there,",
+false
+],
+"TT-13490": [
+"we came here, only to find the same sorry state of affairs.",
+false
+],
+"TT-13493": [
+"We must make haste and save my loyal subjects!",
+false
+],
+"TT-13494": [
+"Kiryl...",
+false
+],
+"TT-13495": [
+"What say you that we accompany these fine heroes on their noble quest?",
+false
+],
+"TT-13502": [
+"With such stout-hearted companions beside us,",
+false
+],
+"TT-13503": [
+"our doughty band shall be all the stronger!",
+false
+],
+"TT-13508": [
+"Hmmm... So the time has come at last",
+false
+],
+"TT-13509": [
+"to taste the fruit of your long years of labour, eh?",
+false
+],
+"TT-13512": [
+"Time to fly, my beautiful Stonecloud! Full steam ahead!",
+false
+],
+"TT-13513": [
+"Bravo, my friend.",
+false
+],
+"TT-13514": [
+"You are the first to try me so thoroughly.",
+false
+],
+"TT-13527": [
+"Hm hm hm hm!",
+false
+],
+"TT-13528": [
+"Is it really to be so pathetically easy?",
+false
+],
+"TT-13533": [
+"Know this, Lightlings\\eMUnow that I have found you,",
+false
+],
+"TT-13534": [
+"your days are numbered.",
+false
+],
+"TT-13545": [
+"I'm going to help him whether you like it or not!",
+false
+],
+"TT-13557": [
+"Now, now, boys!",
+false
+],
+"TT-13558": [
+"It's clear you're both prize specimens.",
+false
+],
+"TT-13564": [
+"Someone who somehow ended up here",
+false
+],
+"TT-13565": [
+"in your world trying to find it.",
+false
+],
+"TT-13566": [
+"Hmmm...",
+false
+],
+"TT-13567": [
+"Another visitor from a realm beyond our own?",
+false
+],
+"TT-13569": [
+"Friend\\eMUwe humble few journey on a righteous quest",
+false
+],
+"TT-13570": [
+"to free towns such as this from monstrous occupation.",
+false
+],
+"TT-13572": [
+"An ally of your standing would surely",
+false
+],
+"TT-13573": [
+"bring much in the way of confidence!",
+false
+],
+"TT-13579": [
+"W-Waaah!",
+false
+],
+"TT-13580": [
+"Th-There's all monsters in the way!",
+false
+],
+"TT-13581": [
+"They advance from behind also!",
+false
+],
+"TT-13582": [
+"Could they have traced our footprints!?",
+false
+],
+"TT-13583": [
+"Looks like they have us surrounded...",
+false
+],
+"TT-13584": [
+"This doesn't look good, does it?",
+false
+],
+"TT-13585": [
+"...Go on then, let's hear it.",
+false
+],
+"TT-13591": [
+"Basically, you want us to lure them",
+false
+],
+"TT-13592": [
+"into a pincer movement and smash them to bits, right?",
+false
+],
+"TT-13602": [
+"Haaah! That was fun, wasn't it?",
+false
+],
+"TT-13603": [
+"...Hm?",
+false
+],
+"TT-13604": [
+"Ohhh...you don't think I overdid it a little, do you?",
+false
+],
+"TT-13618": [
+"...Let's say a ‘friend’ of ours asked us",
+false
+],
+"TT-13619": [
+"to come and investigate why.",
+false
+],
+"TT-13622": [
+"Intriguing... Unlike Terry and Alena,",
+false
+],
+"TT-13623": [
+"our new arrivals are plainly aware of our plight.",
+false
+],
+"TT-13650": [
+"Just goes to show ya, teamwork's wot it's all about!",
+false
+],
+"TT-13651": [
+"You can say that again!",
+false
+],
+"TT-13652": [
+"Oh, look\\eMUsomeone's coming this way.",
+false
+],
+"TT-13653": [
+"Well met, old friend! You escaped unscathed!",
+false
+],
+"TT-13654": [
+"Could it be? King Doric!",
+false
+],
+"TT-13655": [
+"I saw that a band of brave warriors had come to our rescue,",
+false
+],
+"TT-13656": [
+"but I never imagined that you would be at its head.",
+false
+],
+"TT-13657": [
+"You have delivered us from certain doom, and for that you have our undying thanks.",
+false
+],
+"TT-13658": [
+"Your bravery, your unwavering resolve and your readiness to lead from the front line of battle",
+false
+],
+"TT-13659": [
+"must surely please the spirits.",
+false
+],
+"TT-13662": [
+"And yet, your presence in far-flung Sylvea",
+false
+],
+"TT-13663": [
+"must surely bespeak some wider ill...",
+false
+],
+"TT-13664": [
+"Do monsters run amok in other places in our realm?",
+false
+],
+"TT-13665": [
+"The capital, even?",
+false
+],
+"TT-13668": [
+"My companions and I journey in search of the cause,",
+false
+],
+"TT-13669": [
+"granting succour where we can.",
+false
+],
+"TT-13672": [
+"Might you be able to shed some light",
+false
+],
+"TT-13673": [
+"on what caused all of this?",
+false
+],
+"TT-13689": [
+"Long, long ago, two treasures were forged,",
+false
+],
+"TT-13690": [
+"in order that the forces of light and darkness might be kept in check.",
+false
+],
+"TT-13691": [
+"The brighter half of this fated pairing",
+false
+],
+"TT-13692": [
+"came to be known as the Circle of Light.",
+false
+],
+"TT-13694": [
+"I had thought that, were we to locate the Circle,",
+false
+],
+"TT-13695": [
+"we might also find a means of curing the malady afflicting monsterkind...",
+false
+],
+"TT-13696": [
+"...or so I had thought.",
+true
+],
+"TT-13706": [
+"...Is that what you're saying?",
+true
+],
+"TT-13710": [
+"Heh heh... To be honest,",
+false
+],
+"TT-13711": [
+"I was just thinkin' 'ow it'd break me 'eart to say goodbye to little Bluey so soon.",
+false
+],
+"TT-13713": [
+"Let us venture forth as one,",
+false
+],
+"TT-13714": [
+"and together solve the mystery of monsterkind's madness!",
+false
+],
+"TT-13722": [
+"I en't about to let us get got after all we been through!",
+false
+],
+"TT-13723": [
+"And neither am I!",
+false
+],
+"TT-13724": [
+"We have someone special to be getting back to, after all!",
+false
+],
+"TT-13725": [
+"Those two look like they can handle themselves.",
+false
+],
+"TT-13726": [
+"But it won't make any difference. Not against numbers like that.",
+false
+],
+"TT-13727": [
+"We're in real danger if this goes on.",
+true
+],
+"TT-13728": [
+"Hmmm...",
+false
+],
+"TT-13739": [
+"Thought I was done for,",
+false
+],
+"TT-13740": [
+"I did\\eMUonly for these two to appear out of nowhere",
+false
+],
+"TT-13741": [
+"and rescue me!",
+false
+],
+"TT-13751": [
+"This place, it...it doesn't look like",
+false
+],
+"TT-13752": [
+"anywhere we've ever been in our world...",
+false
+],
+"TT-13755": [
+"I am Doric,",
+false
+],
+"TT-13756": [
+"king and ruler of this most marvellous of realms!",
+false
+],
+"TT-13757": [
+"The realm is in grave peril, you see.",
+true
+],
+"TT-13760": [
+"We band of brave adventurers",
+false
+],
+"TT-13761": [
+"would put an end to this woeful state of affairs!",
+false
+],
+"TT-13767": [
+"And we need to find the Foreman",
+false
+],
+"TT-13768": [
+"and his daughter's fiancé while we're at it.",
+false
+],
+"TT-13777": [
+"Basically, we need to get rid of all the monsters as quickly as possible,",
+false
+],
+"TT-13778": [
+"and find the Foreman and Beryl’s fiancé, right?",
+false
+],
+"TT-13808": [
+"Were it possible, I would have come sooner, but",
+false
+],
+"TT-13809": [
+"alas, our entire realm is under siege...",
+false
+],
+"TT-13810": [
+"Hmm... So it wasn't just our monsters who turned,",
+false
+],
+"TT-13811": [
+"then\\eMUit was the whole lot of them...",
+false
+],
+"TT-13816": [
+"Now think carefully,",
+false
+],
+"TT-13817": [
+"friend\\eMUknow you of anything which might explain this beastly business?",
+false
+],
+"TT-13818": [
+"There is a legend",
+false
+],
+"TT-13819": [
+"passed down by my people...",
+false
+],
+"TT-13822": [
+"The night he brings devours the light,",
+false
+],
+"TT-13823": [
+"fills hearts once pure with seething spite...",
+false
+],
+"TT-13824": [
+"‘Our safety on his sleep depends,",
+false
+],
+"TT-13825": [
+"for with his waking comes the end...",
+false
+],
+"TT-13828": [
+"It's from a book",
+false
+],
+"TT-13829": [
+"I used to read when I was a child.",
+false
+],
+"TT-13830": [
+"I was always fascinated by it. But I didn't even know I knew the words until now.",
+false
+],
+"TT-13832": [
+"That's the same rhyme",
+false
+],
+"TT-13833": [
+"alright\\eMUword for ancient word.",
+false
+],
+"TT-13838": [
+"Then does that mean this dragon that's supposed to have been left well alone",
+false
+],
+"TT-13839": [
+"might actually be waking up...?",
+false
+],
+"TT-13840": [
+"Well, it's an old tale, as I say,",
+false
+],
+"TT-13841": [
+"so there's no knowing how much truth might be in it...",
+false
+],
+"TT-13848": [
+"Whatever's goin' on in this world,",
+false
+],
+"TT-13849": [
+"it en't good.",
+false
+],
+"TT-13850": [
+"We can't just leave you to face it on your own... We want to help.",
+false
+],
+"TT-13852": [
+"Didn't you say you had something urgent",
+false
+],
+"TT-13853": [
+"to be getting back to in your world?",
+false
+],
+"TT-13854": [
+"Yes...",
+false
+],
+"TT-13855": [
+"We do...but knowing of the peril your world faces...",
+false
+],
+"TT-13866": [
+"Huh?",
+false
+],
+"TT-13867": [
+"So you've flown in a hot-air balloon before then, have you?",
+false
+],
+"TT-13868": [
+"Mm-hm!",
+false
+],
+"TT-13869": [
+"But it was a cramped and unspacious experience...",
+false
+],
+"TT-13876": [
+"Fear not, Kiryl.",
+false
+],
+"TT-13877": [
+"I have devised the perfect strategy to combat your fear of high places.",
+false
+],
+"TT-13889": [
+"Oh! Bluey...",
+false
+],
+"TT-13890": [
+"Crikey! Wot the 'eck's 'is problem?",
+false
+],
+"TT-13905": [
+"So, despite your protestations to the contrary...you were",
+false
+],
+"TT-13906": [
+"with the Lightlings all along?",
+false
+],
+"TT-13908": [
+"Figured they'd lead me",
+false
+],
+"TT-13909": [
+"straight to you\\eMUand they sure didn't disappoint.",
+false
+],
+"TT-13910": [
+"It seemed rather convenient in other ways, too.",
+true
+],
+"TT-13911": [
+"Time to pick up where we left off. Let's go!",
+false
+],
+"TT-13913": [
+"Prior to combat, let us make inquiries of him",
+false
+],
+"TT-13914": [
+"and determine his identity!",
+false
+],
+"TT-13921": [
+"The Children of the Night?",
+false
+],
+"TT-13922": [
+"Isla spoke of a force...",
+false
+],
+"TT-13926": [
+"of the centuries of oppression my people have suffered... at the hands of your forebears.",
+false
+],
+"TT-13927": [
+"Surely you know of it, naturally?",
+true
+],
+"TT-13928": [
+"A long, long time ago, under the guidance of the Goddess, your noble ancestors conspired to attack the father of the Children of Night: the great black dragon.",
+false
+],
+"TT-13932": [
+"And monsters began to forget",
+false
+],
+"TT-13933": [
+"their aeons-old enmity with man...",
+false
+],
+"TT-13935": [
+"What? Are you saying that...that",
+false
+],
+"TT-13936": [
+"monsters are MEANT to attack humans?",
+false
+],
+"TT-13937": [
+"I refuse to believe it! It's not in their nature!",
+false
+],
+"TT-13941": [
+"Its true form has been lost!",
+true
+],
+"TT-13942": [
+"I crave but one thing: that the natural balance be restored.",
+false
+],
+"TT-13954": [
+"To cast the Children of Light into darkness...",
+true
+],
+"TT-13955": [
+"The only way to plunge Yggdrasil into darkness... is to plunge the Children of Light into darkness also.",
+false
+],
+"TT-13956": [
+"Heh heh heh! Now...down you go...",
+false
+],
+"TT-13957": [
+"to the blackest depths of night!",
+false
+],
+"TT-13958": [
+"No, I won't let you do that!",
+false
+],
+"TT-13959": [
+"It's time for this slime to shiiine!",
+false
+],
+"TT-13969": [
+"It will not take long for the blackness to seep down...and",
+false
+],
+"TT-13970": [
+"gain a stranglehold on Yggdrasil's roots.",
+false
+],
+"TT-14002": [
+"They have just seen someone they hold dear",
+false
+],
+"TT-14003": [
+"wrenched unfairly from them...",
+false
+],
+"TT-14009": [
+"The one who deserves the blame...",
+true
+],
+"TT-14010": [
+"If anyone is at fault here...it is I.",
+false
+],
+"TT-14011": [
+"Surely not, Sire...",
+false
+],
+"TT-14012": [
+"Your Majesty?",
+false
+],
+"TT-14014": [
+"Warriors...charged with the sacred task",
+false
+],
+"TT-14015": [
+"of protecting the Children of the Light:",
+false
+],
+"TT-14017": [
+"And...",
+true
+],
+"TT-14019": [
+"Being such, it has ever been my sworn duty...to protect the two of you,",
+false
+],
+"TT-14020": [
+"come what may.",
+false
+],
+"TT-14021": [
+"You, Sire?",
+false
+],
+"TT-14022": [
+"A ruler of men...charged with protecting mere soldiers such as ourselves?",
+false
+],
+"TT-14037": [
+"When you say ‘the Goddess’\\eMUwould I be right in thinking you mean",
+false
+],
+"TT-14038": [
+"the same Goddess who sealed away the dark dragon?",
+false
+],
+"TT-14040": [
+"There is a place in this wondrous world of ours where the Children of Light",
+false
+],
+"TT-14041": [
+"may go to hear Her speak.",
+false
+],
+"TT-14043": [
+"I have never visited the hallowed spire myself,",
+false
+],
+"TT-14044": [
+"but legends tell that at its very top stands an altar wherein the Goddess dwells.",
+false
+],
+"TT-14045": [
+"\\eE000If there is a chance, however remote...\\eE300So if we go there, we might be able to save Yggdrasil,\\eE400",
+false
+],
+"TT-14046": [
+"that she and Yggdrasil",
+false
+],
+"TT-14047": [
+"might yet be spared...",
+false
+],
+"TT-14048": [
+"that we might learn how to save Yggdrasil,",
+true
+],
+"TT-14053": [
+"I will adhere to you",
+false
+],
+"TT-14054": [
+"until our journey's very end, as shall we all!",
+false
+],
+"TT-14068": [
+"Then we must fight. We cannot let our only hope of saving her be lost.",
+false
+],
+"TT-14069": [
+"Cease and desist, fiend!",
+false
+],
+"TT-14101": [
+"you shall prevail,",
+false
+],
+"TT-14102": [
+"and the true power of the Children of the Light shall be yours to command...",
+false
+],
+"TT-14114": [
+"He would have us believe that the imprisonment of the dark dragon",
+false
+],
+"TT-14115": [
+"has caused our world's true nature to become distorted.",
+false
+],
+"TT-14117": [
+"all so the dark dragon may rise again, he says...",
+true
+],
+"TT-14118": [
+"Could it be true?",
+false
+],
+"TT-14119": [
+"Could the balance of our realm really have been corrupted?",
+false
+],
+"TT-14124": [
+"He said that our world had been warped",
+false
+],
+"TT-14125": [
+"because the Children of the Light sealed away the dark dragon.",
+false
+],
+"TT-14126": [
+"That's why he flooded Yggdrasil with darkness,",
+false
+],
+"TT-14127": [
+"and why he wants to bring the dragon back.",
+false
+],
+"TT-14128": [
+"Could it be true?",
+false
+],
+"TT-14129": [
+"Was he right when he said the world is not the way it should be?",
+false
+],
+"TT-14130": [
+"Many, many aeons ago, a pact was made...",
+false
+],
+"TT-14131": [
+"Shadroth and I were to maintain the balance of dark and light in our realm...",
+false
+],
+"TT-14132": [
+"But as our world matured, and monsters and humans grew greater in number,",
+false
+],
+"TT-14133": [
+"the darkness came",
+false
+],
+"TT-14134": [
+"to outweigh the light...",
+false
+],
+"TT-14136": [
+"And sought to bring the world",
+false
+],
+"TT-14137": [
+"entirely under his dark dominion...",
+false
+],
+"TT-14144": [
+"and within whose great veins that darkness becomes light...",
+false
+],
+"TT-14145": [
+"This is the true story of the struggle between light and dark...",
+false
+],
+"TT-14146": [
+"Of the World Tree's birth...",
+false
+],
+"TT-14147": [
+"So, if Velasco's scheme succeeds,",
+false
+],
+"TT-14148": [
+"the dark dragon will reawaken...",
+false
+],
+"TT-14150": [
+"So...if Velasco's plan succeeds",
+false
+],
+"TT-14151": [
+"and the black dragon comes back,",
+false
+],
+"TT-14161": [
+"However... The Circle of Light, in whose heart my power was sealed,",
+false
+],
+"TT-14162": [
+"will surely aid you in your quest...",
+false
+],
+"TT-14169": [
+"Both the power of the light and its armlet",
+false
+],
+"TT-14170": [
+"can be obtained in an identical location!",
+false
+],
+"TT-14184": [
+"But know that I watch",
+false
+],
+"TT-14185": [
+"over you...always...",
+false
+],
+"TT-14191": [
+"We have to help... We have to do something!",
+false
+],
+"TT-14195": [
+"Indeed! Wherein we shall be tested",
+false
+],
+"TT-14196": [
+"and found entirely worthy of the true power of\\eMU",
+false
+],
+"TT-14214": [
+"One minute I was somewhere else,",
+false
+],
+"TT-14215": [
+"and the next, I wasn't...",
+false
+],
+"TT-14216": [
+"Well, nobody was here,",
+false
+],
+"TT-14217": [
+"and I had no idea where to go,",
+false
+],
+"TT-14218": [
+"so...",
+false
+],
+"TT-14219": [
+"I thought I'd dance a little dance to see if some higher power might show me the way!",
+false
+],
+"TT-14220": [
+"I've been praying for a strong, handsome,",
+false
+],
+"TT-14221": [
+"rich young hero",
+false
+],
+"TT-14222": [
+"who's destined to save the world,",
+false
+],
+"TT-14223": [
+"to come and sweep me off my feet!",
+false
+],
+"TT-14224": [
+"That's what I prayed for.",
+true
+],
+"TT-14233": [
+"This brave warrior is come to take trial,",
+false
+],
+"TT-14234": [
+"and thenceforth to rescue the world from peril!",
+false
+],
+"TT-14236": [
+"Hmmm... Is he now, I wonder?",
+false
+],
+"TT-14237": [
+"Maya, you must be bored to dance here solitarily, no?",
+false
+],
+"TT-14238": [
+"Why not accompany with us, hm?",
+false
+],
+"TT-14239": [
+"We could make great use of your powers!",
+false
+],
+"TT-14240": [
+"It is just as Tsarevna states!",
+false
+],
+"TT-14241": [
+"Though already having many excellent qualities,",
+false
+],
+"TT-14242": [
+"our party has requirement of your premium spells!",
+false
+],
+"TT-14244": [
+"Ahem! Additionally, gentleman to rear of brave hero",
+false
+],
+"TT-14245": [
+"is in fact king of this world, and greatly rich.",
+false
+],
+"TT-14246": [
+"Aiding hero in quest to rescue world",
+false
+],
+"TT-14247": [
+"must surely encourage great generosity in His Majesty, no?",
+false
+],
+"TT-14252": [
+"Ahem, I mean,",
+false
+],
+"TT-14253": [
+"noble heroes!",
+false
+],
+"TT-14256": [
+"Let's get this trial out of the way,",
+false
+],
+"TT-14257": [
+"then you can concentrate on making me rich and exceedingly happy!",
+false
+],
+"TT-14258": [
+"What!? It won't let me through!",
+false
+],
+"TT-14259": [
+"Wait, please! Brave herooo!",
+false
+],
+"TT-14263": [
+"Come, Child of Light\\eMUmake proof of your strength.",
+false
+],
+"TT-14264": [
+"But know that if you fail,",
+false
+],
+"TT-14265": [
+"this shrine shall be your tomb.",
+false
+],
+"TT-14284": [
+"So this is the Hall of Scales\\eMUholy sanctum",
+false
+],
+"TT-14285": [
+"of the Children of Light.",
+false
+],
+"TT-14298": [
+"How dreadful!",
+true
+],
+"TT-14301": [
+"Though I confess I had not foreseen",
+false
+],
+"TT-14302": [
+"that you would unlock your true power so soon.",
+false
+],
+"TT-14303": [
+"But no matter! You will meet your end here,",
+false
+],
+"TT-14304": [
+"I will gain the Circle of Light, and all will be as it should.",
+false
+],
+"TT-14305": [
+"It changes nothing. Nothing whatsoever.",
+false
+],
+"TT-14306": [
+"Yes, I am afraid it is true.",
+false
+],
+"TT-14307": [
+"This is where your story ends.",
+false
+],
+"TT-14308": [
+"You will suffer at the hands",
+false
+],
+"TT-14309": [
+"of one you once held dear, and then...",
+false
+],
+"TT-14314": [
+"You will suffer at the hands",
+false
+],
+"TT-14315": [
+"of one you once held dear, and then...",
+false
+],
+"TT-14317": [
+"HAHAHA!",
+false
+],
+"TT-14318": [
+"HAHAHAHAHAAA!",
+false
+],
+"TT-14319": [
+"Is there no way but to fight her!?",
+false
+],
+"TT-14321": [
+"HAHAHAHAHAAA!",
+false
+],
+"TT-14322": [
+"Ngh...",
+true
+],
+"TT-14325": [
+"Imbue each of your blows with blinding radiance,",
+false
+],
+"TT-14326": [
+"and free your comrade from the darkness.",
+false
+],
+"TT-14336": [
+"You allowed the darkness to swallow you,",
+false
+],
+"TT-14337": [
+"so that I might escape Velasco's trap...",
+false
+],
+"TT-14354": [
+"The Goddess informed us",
+false
+],
+"TT-14355": [
+"that it might be found here in the Shrine.",
+false
+],
+"TT-14361": [
+"Go forth.",
+true
+],
+"TT-14369": [
+"We've been worried sick ever since this lassie appeared out of nowhere",
+false
+],
+"TT-14370": [
+"and went through that door after you!",
+false
+],
+"TT-14375": [
+"Don't tell me\\eMUyou've been sniffing around",
+false
+],
+"TT-14376": [
+"looking for treasure this entire time, haven't you?",
+false
+],
+"TT-14378": [
+"Well, they said the Circle o' Light was 'ere, didn't they,",
+false
+],
+"TT-14379": [
+"so, er, y'know...",
+false
+],
+"TT-14390": [
+"When I found out the things my daddy told me weren't true,",
+false
+],
+"TT-14391": [
+"and my crown wasn't really a treasure, I...",
+false
+],
+"TT-14395": [
+"Found 'im cryin' 'is eyes out in the corner,",
+false
+],
+"TT-14396": [
+"didn't I?",
+false
+],
+"TT-14397": [
+"I... I was so lonely",
+false
+],
+"TT-14398": [
+"all on my own...",
+false
+],
+"TT-14399": [
+"I... I... I just want to be with you!",
+false
+],
+"TT-14410": [
+"What happened to me...?",
+false
+],
+"TT-14411": [
+"You went and sacrificed",
+false
+],
+"TT-14412": [
+"yourself...to stop me being swallowed up by the darkness...",
+false
+],
+"TT-14417": [
+"No, it's me who should be thanking you.",
+false
+],
+"TT-14418": [
+"And not just for that.",
+false
+],
+"TT-14428": [
+"We spoke to the Goddess and She told us",
+false
+],
+"TT-14429": [
+"it might be somewhere down here in the Shrine...?",
+false
+],
+"TT-14435": [
+"Go forth.",
+true
+],
+"TT-14443": [
+"We've been worried sick ever since this laddie appeared out of nowhere",
+false
+],
+"TT-14444": [
+"and went through that door after you!",
+false
+],
+"TT-14449": [
+"Don't tell me\\eMUyou've been sniffing around",
+false
+],
+"TT-14450": [
+"looking for treasure this entire time, haven't you?",
+false
+],
+"TT-14452": [
+"Well, they said the Circle o' Light was 'ere, didn't they,",
+false
+],
+"TT-14453": [
+"so, er, y'know...",
+false
+],
+"TT-14464": [
+"When I found out the things my daddy told me weren't true,",
+false
+],
+"TT-14465": [
+"and my crown wasn't really a treasure, I...",
+false
+],
+"TT-14469": [
+"Found 'im cryin' 'is eyes out in the corner,",
+false
+],
+"TT-14470": [
+"didn't I?",
+false
+],
+"TT-14471": [
+"I... I was so lonely",
+false
+],
+"TT-14472": [
+"all on my own...",
+false
+],
+"TT-14473": [
+"I... I... I just want to be with you!",
+false
+],
+"TT-14501": [
+"So, if we can collect",
+false
+],
+"TT-14502": [
+"some of the dew from the holy tree in Dawnsholm,",
+false
+],
+"TT-14507": [
+"Getting hold of the Tree of Life's dew is...by no means easy.",
+false
+],
+"TT-14508": [
+"The Children of Light, once awakened to their true power...",
+true
+],
+"TT-14510": [
+"...and only then will it yield its dew.",
+true
+],
+"TT-14512": [
+"So that's why now, after the trial...",
+true
+],
+"TT-14518": [
+"So what? It's not exactly like we have much choice, is it?",
+false
+],
+"TT-14519": [
+"It'll be fine!",
+false
+],
+"TT-14520": [
+"We just need to go down there, pray,",
+false
+],
+"TT-14521": [
+"grab the dew and get out of there, right?",
+false
+],
+"TT-14523": [
+"Should ill fortune befall us,",
+false
+],
+"TT-14524": [
+"I shall devise a cunning strategy, and deliver us from peril!",
+false
+],
+"TT-14525": [
+"Indeed!",
+true
+],
+"TT-14534": [
+"All we need do is offer up our prayers,",
+false
+],
+"TT-14535": [
+"and the sacred dew will be ours, yes?",
+false
+],
+"TT-14544": [
+"What he said!",
+false
+],
+"TT-14545": [
+"No idea what strategy he's on about, but...",
+false
+],
+"TT-14565": [
+"As Mediators, it falls to us to protect mighty Yggdrasil,",
+false
+],
+"TT-14566": [
+"and to maintain the balance between dark and light.",
+false
+],
+"TT-14567": [
+"As you know, the World Tree has been tainted by darkness,",
+false
+],
+"TT-14568": [
+"and can no longer function as it should.",
+false
+],
+"TT-14573": [
+"Grandmother\\eMU No, I mean... Grand Mother Mediator.",
+false
+],
+"TT-14574": [
+"Stand aside,",
+false
+],
+"TT-14575": [
+"and let these Children of Light pass.",
+false
+],
+"TT-14593": [
+"Now go on and pray, will ye?",
+false
+],
+"TT-14594": [
+"The Tree'll surely heed",
+false
+],
+"TT-14595": [
+"the pleas of ones such as yerselves.",
+false
+],
+"TT-14603": [
+"I had begun to worry that you would not be able to join me",
+false
+],
+"TT-14604": [
+"for the World Tree's dying breath.",
+false
+],
+"TT-14622": [
+"Where do you think you're going?",
+false
+],
+"TT-14623": [
+"You can't just back out now!",
+false
+],
+"TT-14636": [
+"It's time for the World Tree",
+false
+],
+"TT-14637": [
+"to live again!",
+false
+],
+"TT-14640": [
+"Yggdrasil's power!",
+false
+],
+"TT-14641": [
+"It's coming back to Her!",
+false
+],
+"TT-14647": [
+"Desperation?",
+false
+],
+"TT-14648": [
+"It is YOU who should be desperate!",
+false
+],
+"TT-14649": [
+"Kahahahaha!",
+false
+],
+"TT-14650": [
+"Bravo, O mighty heroes!",
+false
+],
+"TT-14655": [
+"Blindly, you assumed that the seal would not be undone",
+false
+],
+"TT-14656": [
+"unless poor Yggdrasil's power was depleted entirely.",
+false
+],
+"TT-14664": [
+"Now that the seal is broken",
+false
+],
+"TT-14665": [
+"his reawakening is only a matter of time.",
+false
+],
+"TT-14673": [
+"Letting the dark dragon break free",
+false
+],
+"TT-14674": [
+"definitely wasn't part of the plan.",
+false
+],
+"TT-14676": [
+"We've gotta get after matey an' wallop 'im",
+false
+],
+"TT-14677": [
+"before 'e wakes up wossisname!",
+false
+],
+"TT-14678": [
+"He couldn't have made it plainer",
+false
+],
+"TT-14679": [
+"if he drew us a map.",
+false
+],
+"TT-14681": [
+"But...",
+true
+],
+"TT-14686": [
+"To protect what matters most,",
+true
+],
+"TT-14692": [
+"I, Kiryl, will dutifully absorb",
+false
+],
+"TT-14693": [
+"all blasts and blows!",
+false
+],
+"TT-14708": [
+"Surely you don't mean",
+false
+],
+"TT-14709": [
+"the worlds that we all came here from?",
+false
+],
+"TT-14716": [
+"As the power of the blackness grows",
+false
+],
+"TT-14717": [
+"and the energy is leeched from your worlds,",
+false
+],
+"TT-14719": [
+"And, as the light slowly dwindles,",
+false
+],
+"TT-14720": [
+"night will fall on this realm once and for all!",
+false
+],
+"TT-14723": [
+"If we all work together,",
+false
+],
+"TT-14724": [
+"we can goo anything!",
+false
+],
+"TT-14725": [
+"We will defeat you, and save this\\eMUnay,",
+false
+],
+"TT-14726": [
+"all of our worlds!",
+false
+],
+"TT-14736": [
+"No... We WILL defeat you!",
+false
+],
+"TT-14737": [
+"Aye.",
+false
+],
+"TT-14745": [
+"'cos you're about to get a great big dollop",
+false
+],
+"TT-14746": [
+"of friendship right in the mush!",
+false
+],
+"TT-14752": [
+"Looks like we've really got him riled up now!",
+false
+],
+"TT-14753": [
+"Heh. Took him long enough.",
+false
+],
+"TT-14754": [
+"Alright...let's finish this.",
+false
+],
+"TT-14755": [
+"Very well.",
+false
+],
+"TT-14756": [
+"Then as the King of the Children of Night...it shall be my pleasure...",
+false
+],
+"TT-14757": [
+"once and for all, to extinguish your light!",
+false
+],
+"TT-14758": [
+"Ngh... Impossible...",
+false
+],
+"TT-14759": [
+"I am the last and greatest king...of the Children of the Night...",
+false
+],
+"TT-14760": [
+"I c\\eMU",
+false
+],
+"TT-14761": [
+"So this is the true power of the light...",
+false
+],
+"TT-14762": [
+"The power to bring brightness to all things...",
+false
+],
+"TT-14763": [
+"To drive out darkness wherever it may be found...",
+false
+],
+"TT-14764": [
+"Ohhh... A great lightness floods my heart...",
+false
+],
+"TT-14765": [
+"I feel the shackles that have bound me",
+false
+],
+"TT-14766": [
+"for so long...falling away, one by one...",
+false
+],
+"TT-14767": [
+"Velasco\\eMUyou mean...?",
+false
+],
+"TT-14768": [
+"Well now...",
+false
+],
+"TT-14769": [
+"Could the force of friendship really have",
+false
+],
+"TT-14770": [
+"driven the darkness from our fallen foe?",
+false
+],
+"TT-14784": [
+"Even now, as we speak, he moves inexorably from the bowels of the earth",
+false
+],
+"TT-14785": [
+"towards the World Tree he so despises.",
+false
+],
+"TT-14787": [
+"And when he does, your beloved Yggdrasil dies,",
+false
+],
+"TT-14788": [
+"and the world of light along with Her!",
+false
+],
+"TT-14790": [
+"Invincible dragon or no,",
+false
+],
+"TT-14791": [
+"we shall defeat him prior to such an occurrence!",
+false
+],
+"TT-14795": [
+"and you will join me",
+false
+],
+"TT-14796": [
+"in the depths of the endless night!",
+false
+],
+"TT-14803": [
+"So that was why he lured us to the Isle of the Fault...",
+true
+],
+"TT-14804": [
+"It was all a trap from the very start.",
+true
+],
+"TT-14808": [
+"Well, standin' round here en't gonna help!",
+false
+],
+"TT-14809": [
+"We need to get off the island right now!",
+false
+],
+"TT-14821": [
+"I hesitate to suggest this,",
+false
+],
+"TT-14822": [
+"but the tactic I am about to outline would appear to be our only hope.",
+false
+],
+"TT-14826": [
+"Agreed?",
+false
+],
+"TT-14827": [
+"Yeah!",
+true
+],
+"TT-14830": [
+"We fight our guts out to get past the thing,",
+false
+],
+"TT-14831": [
+"and then it takes our escape route with it!",
+false
+],
+"TT-14845": [
+"Well? You have thought of something, haven't you?",
+false
+],
+"TT-14846": [
+"Yes, I have thought of something!",
+false
+],
+"TT-14847": [
+"I would love to say so, but...",
+true
+],
+"TT-14848": [
+"...Something wholly unworkable.",
+false
+],
+"TT-14849": [
+"Fear not, however, for I am quite certain there is a way. Although...I cannot imagine what it might be...",
+false
+],
+"TT-14850": [
+"Nnngh...",
+true
+],
+"TT-14851": [
+"Hmmm... 'Twould seem our luck is spent.",
+false
+],
+"TT-14852": [
+"Don't say that!",
+false
+],
+"TT-14854": [
+"And I've not married into money yet, either!",
+true
+],
+"TT-14868": [
+"The dimensional disturbances in this realm",
+false
+],
+"TT-14869": [
+"have affected those around it.",
+false
+],
+"TT-14871": [
+"But in defeating Velasco",
+false
+],
+"TT-14872": [
+"and closing the rift he created, you averted disaster without my aid.",
+false
+],
+"TT-14891": [
+"Your strength...your courage...these",
+false
+],
+"TT-14892": [
+"can bring balance back to this realm.",
+false
+],
+"TT-14917": [
+"It's a very special object indeed,",
+false
+],
+"TT-14918": [
+"with a power beyond imagining.",
+false
+],
+"TT-14919": [
+"But you won't be able to awaken that power",
+false
+],
+"TT-14920": [
+"until you awaken the true courage inside you.",
+false
+],
+"TT-14922": [
+"And to protect what's most important to you,",
+false
+],
+"TT-14923": [
+"even if it means sacrificing yourself.",
+false
+],
+"TT-14938": [
+"The darkness surrounding Shadroth",
+false
+],
+"TT-14939": [
+"is fading away, I'm sure of it!",
+false
+],
+"TT-14958": [
+"Why, mere moments ago, our realm was in crisis,",
+false
+],
+"TT-14959": [
+"and yet, behold!",
+false
+],
+"TT-14963": [
+"The best way to forget all we've put each other through",
+false
+],
+"TT-14964": [
+"is to laugh together again like we used to.",
+false
+],
+"TT-14969": [
+"But\\eMU",
+false
+],
+"TT-14971": [
+"I mean...couldn't you at least",
+false
+],
+"TT-14972": [
+"stay till the end of the festival?",
+false
+],
+"TT-14973": [
+"Is shame indeed to waste chance",
+false
+],
+"TT-14974": [
+"to enjoy such glorious festivities...",
+false
+],
+"TT-14975": [
+"But yet...to leave after gaiety concludes",
+false
+],
+"TT-14976": [
+"will be doubly sombre, I fear...",
+false
+],
+"TT-14977": [
+"I concur.",
+false
+],
+"TT-14978": [
+"Tsarevna speaks truly.",
+false
+],
+"TT-14981": [
+"I knew this day would 'ave to come,",
+false
+],
+"TT-14982": [
+"but it don't make sayin' goodbye any easier!",
+false
+],
+"TT-14983": [
+"I'm really gonna miss you, Blue.",
+false
+],
+"TT-14987": [
+"You know...we really have grown close in the short time",
+false
+],
+"TT-14988": [
+"we've been together...and I wish we could stay longer...",
+false
+],
+"TT-14990": [
+"The fact is, there's someone special waitin' for us",
+false
+],
+"TT-14991": [
+"back in our own world.",
+false
+],
+"TT-14993": [
+"You're right...",
+true
+],
+"TT-14994": [
+"I'm sorry... I should have realised.",
+false
+],
+"TT-14998": [
+"Yeah...",
+true
+],
+"TT-15002": [
+"It's ‘see you soon’, not ‘farewell’!",
+false
+],
+"TT-15003": [
+"We may all be from different worlds,",
+false
+],
+"TT-15004": [
+"but we came together once\\eMU",
+false
+],
+"TT-15019": [
+"We may have slain the dark dragon",
+false
+],
+"TT-15020": [
+"and brought peace back to the world.",
+false
+],
+"TT-15021": [
+"But it is by no means impossible that another villain",
+false
+],
+"TT-15022": [
+"of Velasco's calibre will arise.",
+false
+],
+"TT-28168": [
+"And the world was divided into seven realms.",
+true
+],
+"TT-28179": [
+"When the war finally ended,",
+false
+],
+"TT-28180": [
+"the people of the world made a solemn pact",
+false
+],
+"TT-28181": [
+"never to fight again.",
+false
+],
+"TT-28182": [
+"The world was divided into seven realms,",
+false
+],
+"TT-28183": [
+"and peace reigned for a thousand years.",
+false
+],
+"TT-28207": [
+"By the way,",
+false
+],
+"TT-28208": [
+"how are you enjoying life here in the big city\\eFH",
+false
+],
+"TT-28212": [
+"‘Should ever wicked war resume, A dragon shall the sun consume,",
+false
+],
+"TT-28213": [
+"‘And sibling souls be born as once before.",
+false
+],
+"TT-28214": [
+"‘But till the land be steeped in blood, May sovereign twins, however good,",
+false
+],
+"TT-28219": [
+"Don't you DARE",
+false
+],
+"TT-28220": [
+"fight each other AGAIN\\eFG",
+false
+],
+"TT-28224": [
+"And I see you're every bit as scared of a little fun\\eFG",
+false
+],
+"TT-28235": [
+"If you don't believe me, I'll be happy to show you.",
+false
+],
+"TT-28248": [
+"When the war finally ended,",
+false
+],
+"TT-28249": [
+"the people of the world made a solemn pact",
+false
+],
+"TT-28250": [
+"never to fight again.",
+false
+],
+"TT-28251": [
+"The world was divided into seven realms,",
+false
+],
+"TT-28252": [
+"and peace reigned for a thousand years.",
+false
+],
+"TT-28276": [
+"By the way,",
+false
+],
+"TT-28277": [
+"how are you enjoying life here in the big city\\eFH",
+false
+],
+"TT-28281": [
+"‘Should ever wicked war resume, A dragon shall the sun consume,",
+false
+],
+"TT-28282": [
+"‘And sibling souls be born as once before.",
+false
+],
+"TT-28283": [
+"‘But till the land be steeped in blood, May sovereign twins, however good,",
+false
+],
+"TT-28288": [
+"Don't you DARE",
+false
+],
+"TT-28289": [
+"fight each other AGAIN\\eFG",
+false
+],
+"TT-28293": [
+"And I see you're every bit as scared of a little fun\\eFG",
+false
+],
+"TT-28304": [
+"If you don't believe me, I'll be happy to show you.",
+false
+],
+"TT-28312": [
+"Very good\\eFG",
+false
+],
+"TT-28313": [
+"You two recruits certainly know one end of a sword from the other\\eFG",
+false
+],
+"TT-28317": [
+"Ahhh, smells just like home\\eFG",
+false
+],
+"TT-28318": [
+"Thanks very much\\eFG",
+false
+],
+"TT-28319": [
+"Well then,",
+false
+],
+"TT-28320": [
+"here's to a delicious reunion dinner\\eFG",
+false
+],
+"TT-28335": [
+"And besides...",
+true
+],
+"TT-28339": [
+"Let's do what we were trained to do\\eFG",
+false
+],
+"TT-28340": [
+"You're right.",
+false
+],
+"TT-28341": [
+"Yeah\\eFG That looks like the last of them.",
+false
+],
+"TT-28342": [
+"Well, well.",
+true
+],
+"TT-28349": [
+"That guy...!",
+true
+],
+"TT-28350": [
+"Wait, that's...",
+false
+],
+"TT-28353": [
+"O King of Harba.",
+true
+],
+"TT-28354": [
+"Hm\\eFG",
+false
+],
+"TT-28360": [
+"If the Prince himself was leading the attack,",
+false
+],
+"TT-28361": [
+"then something terrible must have happened.",
+false
+],
+"TT-28378": [
+"To do so would be to abandon a thousand years of peace,",
+false
+],
+"TT-28379": [
+"and risk the fulfilment of the prophecy\\eFG",
+false
+],
+"TT-28380": [
+"A thousand pardons, Your Majesty.",
+false
+],
+"TT-28381": [
+"If you will forgive the intrusion,",
+false
+],
+"TT-28382": [
+"we bring the warriors who repelled the Dunisians, as per your command.",
+false
+],
+"TT-28392": [
+"I'm a student here in Harba.",
+false
+],
+"TT-28393": [
+"I came from Dunisia to study at the Academy.",
+false
+],
+"TT-28394": [
+"...And this is my cousin,",
+false
+],
+"TT-28395": [
+"she just got here from Dunisia today. She’s come for a visit.",
+false
+],
+"TT-28397": [
+"You mean to tell us that Dunisian citizens were present in the capital",
+false
+],
+"TT-28398": [
+"prior to the assault\\eFG\\eFH",
+false
+],
+"TT-28400": [
+"Admit it\\eMVyou are agents of the enemy,",
+false
+],
+"TT-28401": [
+"sent here to lay the groundwork for this cowardly attack\\eFG",
+false
+],
+"TT-28402": [
+"That's not true\\eFG",
+false
+],
+"TT-28406": [
+"Think a moment\\eFI",
+false
+],
+"TT-28407": [
+"why would spies sent by Dunisia fight against their own army\\eFH",
+false
+],
+"TT-28413": [
+"I am Desdemona,",
+false
+],
+"TT-28414": [
+"envoy of the High King of Accordia.",
+false
+],
+"TT-28417": [
+"My master, long may he reign,",
+false
+],
+"TT-28418": [
+"bade me make haste to Harba",
+false
+],
+"TT-28419": [
+"the moment Dunisian forces were observed crossing the border.",
+false
+],
+"TT-28420": [
+"In this matter...",
+true
+],
+"TT-28422": [
+"do everything in my power to support you",
+false
+],
+"TT-28423": [
+"in preventing the ravages of war from blighting these lands again.",
+false
+],
+"TT-28426": [
+"So, before Dunisia can attack again,",
+true
+],
+"TT-28427": [
+"We are more inclined to seek counsel with our former allies,",
+false
+],
+"TT-28428": [
+"and find a means of restoring peace.",
+false
+],
+"TT-28430": [
+"We humbly request that he act as intermediary",
+false
+],
+"TT-28431": [
+"between us and the people of Dunisia.",
+false
+],
+"TT-28437": [
+"I can't just stand by and do nothing",
+false
+],
+"TT-28438": [
+"while Dunisia and Harba tear each other apart\\eFG",
+false
+],
+"TT-28439": [
+"Me neither\\eFG",
+false
+],
+"TT-28440": [
+"I'm coming too\\eFG",
+false
+],
+"TT-28447": [
+"...and we'll be very careful.",
+true
+],
+"TT-28448": [
+"Allllllright\\eFG Now we're talking\\eFG",
+false
+],
+"TT-28449": [
+"Leave it to us, big man\\eFG",
+false
+],
+"TT-28450": [
+"We'll get the High King to help even if I have to twist his arm off\\eFG",
+false
+],
+"TT-28459": [
+"Pinnacle of Peace,",
+false
+],
+"TT-28460": [
+"here we come\\eFG",
+false
+],
+"TT-28468": [
+"Er... Are you alright\\eFH",
+false
+],
+"TT-28469": [
+"Ehhh\\eFH",
+false
+],
+"TT-28476": [
+"I'm with you, Pickles!",
+true
+],
+"TT-28491": [
+"I'd been off seekin' a legendary weapon, so I had...",
+true
+],
+"TT-28492": [
+"I've only gone and wandered into another blessed world\\eFG",
+false
+],
+"TT-28497": [
+"I love a good auld adventure, see,",
+false
+],
+"TT-28498": [
+"and there's not a patch o' grass in the whole wide world I've not trod me foot upon.",
+false
+],
+"TT-28503": [
+"You ran into them, and they ran after you.",
+false
+],
+"TT-28509": [
+"If I might make a suggestion\\eFI",
+false
+],
+"TT-28510": [
+"why not come with us to Accordia and see the High King\\eFH",
+false
+],
+"TT-28512": [
+"Perhaps...",
+true
+],
+"TT-28514": [
+"And besides,",
+false
+],
+"TT-28515": [
+"Accordia is where all the best and rarest goods in the world change hands.",
+false
+],
+"TT-28525": [
+"Landin' square in the lap o' the strongest, noblest, kindest band o' heroes",
+false
+],
+"TT-28526": [
+"in this whole new world\\eFG",
+false
+],
+"TT-28542": [
+"With the help of my companions here,",
+false
+],
+"TT-28543": [
+"I was able to turn back their advance at the inner gate...",
+false
+],
+"TT-28545": [
+"It will not be long,",
+true
+],
+"TT-28548": [
+"The King of Harba, distraught at what has befallen his people,",
+false
+],
+"TT-28549": [
+"has expressed a strong desire to negotiate a peace.",
+false
+],
+"TT-28550": [
+"Accordingly, he asks that I relay to you his dearest wish.",
+false
+],
+"TT-28551": [
+"He humbly begs you to intervene, as Supreme Sovereign of the Seven Realms,",
+false
+],
+"TT-28552": [
+"and seek a resolution without further bloodshed.",
+false
+],
+"TT-28555": [
+"Do you, like your ever-noble king,",
+false
+],
+"TT-28556": [
+"wish to make peace with Dunisia\\eFH",
+false
+],
+"TT-28568": [
+"The events of these past days have come perilously close to upsetting the balance of our world.",
+false
+],
+"TT-28569": [
+"But fear not.",
+false
+],
+"TT-28570": [
+"So that the dread prophecy never comes to pass,",
+true
+],
+"TT-28571": [
+"I hereby swear, as Supreme Sovereign of the Seven Realms, to do all in my power to prevent that direst of prophecies from coming true.",
+false
+],
+"TT-28572": [
+"However... Before we set about bringing this war to an end,",
+false
+],
+"TT-28573": [
+"we will first need to understand its causes.",
+false
+],
+"TT-28578": [
+"I will leave for Dunisia right away,",
+false
+],
+"TT-28579": [
+"and believe me, Sire\\eMVthe truth behind their war-making will not elude me.",
+false
+],
+"TT-28602": [
+"Just what do these idiots want with us, anyway\\eFH",
+false
+],
+"TT-28620": [
+"We need to get those two out of there",
+false
+],
+"TT-28621": [
+"before the rest of the army arrives.",
+false
+],
+"TT-28622": [
+"Good point.",
+false
+],
+"TT-28631": [
+"You stand on Dunisian soil.",
+false
+],
+"TT-28632": [
+"And with an army, no less.",
+false
+],
+"TT-28633": [
+"We received word that they were preparing",
+false
+],
+"TT-28634": [
+"to mount another assault.",
+false
+],
+"TT-28635": [
+"As King of Harba,",
+false
+],
+"TT-28636": [
+"I cannot stand idly by while my lands and my subjects are attacked.",
+false
+],
+"TT-28639": [
+"To march on a kingdom is, after all,",
+true
+],
+"TT-28640": [
+"If they mean to take my head, let them try.",
+false
+],
+"TT-28673": [
+"Seriously\\eMVdid no one ever tell you about barging into",
+false
+],
+"TT-28674": [
+"places uninvited\\eFH",
+false
+],
+"TT-28680": [
+"Or have you forgotten all the stupid things I've seen you do,",
+false
+],
+"TT-28681": [
+"Prince Pout-a-Lot\\eFG\\eFH",
+false
+],
+"TT-28686": [
+"Talk me round\\eFH",
+false
+],
+"TT-28687": [
+"I see.",
+true
+],
+"TT-28691": [
+"And those who betray our realm...will",
+false
+],
+"TT-28692": [
+"suffer the judgement of steel\\eFG",
+false
+],
+"TT-28697": [
+"Same old Cesar. Once he gets that look in his eye,",
+false
+],
+"TT-28698": [
+"there's no talking to him.",
+false
+],
+"TT-28706": [
+"to some wrong committed against your father,",
+false
+],
+"TT-28707": [
+"the honoured King of Dunisia\\eFH ...Well\\eFH",
+false
+],
+"TT-28712": [
+"Murdered my father",
+false
+],
+"TT-28713": [
+"in cold blood\\eFG",
+false
+],
+"TT-28715": [
+"Hm. I see that you mean to prolong",
+false
+],
+"TT-28716": [
+"this shameless charade.",
+false
+],
+"TT-28717": [
+"Ten days ago, on the night of his death,",
+false
+],
+"TT-28718": [
+"I saw you\\eMVslithering from his chambers",
+false
+],
+"TT-28719": [
+"like the snake you are.",
+false
+],
+"TT-28720": [
+"So, you see...when we found this beside his body,",
+false
+],
+"TT-28721": [
+"it came as no surprise.",
+false
+],
+"TT-28723": [
+"Do you deny that this is a feather",
+false
+],
+"TT-28724": [
+"from your magnificent crown\\eFH",
+false
+],
+"TT-28732": [
+"If I understand you correctly, it was ten days ago",
+false
+],
+"TT-28733": [
+"that your honoured father met his unfortunate end\\eFH",
+false
+],
+"TT-28735": [
+"If that is indeed the case,",
+false
+],
+"TT-28736": [
+"I can confirm that our friend the King of Harba cannot possibly be the culprit.",
+false
+],
+"TT-28744": [
+"So you see...the vengeance you crave",
+false
+],
+"TT-28745": [
+"is not to be found in Harba.",
+false
+],
+"TT-28746": [
+"I suspect that, rather than it having been the true King of Harba you saw,",
+false
+],
+"TT-28747": [
+"it was another.",
+false
+],
+"TT-28756": [
+"My life",
+false
+],
+"TT-28757": [
+"is forfeit.",
+false
+],
+"TT-28760": [
+"How exactly is you getting your stupid head cut off",
+false
+],
+"TT-28761": [
+"going to solve anything\\eFG\\eFH",
+false
+],
+"TT-28789": [
+"We grown-ups know that keeping a cool head",
+false
+],
+"TT-28790": [
+"is the true mark of manhood.",
+false
+],
+"TT-28809": [
+"Still, that don't mean we ain't takin' sides with our scaly pal here,",
+false
+],
+"TT-28810": [
+"'n' everythin' like that.",
+false
+],
+"TT-28826": [
+"the people who hurt your monster friends,",
+false
+],
+"TT-28827": [
+"right\\eFH",
+false
+],
+"TT-28832": [
+"he tells us a bunch of his monster pals",
+false
+],
+"TT-28833": [
+"have just up and disappeared.",
+false
+],
+"TT-28835": [
+"Well, that there's the weird part\\eMVain't nobody",
+false
+],
+"TT-28836": [
+"in these woods knows nothin' about it.",
+false
+],
+"TT-28837": [
+"Thing is, accordin' to our buddy,",
+false
+],
+"TT-28838": [
+"some human was snoopin' around just before.",
+false
+],
+"TT-28850": [
+"Me and...",
+true
+],
+"TT-28853": [
+"But then, the monsters\\eMVdon't ask me why\\eMVthey",
+false
+],
+"TT-28854": [
+"kinda took a likin' to old Terry here.",
+false
+],
+"TT-28856": [
+"So we thought maybe we'd stick around,",
+false
+],
+"TT-28857": [
+"spend a little quality time with our new buddies.",
+false
+],
+"TT-28859": [
+"The monsters in these woods",
+false
+],
+"TT-28860": [
+"have a reputation for being all but untameable.",
+false
+],
+"TT-28870": [
+"Now you mention it,",
+false
+],
+"TT-28871": [
+"ever since we arrived in these woods, I don't know why, but...",
+false
+],
+"TT-28873": [
+"That sounds like the exact same thing",
+false
+],
+"TT-28874": [
+"that happened to Torneko and the others.",
+false
+],
+"TT-28875": [
+"So...we've got two more visitors",
+false
+],
+"TT-28876": [
+"from other worlds on our hands, eh\\eFH",
+false
+],
+"TT-28886": [
+"The monsters who went AWOL,",
+false
+],
+"TT-28887": [
+"the place they went AWOL to\\eMVyou can help",
+false
+],
+"TT-28888": [
+"us figure it all out.",
+false
+],
+"TT-28908": [
+"The Ingenian royal family",
+false
+],
+"TT-28909": [
+"have been powerful sorcerers for generations.",
+false
+],
+"TT-28910": [
+"Their reputation brought wizards here from all over the world,",
+false
+],
+"TT-28911": [
+"and the city has been a hive of enchanters ever since.",
+false
+],
+"TT-28912": [
+"Hmm. A whole city full of wizards, huh\\eFH",
+false
+],
+"TT-28913": [
+"That could spell trouble, if you know what I mean.",
+false
+],
+"TT-28916": [
+"Heh, that is unless our cool, calm and collected friend here",
+false
+],
+"TT-28917": [
+"decides to try and do the talking for us.",
+false
+],
+"TT-28918": [
+"Hmph. You have nothing to fear on that front.",
+false
+],
+"TT-28919": [
+"If my father's killer is to be found here, I will raze this city to the ground.",
+false
+],
+"TT-28920": [
+"There will not be a single wizard left to worry us.",
+false
+],
+"TT-28924": [
+"What do you think an Ingenian soldier",
+false
+],
+"TT-28925": [
+"would do if he heard you\\eMV",
+false
+],
+"TT-28926": [
+"Okay...",
+false
+],
+"TT-28933": [
+"I know you want revenge and everything, Cesar...but",
+false
+],
+"TT-28934": [
+"do you have to go shouting about it on every street corner\\eFH",
+false
+],
+"TT-28935": [
+"Whatever happened to being a cool-headed grown-up, eh\\eFH",
+false
+],
+"TT-28936": [
+"Hm.",
+false
+],
+"TT-28937": [
+"I'm trying to remain calm, believe me.",
+false
+],
+"TT-28938": [
+"Really\\eFH",
+false
+],
+"TT-28939": [
+"Your bickering's already got us locked up\\eFG",
+false
+],
+"TT-28944": [
+"Yeah, it does all seem a bit much...",
+false
+],
+"TT-28945": [
+"Those soldiers",
+false
+],
+"TT-28946": [
+"who brought us in...",
+false
+],
+"TT-28953": [
+"But what could be bad enough",
+false
+],
+"TT-28954": [
+"to make them lock us up like this\\eFH",
+false
+],
+"TT-28956": [
+"She'll help us",
+false
+],
+"TT-28957": [
+"solve this little mystery.",
+false
+],
+"TT-28972": [
+"If the fates are to be believed,",
+false
+],
+"TT-28973": [
+"she is somewhere in this city too.",
+false
+],
+"TT-28975": [
+"Oh, I'd love to say yes, my girl,",
+false
+],
+"TT-28976": [
+"but we've seen precious little but the inside",
+false
+],
+"TT-28977": [
+"of this here cell since we landed in town.",
+false
+],
+"TT-28978": [
+"One thing's for certain, though\\eMVye'll",
+false
+],
+"TT-28979": [
+"not be findin' her down here.",
+false
+],
+"TT-28981": [
+"And after I went to the trouble...of stealing",
+false
+],
+"TT-28982": [
+"the keys and everything...",
+false
+],
+"TT-28989": [
+"Between her and her dazzling dancer of a sister,",
+false
+],
+"TT-28990": [
+"they're quite the pair o' celebrities, you know\\eFG",
+false
+],
+"TT-28999": [
+"I doubt that a queen will know anything",
+false
+],
+"TT-29000": [
+"of my rogue of a sister's whereabouts, but...",
+false
+],
+"TT-29002": [
+"And the cards were clear\\eMVthey said I would find new friends...and",
+false
+],
+"TT-29003": [
+"that I should help them to help me.",
+false
+],
+"TT-29004": [
+"Well,",
+false
+],
+"TT-29005": [
+"shall we go\\eFH",
+false
+],
+"TT-29013": [
+"What the heck\\eFG\\eFH",
+false
+],
+"TT-29014": [
+"You move very prettily, my prince.",
+false
+],
+"TT-29015": [
+"Your Majesty.",
+false
+],
+"TT-29016": [
+"What\\eFH You're saying that's her\\eFH",
+false
+],
+"TT-29017": [
+"How impatient of you. Don't you know not to disturb a lady in her chambers\\eFH",
+false
+],
+"TT-29018": [
+"I had hoped to keep you under lock and key until I was quite ready for you.",
+false
+],
+"TT-29019": [
+"Your hopes are no concern of mine\\eFG",
+false
+],
+"TT-29020": [
+"You will tell us of what crime we stand accused\\eFG",
+false
+],
+"TT-29021": [
+"You think I don't know about your little scheme\\eFH",
+false
+],
+"TT-29022": [
+"You Dunisian double-dealers...plotting",
+false
+],
+"TT-29023": [
+"with your tiresome Harban friends...",
+false
+],
+"TT-29024": [
+"Forging an alliance in the hope of reducing my beloved realm",
+false
+],
+"TT-29025": [
+"to ruins\\eFG",
+false
+],
+"TT-29026": [
+"You're not serious...",
+false
+],
+"TT-29027": [
+"Y-Your Highness\\eFG There must be some kind of misunder\\eMV",
+false
+],
+"TT-29028": [
+"We'd never do such a thing...",
+true
+],
+"TT-29029": [
+"SILENCE\\eFG",
+false
+],
+"TT-29030": [
+"Filthy assassins.",
+true
+],
+"TT-29031": [
+"You may have stolen into my kingdom",
+false
+],
+"TT-29032": [
+"in the hope of taking my head,",
+false
+],
+"TT-29033": [
+"but I am not fool enough to offer it willingly.",
+false
+],
+"TT-29034": [
+"In you slink, freshly escaped from the dungeons, and expect me to believe you wish me well\\eFH",
+false
+],
+"TT-29035": [
+"There is no longer any room for doubt.",
+true
+],
+"TT-29042": [
+"...Maya\\eFH",
+false
+],
+"TT-29043": [
+"Dragging this out will be nothing but boring for all of us\\eFG",
+false
+],
+"TT-29044": [
+"So just this once,",
+false
+],
+"TT-29045": [
+"I'm going to let you win, dear sis\\eFG",
+false
+],
+"TT-29046": [
+"Why does it not surprise me that a loyalty bought with baubles",
+false
+],
+"TT-29047": [
+"should prove worthless\\eFH",
+false
+],
+"TT-29048": [
+"Ever so sorry, Your Majesty.",
+false
+],
+"TT-29049": [
+"I'm not usually one to turn down presents, as I am sure you know.",
+false
+],
+"TT-29050": [
+"But our father always did so hate to see us fight.",
+false
+],
+"TT-29051": [
+"So you too are part of this filthy little conspiracy\\eFH",
+false
+],
+"TT-29052": [
+"Then I shall deal with you",
+true
+],
+"TT-29053": [
+"myself.",
+true
+],
+"TT-29057": [
+"My companions and I",
+false
+],
+"TT-29058": [
+"came to your realm on the orders of the High King.",
+false
+],
+"TT-29063": [
+"We mean neither to invade your kingdom,",
+false
+],
+"TT-29064": [
+"nor to take your head, you must believe me.",
+false
+],
+"TT-29070": [
+"Tell me, this sinister figure whom you seek to unmask...could",
+false
+],
+"TT-29071": [
+"it be that you suspected me, perhaps\\eFH",
+false
+],
+"TT-29075": [
+"Yeah, he's right.",
+false
+],
+"TT-29076": [
+"If you weren't the one behind all this,",
+false
+],
+"TT-29077": [
+"why did you lock us all up like that\\eFH",
+false
+],
+"TT-29083": [
+"The truth is...",
+true
+],
+"TT-29084": [
+"If you must know, the invasion\\eMVDunisia's attack on Harba\\eMVcame",
+false
+],
+"TT-29085": [
+"as no surprise.",
+false
+],
+"TT-29087": [
+"Do you mean that you can see",
+false
+],
+"TT-29088": [
+"into the future or something\\eFH",
+false
+],
+"TT-29091": [
+"‘Some few days hence, the Dunisians",
+false
+],
+"TT-29092": [
+"will launch a surprise attack on Harba.",
+false
+],
+"TT-29094": [
+"Needless to say, I dismissed his words",
+false
+],
+"TT-29095": [
+"as the lies of a fear-mongering charlatan at first.",
+false
+],
+"TT-29098": [
+"He left us with the dubious gift",
+false
+],
+"TT-29099": [
+"of one final prophecy...",
+false
+],
+"TT-29100": [
+"That Dunisia and Harba, having made peace, would together",
+false
+],
+"TT-29101": [
+"seek the destruction of Ingenia.",
+false
+],
+"TT-29103": [
+"Now I see... When you heard that the Prince of Dunisia was here...and",
+false
+],
+"TT-29104": [
+"with a band of warriors in tow...",
+false
+],
+"TT-29105": [
+"You thought he'd come to...take your head, right\\eFH",
+false
+],
+"TT-29106": [
+"Which is why you had us arrested.",
+false
+],
+"TT-29107": [
+"Mm...",
+false
+],
+"TT-29108": [
+"Forgive me. If what you have told me is indeed the truth...",
+false
+],
+"TT-29109": [
+"it would seem that I have",
+false
+],
+"TT-29110": [
+"allowed myself to be led down a questionable path.",
+false
+],
+"TT-29112": [
+"And how could he possibly have known",
+false
+],
+"TT-29113": [
+"what was going to happen between Dunisia and Harba\\eFH",
+false
+],
+"TT-29114": [
+"Hm. What proof have we",
+false
+],
+"TT-29115": [
+"that anything Her Honoured Majesty has said is true\\eFH",
+false
+],
+"TT-29117": [
+"That is only fair.",
+true
+],
+"TT-29120": [
+"But should it prove that neither of us is guilty of deception,",
+false
+],
+"TT-29121": [
+"I fear for the fate of the Seven Realms.",
+false
+],
+"TT-29126": [
+"A seer clad in black appeared in your realm,",
+false
+],
+"TT-29127": [
+"having journeyed from the Beastlands to deliver a warning.",
+false
+],
+"TT-29131": [
+"I had heard rumours of some manner of black-robed seer",
+false
+],
+"TT-29132": [
+"roaming the Seven Realms.",
+false
+],
+"TT-29136": [
+"But then everything came to pass,",
+false
+],
+"TT-29137": [
+"exactly as he had predicted.",
+false
+],
+"TT-29140": [
+"This man in black, whoever he is\\eMVhow could he",
+false
+],
+"TT-29141": [
+"have known for sure that Harba and Dunisia",
+false
+],
+"TT-29142": [
+"would suddenly start fighting\\eFH",
+false
+],
+"TT-29143": [
+"Perhaps...",
+true
+],
+"TT-29144": [
+"But what if, instead of foreseeing the war, which seems impossible,",
+false
+],
+"TT-29145": [
+"he orchestrated it\\eFH",
+false
+],
+"TT-29146": [
+"Perhaps he didn't predict the future at all\\eMVperhaps",
+false
+],
+"TT-29147": [
+"he encouraged it to happen.",
+false
+],
+"TT-29153": [
+"I don't know...or care.",
+false
+],
+"TT-29154": [
+"All that matters to me is that this so-called prophet",
+false
+],
+"TT-29155": [
+"may know who killed my father.",
+false
+],
+"TT-29160": [
+"For the time being, Your Radiance, would you not agree",
+false
+],
+"TT-29161": [
+"that finding this man in black must be our first priority\\eFH",
+false
+],
+"TT-29164": [
+"Pray, take your young companions",
+false
+],
+"TT-29165": [
+"and journey to the Beastlands.",
+false
+],
+"TT-29176": [
+"The armies of Al-Khazam have invaded",
+false
+],
+"TT-29177": [
+"the realms of Kadava and Klor\\eFG",
+false
+],
+"TT-29183": [
+"Here they come.",
+false
+],
+"TT-29184": [
+"There's a whole heap of them...",
+false
+],
+"TT-29185": [
+"and a whole heap of us...",
+false
+],
+"TT-29190": [
+"To break the peace of a thousand years\\eFH To bring that direst of prophecies closer to fruition\\eFH",
+false
+],
+"TT-29191": [
+"The peace we have built for a thousand years...",
+true
+],
+"TT-29194": [
+"Call off your forces this instant,",
+false
+],
+"TT-29195": [
+"and return to your homeland\\eFG",
+false
+],
+"TT-29199": [
+"If those creatures make it through this pass,",
+false
+],
+"TT-29200": [
+"Ingenia will be overrun.",
+false
+],
+"TT-29201": [
+"Whatever it takes,",
+false
+],
+"TT-29202": [
+"we must drive them back whence they came\\eFG",
+false
+],
+"TT-29208": [
+"Come, let us go.",
+true
+],
+"TT-29214": [
+"Aye, comrades\\eFG To arms\\eFG",
+false
+],
+"TT-29215": [
+"Alright\\eFG",
+false
+],
+"TT-29216": [
+"Let's hit them so hard they never make war again\\eFG",
+false
+],
+"TT-29217": [
+"Well, that's just charming\\eFG Do you ever think before you speak\\eFH",
+false
+],
+"TT-29218": [
+"That said...",
+false
+],
+"TT-29219": [
+"it's not the worst plan in the world\\eFG",
+false
+],
+"TT-29220": [
+"That's what I like to hear\\eFG",
+false
+],
+"TT-29221": [
+"For the honour of Dunisia\\eFG",
+false
+],
+"TT-29222": [
+"Alright\\eFG Let's go\\eFG",
+false
+],
+"TT-29227": [
+"Well, if it isn't...",
+false
+],
+"TT-29228": [
+"the King of Klor.",
+false
+],
+"TT-29230": [
+"Cesar!",
+true
+],
+"TT-29233": [
+"Al-Khazam seizes their realms,",
+false
+],
+"TT-29234": [
+"and they decide to fight for them\\eFG\\eFH",
+false
+],
+"TT-29241": [
+"Sure, an' by the looks of 'em,",
+false
+],
+"TT-29242": [
+"they'll not be snappin' out of it any time soon...",
+false
+],
+"TT-29245": [
+"Behold!",
+true
+],
+"TT-29247": [
+"Alright\\eFG Let's finish this\\eFG",
+false
+],
+"TT-29249": [
+"Here comes the big boss.",
+true
+],
+"TT-29263": [
+"It's finally caught up with us, and it didn't even get stuck!",
+true
+],
+"TT-29264": [
+"We can't be more than a few miles from the Ingenian border.",
+false
+],
+"TT-29265": [
+"If that monster makes it through this pass,",
+false
+],
+"TT-29266": [
+"Ingenia won't stand a chance\\eFG",
+false
+],
+"TT-29268": [
+"We must stop it here, somehow!",
+true
+],
+"TT-29269": [
+"Damn it! Isn't there some way to beat this thing?",
+true
+],
+"TT-29274": [
+"I have a favour to ask of you.",
+true
+],
+"TT-29276": [
+"At the top of that sacred peak sleeps a legendary weapon\\eMV",
+false
+],
+"TT-29277": [
+"the very weapon that once tipped the balance in the War of Kings.",
+false
+],
+"TT-29278": [
+"A weapon said to lie sleeping there.",
+true
+],
+"TT-29284": [
+"We don't have time to go mountain climbing,",
+false
+],
+"TT-29285": [
+"however good this weapon is\\eFG",
+false
+],
+"TT-29301": [
+"Make haste to Mount Neverest,",
+false
+],
+"TT-29302": [
+"and bring back that weapon\\eFG",
+false
+],
+"TT-29303": [
+"The future of our peoples,",
+false
+],
+"TT-29304": [
+"our nations\\eMV",
+false
+],
+"TT-29305": [
+"perhaps even our world\\eMV",
+false
+],
+"TT-29306": [
+"is in your hands.",
+false
+],
+"TT-29315": [
+"W-Wait a moment...",
+true
+],
+"TT-29326": [
+"Good, looks like I made it in time.",
+true
+],
+"TT-29333": [
+"It's nothing...",
+true
+],
+"TT-29339": [
+"It wouldn't have done to climb halfway up Neverest",
+false
+],
+"TT-29340": [
+"only to end up in the belly of a beast.",
+false
+],
+"TT-29344": [
+"So...this mountain is called ‘Neverest’,",
+false
+],
+"TT-29345": [
+"is it\\eFH",
+false
+],
+"TT-29350": [
+"Could it be that somewhere in the course of our travels,",
+false
+],
+"TT-29351": [
+"we've become stranded together in a strange new land\\eFH",
+false
+],
+"TT-29352": [
+"Sounds rather...romantic, wouldn't you say\\eFH",
+false
+],
+"TT-29353": [
+"So ye're the same as ourselves, then\\eFH",
+false
+],
+"TT-29354": [
+"We're all of us unwittin' visitors",
+false
+],
+"TT-29355": [
+"from other worlds\\eFG",
+false
+],
+"TT-29356": [
+"Other worlds, you say...\\eFH",
+false
+],
+"TT-29357": [
+"Well, anyway\\eMV",
+false
+],
+"TT-29358": [
+"we're on our way to the top of the mountain,",
+false
+],
+"TT-29359": [
+"and we're in a bit of a hurry.",
+false
+],
+"TT-29360": [
+"What about you two\\eFH Got any plans\\eFH",
+false
+],
+"TT-29361": [
+"If you're at a loose end,",
+false
+],
+"TT-29362": [
+"you're welcome to tag along with us.",
+false
+],
+"TT-29363": [
+"Yes, come with us\\eFG",
+false
+],
+"TT-29364": [
+"It's easy to get lost on this mountain, even for those who know it well\\eMV",
+false
+],
+"TT-29365": [
+"and we can't just leave you here.",
+false
+],
+"TT-29366": [
+"Well, Jessica\\eFH",
+false
+],
+"TT-29367": [
+"I leave it up to you.",
+false
+],
+"TT-29368": [
+"Would you rather accompany our friends here on their journey,",
+false
+],
+"TT-29369": [
+"or spend some time alone with\\eMV",
+false
+],
+"TT-29373": [
+"Yes, yes.",
+false
+],
+"TT-29374": [
+"Keep telling yourself that.",
+false
+],
+"TT-29375": [
+"Right then, everyone\\eMVwhere to next\\eFH",
+false
+],
+"TT-29376": [
+"Right, sooo...this is the summit.",
+false
+],
+"TT-29377": [
+"But I don't see any ultimate weapons",
+false
+],
+"TT-29378": [
+"lying around, do you\\eFH",
+false
+],
+"TT-29386": [
+"Hey, watch it\\eFG",
+false
+],
+"TT-29391": [
+"But we've got no choice\\eMVwe'll have to fight him\\eFG",
+false
+],
+"TT-29392": [
+"We haven't got a moment to lose!",
+true
+],
+"TT-29393": [
+"Alright\\eMVlet's polish him off double quick,",
+false
+],
+"TT-29394": [
+"and bag ourselves that legendary weapon\\eFG",
+false
+],
+"TT-29401": [
+"Sire\\eFG",
+false
+],
+"TT-29402": [
+"Here we go...",
+false
+],
+"TT-29405": [
+"And with me on your side,",
+false
+],
+"TT-29406": [
+"the rest will be easy-peasy\\eFG",
+false
+],
+"TT-29408": [
+"Yeah...",
+false
+],
+"TT-29409": [
+"You might wanna rethink that...",
+false
+],
+"TT-29411": [
+"Look!",
+true
+],
+"TT-29413": [
+"We knock one monster down,",
+false
+],
+"TT-29414": [
+"and a hundred more spring up in its place.",
+false
+],
+"TT-29427": [
+"To deflect your person from damage is only my duty...though your warming words",
+false
+],
+"TT-29428": [
+"heat me to the very hub\\eFG",
+false
+],
+"TT-29434": [
+"Wait, that's...",
+true
+],
+"TT-29440": [
+"Hey, wait\\eFG",
+false
+],
+"TT-29441": [
+"You should join us.",
+false
+],
+"TT-29442": [
+"With Alena and Kiryl by our sides,",
+false
+],
+"TT-29443": [
+"we are sure to be unstoppable\\eFG",
+false
+],
+"TT-29459": [
+"You conquered Klor and Kadava,",
+false
+],
+"TT-29460": [
+"and secured their allegiance by force.",
+false
+],
+"TT-29461": [
+"You mustered all the armies of the Beastlands, and marched them through the Great Divide to bring your reign of terror to Ingenia.",
+false
+],
+"TT-29462": [
+"You started a second War of Kings,",
+false
+],
+"TT-29463": [
+"which threatened to rend this peaceful world asunder.",
+false
+],
+"TT-29470": [
+"my heart was filled with hatred,",
+false
+],
+"TT-29471": [
+"and I was overcome by a thirst for destruction.",
+false
+],
+"TT-29480": [
+"There ain't a weapon in this world or any other",
+false
+],
+"TT-29481": [
+"Torneko Taloon don't know a little thing or two about\\eFG",
+false
+],
+"TT-29482": [
+"'Tis an accursed auld blade, so it is. 'Twill make ye strong as anythin', right enough...",
+false
+],
+"TT-29483": [
+"but ye'll think o' nothin' but death and destruction till ye get shot of it,",
+false
+],
+"TT-29484": [
+"or so the legends say.",
+false
+],
+"TT-29486": [
+"The sword was a gift\\eFG A seer visited my country,",
+false
+],
+"TT-29487": [
+"and presented it to me as tribute...",
+false
+],
+"TT-29490": [
+"Could it be the same person who told the Queen of Ingenia",
+false
+],
+"TT-29491": [
+"what would happen\\eFH",
+false
+],
+"TT-29497": [
+"Beyond this, I know only",
+false
+],
+"TT-29498": [
+"that I have done an unforgivable wrong,",
+false
+],
+"TT-29499": [
+"and that I must answer for my crimes.",
+false
+],
+"TT-29501": [
+"By the laws of Al-Khazam,",
+false
+],
+"TT-29502": [
+"there can be but one punishment\\eFG",
+false
+],
+"TT-29509": [
+"Your Majesty\\eMVfrom this day forth, you will devote yourself wholly",
+false
+],
+"TT-29510": [
+"to preserving the peace of the Seven Realms.",
+false
+],
+"TT-29511": [
+"This will be your lifelong responsibility...",
+false
+],
+"TT-29512": [
+"and your atonement.",
+false
+],
+"TT-29515": [
+"Let us take this moment",
+false
+],
+"TT-29516": [
+"to swear that we will never again raise arms against each other.",
+false
+],
+"TT-29517": [
+"And let these divided realms",
+false
+],
+"TT-29518": [
+"be joined together in everlasting peace\\eFG",
+false
+],
+"TT-29520": [
+"Honestly...you never know when to quit.",
+true
+],
+"TT-29531": [
+"Nice of His Radiance to arrange this party",
+false
+],
+"TT-29532": [
+"for everyone, eh\\eFH",
+false
+],
+"TT-29545": [
+"We'll be dancing till dawn tonight!",
+true
+],
+"TT-29568": [
+"My liege... An enormous army of monsters...made a surprise attack",
+false
+],
+"TT-29569": [
+"on Dunisia...",
+false
+],
+"TT-29571": [
+"The capital...has fallen\\eFG",
+false
+],
+"TT-29572": [
+"No\\eFG",
+false
+],
+"TT-29576": [
+"What on earth is going on...?",
+true
+],
+"TT-29579": [
+"The monsters of all three nations",
+false
+],
+"TT-29580": [
+"have risen up as one to overthrow their masters\\eFG",
+false
+],
+"TT-29581": [
+"The capitals of Klor, Kadava and Al-Khazam",
+false
+],
+"TT-29582": [
+"are now wholly under rebel control\\eFG",
+false
+],
+"TT-29584": [
+"Our own realms too...!",
+true
+],
+"TT-29585": [
+"It beggars belief...",
+false
+],
+"TT-29586": [
+"To think every capital has been taken!",
+true
+],
+"TT-29587": [
+"How could they have risen up so swiftly\\eFH",
+false
+],
+"TT-29588": [
+"There should have been no sign of it at all...",
+true
+],
+"TT-29592": [
+"The time has come...",
+false
+],
+"TT-29593": [
+"to make this fractured world whole once more\\eFG",
+false
+],
+"TT-29598": [
+"The High King brought us here",
+false
+],
+"TT-29599": [
+"to die.",
+false
+],
+"TT-29602": [
+"Coastline is clear. No single monster",
+false
+],
+"TT-29603": [
+"can be witnessed.",
+false
+],
+"TT-29604": [
+"Oh yeah\\eFG",
+false
+],
+"TT-29609": [
+"I'd have welcomed it if it were a cute girl, though.",
+true
+],
+"TT-29610": [
+"If that thing starts throwing its weight around,",
+false
+],
+"TT-29611": [
+"Accordia won't last five minutes\\eFG",
+false
+],
+"TT-29613": [
+"Alright\\eFG",
+false
+],
+"TT-29614": [
+"Let's show this thing who it's dealing with\\eFG",
+false
+],
+"TT-29616": [
+"People of Accordia\\eFG",
+false
+],
+"TT-29617": [
+"We have driven out the darkness...",
+false
+],
+"TT-29618": [
+"and taken back the city\\eFG",
+false
+],
+"TT-29629": [
+"Come on, let's go!",
+true
+],
+"TT-29630": [
+"And they're waiting for us...",
+false
+],
+"TT-29631": [
+"at the top of that tower\\eFG",
+false
+],
+"TT-29637": [
+"Do you know who I am?",
+true
+],
+"TT-29647": [
+"So why...\\eFH",
+false
+],
+"TT-29648": [
+"Why would you do this\\eFG\\eFH",
+false
+],
+"TT-29649": [
+"To keep the very peace you hold so dear,",
+false
+],
+"TT-29650": [
+"of course.",
+false
+],
+"TT-29652": [
+"You send monsters to kill my people,",
+false
+],
+"TT-29653": [
+"and you call that ‘keeping the peace’\\eFG\\eFH",
+false
+],
+"TT-29656": [
+"Who cannot help but repeat their conflicts...",
+true
+],
+"TT-29657": [
+"the species known as",
+false
+],
+"TT-29658": [
+"humankind.",
+false
+],
+"TT-29661": [
+"Ever since the War of Kings, we've heeded the word of the prophecy,",
+false
+],
+"TT-29662": [
+"and kept the peace for a thousand years\\eFG",
+false
+],
+"TT-29663": [
+"How can you possibly say that we're to blame\\eFG\\eFH",
+false
+],
+"TT-29664": [
+"Behold\\eFG",
+false
+],
+"TT-29667": [
+"The Cup overfloweth with man's doubt for his fellow man...with his hatred...with his violence\\eMVyea,",
+false
+],
+"TT-29668": [
+"his every negative urge\\eFG",
+false
+],
+"TT-29670": [
+"This once-hallowed chalice...now",
+false
+],
+"TT-29671": [
+"spills over with spite and despair...",
+false
+],
+"TT-29672": [
+"Proof, if any were needed,",
+false
+],
+"TT-29673": [
+"of humanity's irredeemable depravity.",
+false
+],
+"TT-29674": [
+"You were warned. You heard the prophecy",
+false
+],
+"TT-29675": [
+"and rushed headlong into war regardless.",
+false
+],
+"TT-29678": [
+"to purge this land of its human blight",
+false
+],
+"TT-29679": [
+"and create a new world, free of conflict.",
+false
+],
+"TT-29682": [
+"You believe, because you are twinned,",
+false
+],
+"TT-29683": [
+"this makes you doubly correct\\eFH",
+false
+],
+"TT-29686": [
+"The earth has been bathed in blood,",
+false
+],
+"TT-29687": [
+"and we have duly taken our place as the world's true rulers.",
+false
+],
+"TT-29688": [
+"We hereby decree... That humankind, in its entirety, must be exterminated, once and for all\\eFG",
+false
+],
+"TT-29689": [
+"And build a world truly filled with peace...",
+true
+],
+"TT-29690": [
+"That is the mission laid upon us, the twin kings...",
+true
+],
+"TT-29691": [
+"Our sacred duty!",
+true
+],
+"TT-29694": [
+"Guess these guys",
+false
+],
+"TT-29695": [
+"mean business.",
+false
+],
+"TT-29713": [
+"What nonsense is this\\eFH",
+false
+],
+"TT-29714": [
+"It... It can't be\\eFG",
+false
+],
+"TT-29718": [
+"My name is",
+false
+],
+"TT-29719": [
+"Fractos\\eFG",
+false
+],
+"TT-29722": [
+"Wait, that's... Isn't he the one who started the war a thousand years ago\\eFH",
+false
+],
+"TT-29723": [
+"Surely not...",
+false
+],
+"TT-29731": [
+"By posing as your pathetic ruler's twin brother, I gained access to the highest office in the Seven Realms\\eFG",
+false
+],
+"TT-29732": [
+"Thus did I corrupt the Cup of Kings,",
+false
+],
+"TT-29733": [
+"and convince him to destroy his own people\\eFG",
+false
+],
+"TT-29737": [
+"In his heart of hearts, your High King",
+false
+],
+"TT-29738": [
+"was an unusually fatalistic",
+false
+],
+"TT-29739": [
+"creature.",
+false
+],
+"TT-29740": [
+"He was a very willing pawn in my game...but",
+false
+],
+"TT-29741": [
+"one which has served its purpose.",
+false
+],
+"TT-29742": [
+"The Seven Realms have been plunged into chaos,",
+false
+],
+"TT-29743": [
+"and the Cup of Kings overflows with the darkness of men's hearts...",
+false
+],
+"TT-29745": [
+"And this time...",
+true
+],
+"TT-29747": [
+"and I shall become a being more terrible than the very gods themselves\\eFG",
+false
+],
+"TT-29748": [
+"Not if I have anything to do with it\\eFG",
+false
+],
+"TT-29749": [
+"Ohhh\\eFH Now that looks familiar.",
+false
+],
+"TT-29750": [
+"It would seem that you and I are related, my dear.",
+false
+],
+"TT-29751": [
+"I would have hoped for a little more respect...from my own blood\\eFG",
+false
+],
+"TT-29752": [
+"Why would I ever respect you\\eFH",
+false
+],
+"TT-29753": [
+"You're a stain on my family's name\\eMVone",
+false
+],
+"TT-29754": [
+"that I mean to erase\\eFG",
+false
+],
+"TT-29757": [
+"Can it really be true\\eFH Has a thousand years of monotony turned those of my bloodline",
+false
+],
+"TT-29758": [
+"into mewling moralists\\eFH",
+false
+],
+"TT-29759": [
+"How deplorable.",
+true
+],
+"TT-29763": [
+"When you grit your teeth like that,",
+false
+],
+"TT-29764": [
+"you look just like your father.",
+false
+],
+"TT-29768": [
+"It was I who told the prophecy",
+false
+],
+"TT-29769": [
+"to the Queen of Ingenia.",
+false
+],
+"TT-29770": [
+"And yes...it was I who slipped into your father's chamber... and thrust a knife in his back\\eFG",
+false
+],
+"TT-29771": [
+"All of it was my doing!",
+true
+],
+"TT-29773": [
+"Lest there be any lingering doubt, my dear humans,",
+false
+],
+"TT-29774": [
+"you are powerless to stop me.",
+false
+],
+"TT-29775": [
+"You see...now that the Cup of Kings lies in my grasp,",
+false
+],
+"TT-29776": [
+"my might knows no equal in this world or the next\\eFG",
+false
+],
+"TT-29780": [
+"There has to be another way...",
+false
+],
+"TT-29781": [
+"I only wish there were.",
+false
+],
+"TT-29782": [
+"But you know what would happen",
+false
+],
+"TT-29783": [
+"if anyone learnt the truth.",
+false
+],
+"TT-29784": [
+"Even if we kept them locked away,",
+false
+],
+"TT-29785": [
+"he'd be sure to find them sooner or later.",
+false
+],
+"TT-29794": [
+"Hey\\eFG",
+false
+],
+"TT-29795": [
+"What d'you think you're doing\\eFG\\eFH",
+false
+],
+"TT-29796": [
+"Seriously\\eFG What's got into you\\eFG\\eFH",
+false
+],
+"TT-29797": [
+"There has to be another way...",
+false
+],
+"TT-29798": [
+"I only wish there were.",
+false
+],
+"TT-29799": [
+"But you know what would happen",
+false
+],
+"TT-29800": [
+"if anyone learnt the truth.",
+false
+],
+"TT-29801": [
+"Even if we kept them locked away,",
+false
+],
+"TT-29802": [
+"he'd be sure to find them sooner or later.",
+false
+],
+"TT-29813": [
+"What on earth is going on!?",
+true
+],
+"TT-29814": [
+"Why!?",
+true
+],
+"TT-29817": [
+"And I didn't have anything to do with",
+false
+],
+"TT-29818": [
+"starting the war, y\\eMV",
+false
+],
+"TT-29829": [
+"Wake up\\eFG",
+false
+],
+"TT-29830": [
+"Please, wake up\\eFG",
+false
+],
+"TT-29841": [
+"So, uh...what",
+false
+],
+"TT-29842": [
+"exactly happened to us back there\\eFH",
+false
+],
+"TT-29843": [
+"Fractos hit us with the lightning,",
+false
+],
+"TT-29844": [
+"and then...",
+false
+],
+"TT-29845": [
+"Sorry, lad...but",
+false
+],
+"TT-29846": [
+"that's as much as any of us remembers.",
+false
+],
+"TT-29847": [
+"We woke up down here,",
+false
+],
+"TT-29848": [
+"with no Pinnacle o' Peace left up there...",
+false
+],
+"TT-29849": [
+"While we were out cold,",
+true
+],
+"TT-29850": [
+"Guess someone was lookin' out for us, huh\\eFH Got us outta there before the whole place came crumblin' down.",
+false
+],
+"TT-29854": [
+"The truth is...while",
+false
+],
+"TT-29855": [
+"we were unconscious...it",
+false
+],
+"TT-29856": [
+"seems we all had the same dream.",
+false
+],
+"TT-29859": [
+"We dreamt that you were",
+false
+],
+"TT-29860": [
+"twins\\eMVtwins descended from High King Unos himself.",
+false
+],
+"TT-29864": [
+"L-Look\\eFG",
+false
+],
+"TT-29865": [
+"Why...\\eFH",
+false
+],
+"TT-29868": [
+"I never meant to start a war in this world...",
+true
+],
+"TT-29873": [
+"So, then... It seems like...we're",
+false
+],
+"TT-29874": [
+"not cousins...",
+false
+],
+"TT-29879": [
+"Wake up\\eFG",
+false
+],
+"TT-29880": [
+"Please, wake up\\eFG",
+false
+],
+"TT-29891": [
+"So, uh...what",
+false
+],
+"TT-29892": [
+"exactly happened to us back there\\eFH",
+false
+],
+"TT-29893": [
+"Fractos hit us with the lightning,",
+false
+],
+"TT-29894": [
+"and then...",
+false
+],
+"TT-29895": [
+"Sorry, lad...but",
+false
+],
+"TT-29896": [
+"that's as much as any of us remembers.",
+false
+],
+"TT-29897": [
+"We woke up down here,",
+false
+],
+"TT-29898": [
+"with no Pinnacle o' Peace left up there...",
+false
+],
+"TT-29899": [
+"While we were out cold,",
+true
+],
+"TT-29900": [
+"Guess someone was lookin' out for us, huh\\eFH Got us outta there before the whole place came crumblin' down.",
+false
+],
+"TT-29904": [
+"The truth is...while",
+false
+],
+"TT-29905": [
+"we were unconscious...it",
+false
+],
+"TT-29906": [
+"seems we all had the same dream.",
+false
+],
+"TT-29909": [
+"We dreamt that you were",
+false
+],
+"TT-29910": [
+"twins\\eMVtwins descended from High King Unos himself.",
+false
+],
+"TT-29915": [
+"What is this...?",
+true
+],
+"TT-29916": [
+"A throne...?",
+true
+],
+"TT-29917": [
+"Where is he\\eFH",
+false
+],
+"TT-29918": [
+"It seems Fractos is otherwise engaged.",
+false
+],
+"TT-29919": [
+"Bet he's scared of us,",
+true
+],
+"TT-29921": [
+"My congratulations, humans\\eFG",
+false
+],
+"TT-29922": [
+"How marvellous it must feel to such lowly creatures",
+false
+],
+"TT-29923": [
+"to bask in my divine presence once more\\eFG",
+false
+],
+"TT-29929": [
+"Or else...",
+true
+],
+"TT-29930": [
+"has that accursed nuisance",
+true
+],
+"TT-29931": [
+"come crawling back to trouble me once more...?",
+true
+],
+"TT-29936": [
+"The more worthless and lowly a creature is,",
+true
+],
+"TT-29937": [
+"the more stubbornly,",
+true
+],
+"TT-29938": [
+"the more shamelessly",
+true
+],
+"TT-29939": [
+"it clings to life!",
+true
+],
+"TT-29942": [
+"you are hopelessly powerless.",
+true
+],
+"TT-29944": [
+"I shall leave not even a trace",
+true
+],
+"TT-29945": [
+"that you ever lived!",
+true
+],
+"TT-29949": [
+"We've barely even started\\eMVand",
+false
+],
+"TT-29950": [
+"you've barely made a scratch\\eFG",
+false
+],
+"TT-29952": [
+"Now...cower for me like good little",
+false
+],
+"TT-29953": [
+"pets...and DIE\\eFG",
+false
+],
+"TT-29956": [
+"So it's you two...",
+true
+],
+"TT-29957": [
+"Unos, old boy\\eMVI have found",
+false
+],
+"TT-29958": [
+"your elusive offspring at last\\eFG",
+false
+],
+"TT-29959": [
+"Wonderful!",
+true
+],
+"TT-29960": [
+"I have merely to pluck off their heads,",
+false
+],
+"TT-29961": [
+"and my revenge against you will be complete\\eFG",
+false
+],
+"TT-29962": [
+"And then...at long last...",
+false
+],
+"TT-29963": [
+"I alone will be Supreme Sovereign",
+false
+],
+"TT-29964": [
+"of this world,",
+false
+],
+"TT-29967": [
+"One thousand years ago, almost to the hour, I took on this monstrous form,",
+false
+],
+"TT-29968": [
+"and settled down to wait.",
+false
+],
+"TT-29969": [
+"To await the day that I would meet you, children of Unos\\eMVand",
+false
+],
+"TT-29970": [
+"tear you limb from limb\\eFG",
+false
+],
+"TT-29971": [
+"Oh, you have got to be joking\\eFG",
+false
+],
+"TT-29972": [
+"He's getting bigger and bigger!",
+true
+],
+"TT-29982": [
+"Since you've been waiting for a thousand years,",
+false
+],
+"TT-29983": [
+"I'd say it's time we finished this\\eFG",
+false
+],
+"TT-29984": [
+"Prepare yourself, Fractos!",
+true
+],
+"TT-29985": [
+"You are s-spirited...",
+false
+],
+"TT-30002": [
+"And the brand with which his kin were cursed",
+false
+],
+"TT-30003": [
+"has passed along with him...",
+false
+],
+"TT-30004": [
+"Children of Unos,",
+false
+],
+"TT-30005": [
+"you have my thanks...",
+false
+],
+"TT-30006": [
+"along with those of your noble forefather, whose greatest wish has at last been fulfilled.",
+false
+],
+"TT-30007": [
+"That which he strove to achieve one thousand years ago",
+false
+],
+"TT-30008": [
+"is now done.",
+false
+],
+"TT-30012": [
+"Take the Cup of Kings,",
+false
+],
+"TT-30013": [
+"and make this riven realm whole once more.",
+false
+],
+"TT-30014": [
+"Across a thousand years,",
+true
+],
+"TT-30016": [
+"Quickly, everyone\\eMVI don't think",
+false
+],
+"TT-30017": [
+"this castle's going to last much longer.",
+false
+],
+"TT-30020": [
+"Look at that...",
+false
+],
+"TT-30021": [
+"It's disappearing...",
+false
+],
+"TT-30022": [
+"It's gone...",
+false
+],
+"TT-30023": [
+"That's it.",
+false
+],
+"TT-30024": [
+"It's all over.",
+false
+],
+"TT-30026": [
+"We have an announcement to make\\eMVthe",
+false
+],
+"TT-30027": [
+"prophecy is fulfilled,",
+false
+],
+"TT-30028": [
+"and the sovereign twins are found.",
+false
+],
+"TT-30029": [
+"Look.",
+false
+],
+"TT-30030": [
+"W-Wait\\eFG",
+false
+],
+"TT-30031": [
+"Even if we are the twins from the prophecy,",
+false
+],
+"TT-30032": [
+"you can't just stick crowns on our heads\\eFG",
+false
+],
+"TT-30034": [
+"I mean, we don't know",
+false
+],
+"TT-30035": [
+"the first thing about how to rule\\eFG",
+false
+],
+"TT-30036": [
+"It was you who defeated Fractos. You who saved this world.",
+false
+],
+"TT-30037": [
+"I know of none more qualified than you",
+false
+],
+"TT-30038": [
+"to rule over it.",
+false
+],
+"TT-30039": [
+"Don't worry, you're going to be just fine\\eFG",
+false
+],
+"TT-30040": [
+"And even if you do make a mess of it,",
+false
+],
+"TT-30041": [
+"we'll always be around to pick up the pieces.",
+false
+],
+"TT-30048": [
+"Everyone's gone.",
+true
+],
+"TT-30049": [
+"That's odd.",
+false
+],
+"TT-30050": [
+"They were here a minute ago...",
+false
+],
+"TT-30051": [
+"I'll go and find them\\eFG",
+false
+],
+"TT-30062": [
+"You mean...you're",
+false
+],
+"TT-30063": [
+"going back to your own worlds\\eFH",
+false
+],
+"TT-30066": [
+"Fractos is defeated,",
+false
+],
+"TT-30067": [
+"and now this world is at peace once again.",
+false
+],
+"TT-30068": [
+"Our role in this adventure...is",
+false
+],
+"TT-30069": [
+"complete.",
+false
+],
+"TT-30070": [
+"Wait, no\\eFG",
+false
+],
+"TT-30071": [
+"No... You can't go...",
+false
+],
+"TT-30072": [
+"No gloomy goodbyes for me.",
+true
+],
+"TT-30073": [
+"You two're in charge around here now.",
+false
+],
+"TT-30075": [
+"Still, what a presumptuous thing to ask.",
+true
+],
+"TT-30080": [
+"I, too, correspond with this sentiment.",
+false
+],
+"TT-30081": [
+"With yourselves as rulers,",
+false
+],
+"TT-30082": [
+"the world assuredly is destined for excellence\\eFG",
+false
+],
+"TT-30083": [
+"Yeah!",
+true
+],
+"TT-30085": [
+"Everyone...",
+true
+],
+"TT-30086": [
+"You know, when I get home, I'm going to tell all my friends",
+false
+],
+"TT-30087": [
+"about you, and the grrreat adventure we had together\\eFG",
+false
+],
+"TT-30090": [
+"I want you to promise me that... That we'll all meet up again one day\\eFG",
+false
+],
+"TT-30091": [
+"It's a promise!",
+true
+],
+"TT-30092": [
+"You big baby!",
+true
+],
+"TT-30095": [
+"Now, now, lad.",
+false
+],
+"TT-30096": [
+"What did we say about tryin' to be big strong boys",
+false
+],
+"TT-30097": [
+"and keepin' from sheddin' a tear, eh\\eFH",
+false
+],
+"TT-30099": [
+"After all we've done together,",
+false
+],
+"TT-30100": [
+"you can hardly blame everyone for feeling sad.",
+false
+],
+"TT-30105": [
+"It's just...after everything we've been through together,",
+false
+],
+"TT-30106": [
+"we thought it would be too sad.",
+false
+],
+"TT-30108": [
+"Still, I'm glad we got to see you one last time.",
+true
+],
+"TT-30111": [
+"H-Hey, w-wait\\eFG",
+false
+],
+"TT-30112": [
+"Ciao.",
+false
+],
+"TT-30115": [
+"BYE-BYYYE\\eFG",
+false
+],
+"TT-30116": [
+"See you again!",
+true
+],
+"TT-30117": [
+"Take care of yourselves!",
+true
+],
+"TT-30120": [
+"Everyone\\eMW!",
+true
+],
+"TT-30121": [
+"Have a safe trip\\eFG",
+false
+],
+"TT-30122": [
+"Huzzah\\eFG Hooray\\eFG",
+false
+],
+"TT-30136": [
+"Everyone's dreaming of the day",
+false
+],
+"TT-30137": [
+"the prophecy's fulfilled and peace returns for good...",
+false
+],
+"TT-30141": [
+"We'll just have to do our best\\eMVfor",
+false
+],
+"TT-30142": [
+"the sake of our world,",
+false
+],
+"TT-30143": [
+"and everyone in it\\eFG",
+false
+]
+}

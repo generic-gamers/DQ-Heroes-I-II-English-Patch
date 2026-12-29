@@ -1,0 +1,358 @@
+{
+"/dqh1/": {
+"slime sword": [
+"a slime sword",
+"the slime sword",
+"slime swords",
+2,
+0,
+0
+],
+"gooey gloves": [
+"a pair of gooey gloves",
+"the gooey gloves",
+"gooey gloves",
+2,
+0,
+1
+],
+"goolden axe": [
+"a goolden axe",
+"the goolden axe",
+"goolden axes",
+2,
+0,
+0
+],
+"goomerang": [
+"a goomerang",
+"the goomerang",
+"goomerangs",
+2,
+0,
+0
+],
+"goopid's bow": [
+"a goopid's bow",
+"the goopid's bow",
+"goopid's bows",
+2,
+0,
+0
+],
+"squishing rod": [
+"a squishing rod",
+"the squishing rod",
+"squishing rods",
+2,
+0,
+0
+],
+"gungenir": [
+"a gungenir",
+"the gungenir",
+"gungenirs",
+2,
+0,
+0
+],
+"fandangoos": [
+"a pair of fandangoos",
+"the fandangoos",
+"fandangoos",
+2,
+0,
+0
+],
+"slime-on-a-stick": [
+"a slime-on-a-stick",
+"the slime-on-a-stick",
+"slimes-on-sticks",
+2,
+0,
+0
+],
+"gooreat sword": [
+"a gooreat sword",
+"the gooreat sword",
+"gooreat swords",
+2,
+0,
+0
+],
+"splat o' nine tails": [
+"a splat o' nine tails",
+"the splat o' nine tails",
+"splats o' nine tails",
+2,
+0,
+0
+],
+"Victory's Secret": [
+"a dose of Victory's Secret",
+"the Victory's Secret",
+"doses of Victory's Secret",
+2,
+0,
+0
+],
+"pearly map": [
+"a pearly map",
+"the pearly map",
+"pearly maps",
+2,
+0,
+0
+],
+"happy map": [
+"a happy map",
+"the happy map",
+"happy maps",
+2,
+0,
+0
+],
+"quick slime earrings": [
+"a pair of quick slime earrings",
+"the quick slime earrings",
+"pairs of quick slime earrings",
+2,
+0,
+1
+],
+"classic slime earrings": [
+"a pair of classic slime earrings",
+"the classic slime earrings",
+"pairs of classic slime earrings",
+2,
+0,
+1
+],
+"luxury slime earrings": [
+"a pair of luxury slime earrings",
+"the luxury slime earrings",
+"pairs of luxury slime earrings",
+2,
+0,
+1
+],
+"quick beckoning bell": [
+"a quick beckoning bell",
+"the quick beckoning bell",
+"quick beckoning bells",
+2,
+0,
+0
+],
+"classic beckoning bell": [
+"a classic beckoning bell",
+"the classic beckoning bell",
+"classic beckoning bells",
+2,
+0,
+0
+],
+"luxury beckoning bell": [
+"a luxury beckoning bell",
+"the luxury beckoning bell",
+"luxury beckoning bells",
+2,
+0,
+0
+]
+},
+"/dqh2/": {
+"palace warrior's sword": [
+"a palace warrior's sword",
+"the palace warrior's sword",
+"palace warrior's swords",
+2,
+0,
+0
+],
+"champion's sword": [
+"a champion's sword",
+"the champion's sword",
+"champion's swords",
+2,
+0,
+0
+],
+"dream blade": [
+"a dream blade",
+"the dream blade",
+"dream blades",
+2,
+0,
+0
+],
+"saw blade": [
+"a saw blade",
+"the saw blade",
+"saw blades",
+2,
+0,
+0
+],
+"ironcleaver": [
+"an ironcleaver",
+"the ironcleaver",
+"ironcleavers",
+2,
+1,
+0
+],
+"aurora blade": [
+"an aurora blade",
+"the aurora blade",
+"aurora blades",
+2,
+1,
+0
+],
+"über champion's sword": [
+"an über champion's sword",
+"the über champion's sword",
+"über champion's swords",
+2,
+1,
+0
+],
+"metal slime orb": [
+"a metal slime orb",
+"the metal slime orb",
+"metal slime orbs",
+2,
+0,
+0
+],
+"bronze orb": [
+"a bronze orb",
+"the bronze orb",
+"bronze orbs",
+-1,
+0,
+0
+],
+"silver orb": [
+"a silver orb",
+"the silver orb",
+"silver orbs",
+-1,
+0,
+0
+],
+"platinum orb": [
+"a platinum orb",
+"the platinum orb",
+"platinum orbs",
+-1,
+0,
+0
+],
+"stealth orb": [
+"a stealth orb",
+"the stealth orb",
+"stealth orbs",
+-1,
+0,
+0
+],
+"liquid metal orb": [
+"a liquid metal orb",
+"the liquid metal orb",
+"liquid metal orbs",
+2,
+0,
+0
+],
+"would-be weapon of wealth": [
+"a would-be weapon of wealth",
+"the would-be weapon of wealth",
+"would-be weapons of wealth",
+2,
+0,
+0
+],
+"blade essence": [
+"a lump of blade essence",
+"the blade essence",
+"lumps of blade essence",
+2,
+0,
+0
+],
+"Estark's tear": [
+"an Estark's tear",
+"the Estark's tear",
+"Estark's tears",
+2,
+1,
+0
+],
+"Dragonlord's tear": [
+"a Dragonlord's tear",
+"the Dragonlord's tear",
+"Dragonlord's tears",
+2,
+0,
+0
+],
+"Malroth's tear": [
+"a Malroth's tear",
+"the Malroth's tear",
+"Malroth's tears",
+2,
+0,
+0
+],
+"would-be weapon of wonder fragments": [
+"some would-be weapon of wonder fragments",
+"the would-be weapon of wonder fragments",
+"would-be weapon of wonder fragments",
+2,
+0,
+1
+],
+"blade shards": [
+"a handful of blade shards",
+"the blade shards",
+"handfuls of blade shards",
+2,
+0,
+1
+],
+"crystal shard": [
+"a crystal shard",
+"the crystal shard",
+"crystal shards",
+2,
+0,
+0
+],
+"handmade medal": [
+"a handmade medal",
+"the handmade medal",
+"handmade medals",
+2,
+0,
+0
+],
+"Ragnar": [
+"Ragnar",
+"Ragnar",
+"Ragnar",
+0,
+0,
+0
+],
+"Healie": [
+"Healie",
+"Healie",
+"Healie",
+0,
+0,
+0
+]
+}
+}

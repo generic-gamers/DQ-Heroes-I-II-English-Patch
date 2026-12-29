@@ -1,0 +1,25 @@
+# Python build output
+__pycache__/
+*.pyc
+
+# Build workspace (game data, caches, intermediate files)
+tools/work/
+
+# The installer output, which contains full game files. Never commit it.
+DQHeroes_EN_mod/
+atmosphere/
+mods/
+
+# Never commit console keys or game dumps
+*.keys
+prod.keys
+title.keys
+*.nsp
+*.xci
+*.nca
+romfs/
+LINKDATA.BIN
+
+# OS files
+.DS_Store
+Thumbs.db

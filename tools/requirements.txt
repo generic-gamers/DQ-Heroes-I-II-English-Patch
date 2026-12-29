@@ -1,0 +1,8 @@
+numpy
+Pillow
+scipy
+openpyxl
+etcpak
+texture2ddecoder
+keystone-engine
+quicktex

@@ -1,0 +1,10718 @@
+{
+"/dqh1/": {
+"Luceus": [
+"Luceus",
+"Luceus",
+"Luceuses",
+0,
+-1,
+0
+],
+"Healix": [
+"Healix",
+"Healix",
+"Healixes",
+0,
+-1,
+0
+],
+"Alena": [
+"Alena",
+"Alena",
+"Alenas",
+1,
+-1,
+0
+],
+"Kiryl": [
+"Kiryl",
+"Kiryl",
+"Kiryls",
+0,
+-1,
+0
+],
+"Maya": [
+"Maya",
+"Maya",
+"Mayas",
+1,
+-1,
+0
+],
+"Bianca": [
+"Bianca",
+"Bianca",
+"Biancas",
+1,
+-1,
+0
+],
+"Nera": [
+"Nera",
+"Nera",
+"Neras",
+1,
+-1,
+0
+],
+"Terry": [
+"Terry",
+"Terry",
+"Terrys",
+0,
+-1,
+0
+],
+"Jessica": [
+"Jessica",
+"Jessica",
+"Jessicas",
+1,
+-1,
+0
+],
+"Yangus": [
+"Yangus",
+"Yangus",
+"Yanguses",
+0,
+-1,
+0
+],
+"Aurora": [
+"Aurora",
+"Aurora",
+"Auroras",
+1,
+-1,
+0
+],
+"Doric": [
+"Doric",
+"Doric",
+"Dorics",
+0,
+-1,
+0
+],
+"Isla": [
+"Isla",
+"Isla",
+"Islas",
+1,
+-1,
+0
+],
+"young man": [
+"a young man",
+"the young man",
+"young men",
+-1,
+-1,
+0
+],
+"young woman": [
+"a young woman",
+"the young woman",
+"young women",
+-1,
+-1,
+0
+],
+"granny": [
+"a granny",
+"the granny",
+"grannies",
+-1,
+-1,
+0
+],
+"priestess": [
+"a priestess",
+"the priestess",
+"priestesses",
+-1,
+-1,
+0
+],
+"thug": [
+"a thug",
+"the thug",
+"thugs",
+-1,
+-1,
+0
+],
+"Dawnsholm Duo": [
+"the Dawnsholm Duo",
+"the Dawnsholm Duo",
+"Dawnsholm Duos",
+-1,
+-1,
+0
+],
+"cellar doors": [
+"a set of cellar doors",
+"the cellar doors",
+"cellar doors",
+-1,
+-1,
+1
+],
+"merchant": [
+"a merchant",
+"the merchant",
+"merchants",
+-1,
+-1,
+0
+],
+"Yggdrasil root": [
+"an Yggdrasil root",
+"the Yggdrasil root",
+"Yggdrasil roots",
+-1,
+-1,
+0
+],
+"soldier": [
+"a soldier",
+"the soldier",
+"soldiers",
+-1,
+-1,
+0
+],
+"gates of Sylvea": [
+"the gates of Sylvea",
+"the gates of Sylvea",
+"gates of Sylvea",
+-1,
+-1,
+1
+],
+"elven houses": [
+"some elven houses",
+"the elven houses",
+"elven houses",
+-1,
+-1,
+1
+],
+"Beryl's Betrothed": [
+"Beryl's Betrothed",
+"Beryl's Betrothed",
+"Beryl's Betrotheds",
+-1,
+-1,
+0
+],
+"Beryl": [
+"Beryl",
+"Beryl",
+"Beryls",
+-1,
+-1,
+0
+],
+"Mayor of Colissea": [
+"the Mayor of Colissea",
+"the Mayor of Colissea",
+"Mayors of Colissea",
+-1,
+-1,
+0
+],
+"Elven Elder": [
+"the Elven Elder",
+"the Elven Elder",
+"Elven Elders",
+-1,
+-1,
+0
+],
+"Foreman": [
+"the Foreman",
+"the Foreman",
+"Foremen",
+-1,
+-1,
+0
+],
+"tower door": [
+"a tower door",
+"the tower door",
+"tower doors",
+-1,
+-1,
+0
+],
+"generator": [
+"a generator",
+"the generator",
+"generators",
+-1,
+-1,
+0
+],
+"gates of Colissea": [
+"the gates of Colissea",
+"the gates of Colissea",
+"gates of Colissea",
+-1,
+-1,
+1
+],
+"oracle gates": [
+"a set of oracle gates",
+"the oracle gates",
+"oracle gates",
+-1,
+-1,
+0
+],
+"barricade": [
+"a barricade",
+"the barricade",
+"barricades",
+-1,
+-1,
+0
+],
+"Tree of Life": [
+"the Tree of Life",
+"the Tree of Life",
+"Trees of Life",
+-1,
+-1,
+0
+],
+"Goddess statue": [
+"a Goddess statue",
+"the Goddess statue",
+"Goddess statues",
+-1,
+-1,
+0
+],
+"Royal Guards": [
+"a group of Royal Guards",
+"the Royal Guards",
+"Royal Guards",
+-1,
+-1,
+1
+],
+"dwarven duo": [
+"a dwarven duo",
+"the dwarven duo",
+"dwarven duos",
+-1,
+-1,
+0
+],
+"happy couple": [
+"the happy couple",
+"the happy couple",
+"happy couples",
+-1,
+-1,
+1
+],
+"castle gates": [
+"the castle gates",
+"the castle gates",
+"castle gates",
+-1,
+-1,
+1
+],
+"iron broadsword": [
+"an iron broadsword",
+"the iron broadsword",
+"iron broadswords",
+-1,
+1,
+0
+],
+"steel broadsword": [
+"a steel broadsword",
+"the steel broadsword",
+"steel broadswords",
+-1,
+0,
+0
+],
+"iron axe": [
+"an iron axe",
+"the iron axe",
+"iron axes",
+-1,
+1,
+0
+],
+"battle-axe": [
+"a battle-axe",
+"the battle-axe",
+"battle-axes",
+-1,
+0,
+0
+],
+"iron lance": [
+"an iron lance",
+"the iron lance",
+"iron lances",
+-1,
+1,
+0
+],
+"holy lance": [
+"a holy lance",
+"the holy lance",
+"holy lances",
+-1,
+0,
+0
+],
+"iron fans": [
+"a pair of iron fans",
+"the iron fans",
+"pairs of iron fans",
+-1,
+0,
+1
+],
+"lunar fans": [
+"a pair of lunar fans",
+"the lunar fans",
+"pairs of lunar fans",
+-1,
+0,
+1
+],
+"silver rapier": [
+"a silver rapier",
+"the silver rapier",
+"silver rapiers",
+-1,
+0,
+0
+],
+"bastard sword": [
+"a bastard sword",
+"the bastard sword",
+"bastard swords",
+-1,
+0,
+0
+],
+"twinkle twinkle little staff": [
+"a twinkle twinkle little staff",
+"the twinkle twinkle little staff",
+"twinkle twinkle little staffs",
+-1,
+0,
+0
+],
+"wyvern wand": [
+"a wyvern wand",
+"the wyvern wand",
+"wyvern wands",
+-1,
+0,
+0
+],
+"short bow": [
+"a short bow",
+"the short bow",
+"short bows",
+-1,
+0,
+0
+],
+"Eros' bow": [
+"an Eros' bow",
+"the Eros' bow",
+"Eros' bows",
+-1,
+1,
+0
+],
+"iron gauntlets": [
+"a pair of iron gauntlets",
+"the iron gauntlets",
+"pairs of iron gauntlets",
+-1,
+0,
+1
+],
+"talismains": [
+"a pair of talismains",
+"the talismains",
+"pairs of talismains",
+-1,
+0,
+1
+],
+"winged wand": [
+"a winged wand",
+"the winged wand",
+"winged wands",
+-1,
+0,
+0
+],
+"scale shield": [
+"a scale shield",
+"the scale shield",
+"scale shields",
+-1,
+0,
+0
+],
+"steel shield": [
+"a steel shield",
+"the steel shield",
+"steel shields",
+-1,
+0,
+0
+],
+"driller pillar": [
+"a driller pillar",
+"the driller pillar",
+"driller pillars",
+-1,
+0,
+0
+],
+"barbed bludgeon": [
+"a barbed bludgeon",
+"the barbed bludgeon",
+"barbed bludgeons",
+-1,
+0,
+0
+],
+"gryphon's talon": [
+"a gryphon's talon",
+"the gryphon's talon",
+"gryphon's talons",
+-1,
+0,
+0
+],
+"swish buckler": [
+"a swish buckler",
+"the swish buckler",
+"swish bucklers",
+-1,
+0,
+0
+],
+"chain whip": [
+"a chain whip",
+"the chain whip",
+"chain whips",
+-1,
+0,
+0
+],
+"morning star": [
+"a morning star",
+"the morning star",
+"morning stars",
+-1,
+0,
+0
+],
+"bronze boomerang": [
+"a bronze boomerang",
+"the bronze boomerang",
+"bronze boomerangs",
+-1,
+0,
+0
+],
+"gusterang": [
+"a gusterang",
+"the gusterang",
+"gusterangs",
+-1,
+0,
+0
+],
+"peafowl fans": [
+"a pair of peafowl fans",
+"the peafowl fans",
+"pairs of peafowl fans",
+-1,
+0,
+1
+],
+"potshot bow": [
+"a potshot bow",
+"the potshot bow",
+"potshot bows",
+-1,
+0,
+0
+],
+"cautery sword": [
+"a cautery sword",
+"the cautery sword",
+"cautery swords",
+-1,
+0,
+0
+],
+"dragonsbane": [
+"a dragonsbane",
+"the dragonsbane",
+"dragonsbanes",
+-1,
+0,
+0
+],
+"miracle sword": [
+"a miracle sword",
+"the miracle sword",
+"miracle swords",
+-1,
+0,
+0
+],
+"bronze greatsword": [
+"a bronze greatsword",
+"the bronze greatsword",
+"bronze greatswords",
+2,
+0,
+0
+],
+"broad sword": [
+"a broad sword",
+"the broad sword",
+"broad swords",
+2,
+0,
+0
+],
+"sizeable scissors": [
+"a pair of sizeable scissors",
+"the sizeable scissors",
+"pairs of sizeable scissors",
+2,
+0,
+1
+],
+"fond wand": [
+"a fond wand",
+"the fond wand",
+"fond wands",
+-1,
+0,
+0
+],
+"pixie stick": [
+"a pixie stick",
+"the pixie stick",
+"pixie sticks",
+-1,
+0,
+0
+],
+"platinum sword": [
+"a platinum sword",
+"the platinum sword",
+"platinum swords",
+-1,
+0,
+0
+],
+"Fizzle foil": [
+"a Fizzle foil",
+"the Fizzle foil",
+"Fizzle foils",
+-1,
+0,
+0
+],
+"fire blade": [
+"a fire blade",
+"the fire blade",
+"fire blades",
+-1,
+0,
+0
+],
+"battle fork": [
+"a battle fork",
+"the battle fork",
+"battle forks",
+-1,
+0,
+0
+],
+"demon spear": [
+"a demon spear",
+"the demon spear",
+"demon spears",
+-1,
+0,
+0
+],
+"storm spear": [
+"a storm spear",
+"the storm spear",
+"storm spears",
+-1,
+0,
+0
+],
+"moon axe": [
+"a moon axe",
+"the moon axe",
+"moon axes",
+-1,
+0,
+0
+],
+"king axe": [
+"a king axe",
+"the king axe",
+"king axes",
+-1,
+0,
+0
+],
+"obliteratoriser": [
+"an obliteratoriser",
+"the obliteratoriser",
+"obliteratorisers",
+-1,
+1,
+0
+],
+"mistick": [
+"a mistick",
+"the mistick",
+"misticks",
+-1,
+0,
+0
+],
+"diabolicane": [
+"a diabolicane",
+"the diabolicane",
+"diabolicanes",
+-1,
+0,
+0
+],
+"dragon rod": [
+"a dragon rod",
+"the dragon rod",
+"dragon rods",
+-1,
+0,
+0
+],
+"orichalcum gauntlets": [
+"a pair of orichalcum gauntlets",
+"the orichalcum gauntlets",
+"pairs of orichalcum gauntlets",
+-1,
+0,
+1
+],
+"devil's dukes": [
+"a pair of devil's dukes",
+"the devil's dukes",
+"pairs of devil's dukes",
+-1,
+0,
+1
+],
+"dragon dukes": [
+"a pair of dragon dukes",
+"the dragon dukes",
+"pairs of dragon dukes",
+-1,
+0,
+1
+],
+"hypnowhip": [
+"a hypnowhip",
+"the hypnowhip",
+"hypnowhips",
+-1,
+0,
+0
+],
+"sidewinder": [
+"a sidewinder",
+"the sidewinder",
+"sidewinders",
+-1,
+0,
+0
+],
+"dragontail whip": [
+"a dragontail whip",
+"the dragontail whip",
+"dragontail whips",
+-1,
+0,
+0
+],
+"stellar fans": [
+"a pair of stellar fans",
+"the stellar fans",
+"pairs of stellar fans",
+-1,
+0,
+1
+],
+"solar fans": [
+"a pair of solar fans",
+"the solar fans",
+"pairs of solar fans",
+-1,
+0,
+1
+],
+"magic circle": [
+"a magic circle",
+"the magic circle",
+"magic circles",
+-1,
+0,
+0
+],
+"condor's claws": [
+"a pair of condor's claws",
+"the condor's claws",
+"pairs of condor's claws",
+-1,
+0,
+1
+],
+"pentarang": [
+"a pentarang",
+"the pentarang",
+"pentarangs",
+-1,
+0,
+0
+],
+"blowy bow": [
+"a blowy bow",
+"the blowy bow",
+"blowy bows",
+-1,
+0,
+0
+],
+"Cheiron's bow": [
+"a Cheiron's bow",
+"the Cheiron's bow",
+"Cheiron's bows",
+-1,
+0,
+0
+],
+"magic shield": [
+"a magic shield",
+"the magic shield",
+"magic shields",
+-1,
+0,
+0
+],
+"power shield": [
+"a power shield",
+"the power shield",
+"power shields",
+-1,
+0,
+0
+],
+"dragon shield": [
+"a dragon shield",
+"the dragon shield",
+"dragon shields",
+-1,
+0,
+0
+],
+"falcon blade": [
+"a falcon blade",
+"the falcon blade",
+"falcon blades",
+-1,
+0,
+0
+],
+"nightcleaver": [
+"a nightcleaver",
+"the nightcleaver",
+"nightcleavers",
+2,
+0,
+0
+],
+"seraphic sceptre": [
+"a seraphic sceptre",
+"the seraphic sceptre",
+"seraphic sceptres",
+-1,
+0,
+0
+],
+"thunderbolt blade": [
+"a thunderbolt blade",
+"the thunderbolt blade",
+"thunderbolt blades",
+-1,
+0,
+0
+],
+"hero spear": [
+"a hero spear",
+"the hero spear",
+"hero spears",
+-1,
+0,
+0
+],
+"bad axe": [
+"a bad axe",
+"the bad axe",
+"bad axes",
+-1,
+0,
+0
+],
+"sunburst staff": [
+"a sunburst staff",
+"the sunburst staff",
+"sunburst staffs",
+-1,
+0,
+0
+],
+"beast paws": [
+"a pair of beast paws",
+"the beast paws",
+"pairs of beast paws",
+-1,
+0,
+1
+],
+"queen's whip": [
+"a queen's whip",
+"the queen's whip",
+"queen's whips",
+-1,
+0,
+0
+],
+"frond fans": [
+"a pair of frond fans",
+"the frond fans",
+"pairs of frond fans",
+-1,
+0,
+1
+],
+"meteorang": [
+"a meteorang",
+"the meteorang",
+"meteorangs",
+-1,
+0,
+0
+],
+"great bow": [
+"a great bow",
+"the great bow",
+"great bows",
+-1,
+0,
+0
+],
+"silver shield": [
+"a silver shield",
+"the silver shield",
+"silver shields",
+-1,
+0,
+0
+],
+"metal king sword": [
+"a metal king sword",
+"the metal king sword",
+"metal king swords",
+-1,
+0,
+0
+],
+"conqueror's sword": [
+"a conqueror's sword",
+"the conqueror's sword",
+"conqueror's swords",
+2,
+0,
+0
+],
+"butterfly baton": [
+"a butterfly baton",
+"the butterfly baton",
+"butterfly batons",
+-1,
+0,
+0
+],
+"platinum shield": [
+"a platinum shield",
+"the platinum shield",
+"platinum shields",
+-1,
+0,
+0
+],
+"metal king spear": [
+"a metal king spear",
+"the metal king spear",
+"metal king spears",
+-1,
+0,
+0
+],
+"conqueror's axe": [
+"a conqueror's axe",
+"the conqueror's axe",
+"conqueror's axes",
+-1,
+0,
+0
+],
+"knockout rod": [
+"a knockout rod",
+"the knockout rod",
+"knockout rods",
+-1,
+0,
+0
+],
+"golden claws": [
+"a pair of golden claws",
+"the golden claws",
+"pairs of golden claws",
+-1,
+0,
+1
+],
+"Gringham whip": [
+"a Gringham whip",
+"the Gringham whip",
+"Gringham whips",
+-1,
+0,
+0
+],
+"critical fans": [
+"a pair of critical fans",
+"the critical fans",
+"pairs of critical fans",
+-1,
+0,
+1
+],
+"metal wing boomerang": [
+"a metal wing boomerang",
+"the metal wing boomerang",
+"metal wing boomerangs",
+-1,
+0,
+0
+],
+"Odin's bow": [
+"an Odin's bow",
+"the Odin's bow",
+"Odin's bows",
+-1,
+1,
+0
+],
+"metal king shield": [
+"a metal king shield",
+"the metal king shield",
+"metal king shields",
+-1,
+0,
+0
+],
+"wyrmfang": [
+"a wyrmfang",
+"the wyrmfang",
+"wyrmfangs",
+2,
+0,
+0
+],
+"scirocco sceptre": [
+"a scirocco sceptre",
+"the scirocco sceptre",
+"scirocco sceptres",
+-1,
+0,
+0
+],
+"ogre shield": [
+"an ogre shield",
+"the ogre shield",
+"ogre shields",
+-1,
+1,
+0
+],
+"saint's spear": [
+"a saint's spear",
+"the saint's spear",
+"saint's spears",
+-1,
+0,
+0
+],
+"almighty axe": [
+"an almighty axe",
+"the almighty axe",
+"almighty axes",
+-1,
+1,
+0
+],
+"king's cudgel": [
+"a king's cudgel",
+"the king's cudgel",
+"king's cudgels",
+-1,
+0,
+0
+],
+"majestic mitts": [
+"a pair of majestic mitts",
+"the majestic mitts",
+"pairs of majestic mitts",
+-1,
+0,
+1
+],
+"sage's scourge": [
+"a sage's scourge",
+"the sage's scourge",
+"sage's scourges",
+-1,
+0,
+0
+],
+"fancy fans": [
+"a pair of fancy fans",
+"the fancy fans",
+"pairs of fancy fans",
+-1,
+0,
+1
+],
+"razer-wing boomerang": [
+"a razer-wing boomerang",
+"the razer-wing boomerang",
+"razer-wing boomerangs",
+-1,
+0,
+0
+],
+"emerald bow": [
+"an emerald bow",
+"the emerald bow",
+"emerald bows",
+-1,
+1,
+0
+],
+"captain's sword": [
+"a captain's sword",
+"the captain's sword",
+"captain's swords",
+-1,
+0,
+0
+],
+"captain's rapier": [
+"a captain's rapier",
+"the captain's rapier",
+"captain's rapiers",
+-1,
+0,
+0
+],
+"captain's shield": [
+"a captain's shield",
+"the captain's shield",
+"captain's shields",
+-1,
+0,
+0
+],
+"lord's sword": [
+"a lord's sword",
+"the lord's sword",
+"lord's swords",
+2,
+0,
+0
+],
+"Erdrick's sword": [
+"Erdrick's sword",
+"Erdrick's sword",
+"Erdrick's swords",
+-1,
+0,
+0
+],
+"Zenithian sword": [
+"a Zenithian sword",
+"the Zenithian sword",
+"Zenithian swords",
+-1,
+0,
+0
+],
+"wanderer's sword": [
+"a wanderer's sword",
+"the wanderer's sword",
+"wanderer's swords",
+-1,
+0,
+0
+],
+"Erdrick's shield": [
+"Erdrick's shield",
+"Erdrick's shield",
+"Erdrick's shields",
+-1,
+0,
+0
+],
+"Zenithian Shield": [
+"a Zenithian Shield",
+"the Zenithian Shield",
+"Zenithian Shields",
+-1,
+0,
+0
+],
+"wanderer's shield": [
+"a wanderer's shield",
+"the wanderer's shield",
+"wanderer's shields",
+-1,
+0,
+0
+],
+"skysteed sword": [
+"a skysteed sword",
+"the skysteed sword",
+"skysteed swords",
+2,
+0,
+0
+],
+"Briscoletti baton": [
+"a Briscoletti baton",
+"the Briscoletti baton",
+"Briscoletti batons",
+-1,
+0,
+0
+],
+"soul sucker": [
+"a soul sucker",
+"the soul sucker",
+"soul suckers",
+-1,
+0,
+0
+],
+"parson's partisan": [
+"a parson's partisan",
+"the parson's partisan",
+"parson's partisans",
+-1,
+0,
+0
+],
+"proper chopper": [
+"a proper chopper",
+"the proper chopper",
+"proper choppers",
+-1,
+0,
+0
+],
+"stout staff": [
+"a stout staff",
+"the stout staff",
+"stout staffs",
+-1,
+0,
+0
+],
+"gutsy gloves": [
+"a pair of gutsy gloves",
+"the gutsy gloves",
+"pairs of gutsy gloves",
+-1,
+0,
+1
+],
+"lady's lash": [
+"a lady's lash",
+"the lady's lash",
+"lady's lashes",
+-1,
+0,
+0
+],
+"fans fatale": [
+"a pair of fans fatale",
+"the fans fatale",
+"pairs of fans fatale",
+-1,
+0,
+1
+],
+"prototype boomerang": [
+"a prototype boomerang",
+"the prototype boomerang",
+"prototype boomerangs",
+-1,
+0,
+0
+],
+"tomboy's bow": [
+"a tomboy's bow",
+"the tomboy's bow",
+"tomboy's bows",
+-1,
+0,
+0
+],
+"saintess shield": [
+"a saintess shield",
+"the saintess shield",
+"saintess shield",
+-1,
+0,
+0
+],
+"metal king greatsword": [
+"a metal king greatsword",
+"the metal king greatsword",
+"metal king greatswords",
+2,
+0,
+0
+],
+"stardust sword": [
+"a stardust sword",
+"the stardust sword",
+"stardust swords",
+2,
+0,
+0
+],
+"plain orb": [
+"a plain orb",
+"the plain orb",
+"plain orbs",
+-1,
+0,
+0
+],
+"wayfarer's orb": [
+"a wayfarer's orb",
+"the wayfarer's orb",
+"wayfarer's orbs",
+-1,
+0,
+0
+],
+"leather orb": [
+"a leather orb",
+"the leather orb",
+"leather orbs",
+-1,
+0,
+0
+],
+"scale orb": [
+"a scale orb",
+"the scale orb",
+"scale orbs",
+-1,
+0,
+0
+],
+"chainmail orb": [
+"a chainmail orb",
+"the chainmail orb",
+"chainmail orbs",
+-1,
+0,
+0
+],
+"bronze orb": [
+"a bronze orb",
+"the bronze orb",
+"bronze orbs",
+-1,
+0,
+0
+],
+"iron orb": [
+"an iron orb",
+"the iron orb",
+"iron orbs",
+-1,
+1,
+0
+],
+"steel orb": [
+"a steel orb",
+"the steel orb",
+"steel orbs",
+-1,
+0,
+0
+],
+"orb of evasion": [
+"an orb of evasion",
+"the orb of evasion",
+"orbs of evasion",
+-1,
+1,
+0
+],
+"silver orb": [
+"a silver orb",
+"the silver orb",
+"silver orbs",
+-1,
+0,
+0
+],
+"magic orb": [
+"a magic orb",
+"the magic orb",
+"magic orbs",
+-1,
+0,
+0
+],
+"orb of serenity": [
+"an orb of serenity",
+"the orb of serenity",
+"orbs of serenity",
+-1,
+1,
+0
+],
+"sparring orb": [
+"a sparring orb",
+"the sparring orb",
+"sparring orbs",
+-1,
+0,
+0
+],
+"platinum orb": [
+"a platinum orb",
+"the platinum orb",
+"platinum orbs",
+-1,
+0,
+0
+],
+"orbolero": [
+"an orbolero",
+"the orbolero",
+"orboleros",
+-1,
+1,
+0
+],
+"witch's orb": [
+"a witch's orb",
+"the witch's orb",
+"witch's orbs",
+-1,
+0,
+0
+],
+"spiked orb": [
+"a spiked orb",
+"the spiked orb",
+"spiked orbs",
+-1,
+0,
+0
+],
+"flowing orb": [
+"a flowing orb",
+"the flowing orb",
+"flowing orbs",
+-1,
+0,
+0
+],
+"dragon orb": [
+"a dragon orb",
+"the dragon orb",
+"dragon orbs",
+-1,
+0,
+0
+],
+"crimson orb": [
+"a crimson orb",
+"the crimson orb",
+"crimson orbs",
+-1,
+0,
+0
+],
+"stealth orb": [
+"a stealth orb",
+"the stealth orb",
+"stealth orbs",
+-1,
+0,
+0
+],
+"spangled orb": [
+"a spangled orb",
+"the spangled orb",
+"spangled orbs",
+-1,
+0,
+0
+],
+"tectonic orb": [
+"a tectonic orb",
+"the tectonic orb",
+"tectonic orbs",
+-1,
+0,
+0
+],
+"dark orb": [
+"a dark orb",
+"the dark orb",
+"dark orbs",
+-1,
+0,
+0
+],
+"orbus regale": [
+"an orbus regale",
+"the orbus regale",
+"orbi regalia",
+-1,
+1,
+0
+],
+"gigant orb": [
+"a gigant orb",
+"the gigant orb",
+"gigant orbs",
+-1,
+0,
+0
+],
+"auroral orb": [
+"an auroral orb",
+"the auroral orb",
+"auroral orbs",
+-1,
+1,
+0
+],
+"mirror orb": [
+"a mirror orb",
+"the mirror orb",
+"mirror orbs",
+-1,
+0,
+0
+],
+"sacred orb": [
+"a sacred orb",
+"the sacred orb",
+"sacred orbs",
+-1,
+0,
+0
+],
+"princess's orb": [
+"a princess's orb",
+"the princess's orb",
+"princess's orbs",
+-1,
+0,
+0
+],
+"metal king orb": [
+"a metal king orb",
+"the metal king orb",
+"metal king orbs",
+-1,
+0,
+0
+],
+"angel's orb": [
+"an angel's orb",
+"the angel's orb",
+"angel's orbs",
+-1,
+1,
+0
+],
+"elevating orb": [
+"an elevating orb",
+"the elevating orb",
+"elevating orbs",
+-1,
+1,
+0
+],
+"liquid metal orb": [
+"a liquid metal orb",
+"the liquid metal orb",
+"liquid metal orbs",
+2,
+0,
+0
+],
+"Zenithian orb": [
+"a Zenithian orb",
+"the Zenithian orb",
+"Zenithian orbs",
+2,
+0,
+0
+],
+"Erdrick's orb": [
+"an Erdrick's orb",
+"the Erdrick's orb",
+"Erdrick's orbs",
+2,
+1,
+0
+],
+"slime earrings": [
+"a pair of slime earrings",
+"the slime earrings",
+"pairs of slime earrings",
+-1,
+0,
+1
+],
+"beckoning bell": [
+"a beckoning bell",
+"the beckoning bell",
+"beckoning bells",
+-1,
+0,
+0
+],
+"banishing bell": [
+"a banishing bell",
+"the banishing bell",
+"banishing bells",
+-1,
+0,
+0
+],
+"gold ring": [
+"a gold ring",
+"the gold ring",
+"gold rings",
+-1,
+0,
+0
+],
+"bunny tail": [
+"a bunny tail",
+"the bunny tail",
+"bunny tails",
+-1,
+0,
+0
+],
+"garter": [
+"a garter",
+"the garter",
+"garters",
+-1,
+0,
+0
+],
+"gold bracer": [
+"a gold bracer",
+"the gold bracer",
+"gold bracers",
+-1,
+0,
+0
+],
+"pink pearl ring": [
+"a pink pearl ring",
+"the pink pearl ring",
+"pink pearl rings",
+-1,
+0,
+0
+],
+"bow tie": [
+"a bow tie",
+"the bow tie",
+"bow ties",
+-1,
+0,
+0
+],
+"scholar's specs": [
+"a pair of scholar's specs",
+"the scholar's specs",
+"pairs of scholar's specs",
+-1,
+0,
+1
+],
+"glass slippers": [
+"a pair of glass slippers",
+"the glass slippers",
+"pairs of glass slippers",
+2,
+0,
+1
+],
+"fishnet stockings": [
+"a pair of fishnet stockings",
+"the fishnet stockings",
+"pairs of fishnet stockings",
+-1,
+0,
+1
+],
+"tough guy tattoo": [
+"a tough guy tattoo",
+"the tough guy tattoo",
+"tough guy tattoos",
+-1,
+0,
+0
+],
+"strength ring": [
+"a strength ring",
+"the strength ring",
+"strength rings",
+-1,
+0,
+0
+],
+"meteorite bracer": [
+"a meteorite bracer",
+"the meteorite bracer",
+"meteorite bracers",
+-1,
+0,
+0
+],
+"agility ring": [
+"an agility ring",
+"the agility ring",
+"agility rings",
+-1,
+1,
+0
+],
+"raging ruby": [
+"a raging ruby",
+"the raging ruby",
+"raging rubies",
+-1,
+0,
+0
+],
+"ruby of protection": [
+"a ruby of protection",
+"the ruby of protection",
+"rubies of protection",
+-1,
+0,
+0
+],
+"prayer ring": [
+"a prayer ring",
+"the prayer ring",
+"prayer rings",
+-1,
+0,
+0
+],
+"gold rosary": [
+"a gold rosary",
+"the gold rosary",
+"gold rosaries",
+-1,
+0,
+0
+],
+"mighty armlet": [
+"a mighty armlet",
+"the mighty armlet",
+"mighty armlets",
+-1,
+0,
+0
+],
+"titan belt": [
+"a titan belt",
+"the titan belt",
+"titan belts",
+-1,
+0,
+0
+],
+"life ring": [
+"a life ring",
+"the life ring",
+"life rings",
+-1,
+0,
+0
+],
+"Goddess ring": [
+"a Goddess ring",
+"the Goddess ring",
+"Goddess rings",
+-1,
+0,
+0
+],
+"elevating shoes": [
+"a pair of elevating shoes",
+"the elevating shoes",
+"pairs of elevating shoes",
+-1,
+0,
+1
+],
+"mugger's mask": [
+"a mugger's mask",
+"the mugger's mask",
+"mugger's masks",
+-1,
+0,
+0
+],
+"sorcerer's ring": [
+"a sorcerer's ring",
+"the sorcerer's ring",
+"sorcerer's rings",
+-1,
+0,
+0
+],
+"lucky dragon's wing": [
+"a lucky dragon's wing",
+"the lucky dragon's wing",
+"lucky dragon's wings",
+-1,
+0,
+0
+],
+"stimulating specs": [
+"a pair of stimulating specs",
+"the stimulating specs",
+"pairs of stimulating specs",
+-1,
+0,
+1
+],
+"gold chain": [
+"a gold chain",
+"the gold chain",
+"gold chains",
+-1,
+0,
+0
+],
+"ace of spoils": [
+"an ace of spoils",
+"the ace of spoils",
+"aces of spoils",
+-1,
+1,
+0
+],
+"catholicon ring": [
+"a catholicon ring",
+"the catholicon ring",
+"catholicon rings",
+-1,
+0,
+0
+],
+"wrecklace": [
+"a wrecklace",
+"the wrecklace",
+"wrecklaces",
+-1,
+0,
+0
+],
+"heart pendant": [
+"a heart pendant",
+"the heart pendant",
+"heart pendants",
+-1,
+0,
+0
+],
+"loin-girder": [
+"a loin-girder",
+"the loin-girder",
+"loin-girders",
+-1,
+0,
+0
+],
+"care ring": [
+"a care ring",
+"the care ring",
+"care rings",
+-1,
+0,
+0
+],
+"dogged collar": [
+"a dogged collar",
+"the dogged collar",
+"dogged collars",
+-1,
+0,
+0
+],
+"Venus' tear": [
+"a Venus' tear",
+"the Venus' tear",
+"Venus' tears",
+-1,
+0,
+0
+],
+"mirror ring": [
+"a mirror ring",
+"the mirror ring",
+"mirror rings",
+-1,
+0,
+0
+],
+"adamant pendant": [
+"an adamant pendant",
+"the adamant pendant",
+"adamant pendants",
+-1,
+1,
+0
+],
+"rousing ring": [
+"a rousing ring",
+"the rousing ring",
+"rousing rings",
+-1,
+0,
+0
+],
+"papillon pendant": [
+"a papillon pendant",
+"the papillon pendant",
+"papillon pendants",
+-1,
+0,
+0
+],
+"allure ring": [
+"an allure ring",
+"the allure ring",
+"allure rings",
+2,
+1,
+0
+],
+"monarchic mark": [
+"a monarchic mark",
+"the monarchic mark",
+"monarchic marks",
+-1,
+0,
+0
+],
+"endure ring": [
+"an endure ring",
+"the endure ring",
+"endure rings",
+-1,
+1,
+0
+],
+"ring of truth": [
+"a ring of truth",
+"the ring of truth",
+"rings of truth",
+-1,
+0,
+0
+],
+"ring of immunity": [
+"a ring of immunity",
+"the ring of immunity",
+"rings of immunity",
+-1,
+0,
+0
+],
+"sock-it locket": [
+"a sock-it locket",
+"the sock-it locket",
+"sock-it lockets",
+-1,
+0,
+0
+],
+"block-it locket": [
+"a block-it locket",
+"the block-it locket",
+"block-it lockets",
+-1,
+0,
+0
+],
+"perpetunia posy": [
+"a perpetunia posy",
+"the perpetunia posy",
+"perpetunia posies",
+2,
+0,
+0
+],
+"magnetic necklace": [
+"a magnetic necklace",
+"the magnetic necklace",
+"magnetic necklaces",
+2,
+0,
+0
+],
+"nacreous necromonocle": [
+"a nacreous necromonocle",
+"the nacreous necromonocle",
+"nacreous necromonocles",
+-1,
+0,
+0
+],
+"horse manure": [
+"a dollop of horse manure",
+"the horse manure",
+"dollops of horse manure",
+2,
+0,
+0
+],
+"salt of the earth": [
+"a pinch of salt of the earth",
+"the salt of the earth",
+"pinches of salt of the earth",
+2,
+0,
+0
+],
+"iron nails": [
+"a bag of iron nails",
+"the iron nails",
+"bags of iron nails",
+2,
+0,
+1
+],
+"butterfly wing": [
+"a butterfly wing",
+"the butterfly wing",
+"butterfly wings",
+2,
+0,
+0
+],
+"cruel claw": [
+"a cruel claw",
+"the cruel claw",
+"cruel claws",
+2,
+0,
+0
+],
+"nectar": [
+"a phial of nectar",
+"the nectar",
+"phials of nectar",
+2,
+0,
+0
+],
+"manky mud": [
+"a splat of manky mud",
+"the manky mud",
+"splats of manky mud",
+2,
+0,
+0
+],
+"kitty litter": [
+"a bag of kitty litter",
+"the kitty litter",
+"bags of kitty litter",
+2,
+0,
+0
+],
+"narspicious": [
+"a narspicious",
+"the narspicious",
+"narspiciouses",
+2,
+0,
+0
+],
+"lava lump": [
+"a lava lump",
+"the lava lump",
+"lava lumps",
+2,
+0,
+0
+],
+"thinkincense": [
+"a clump of thinkincense",
+"the thinkincense",
+"clumps of thinkincense",
+2,
+0,
+0
+],
+"flintstone": [
+"a piece of flintstone",
+"the flintstone",
+"pieces of flintstone",
+2,
+0,
+0
+],
+"glass frit": [
+"a pinch of glass frit",
+"the glass frit",
+"pinches of glass frits",
+2,
+0,
+0
+],
+"fresh milk": [
+"a bottle of fresh milk",
+"the fresh milk",
+"bottles of fresh milk",
+2,
+0,
+0
+],
+"sturdy stick": [
+"a sturdy stick",
+"the sturdy stick",
+"sturdy sticks",
+2,
+0,
+0
+],
+"wing of bat": [
+"a wing of bat",
+"the wing of bat",
+"wings of bat",
+2,
+0,
+0
+],
+"grubby bandage": [
+"a grubby bandage",
+"the grubby bandage",
+"grubby bandages",
+2,
+0,
+0
+],
+"iron ore": [
+"a lump of iron ore",
+"the iron ore",
+"lumps of iron ore",
+2,
+0,
+0
+],
+"slipweed": [
+"a bunch of slipweed",
+"the slipweed",
+"bunches of slipweed",
+2,
+0,
+0
+],
+"mirrorstone": [
+"a lump of mirrorstone",
+"the mirrorstone",
+"lumps of mirrorstone",
+2,
+0,
+0
+],
+"sizeable seashell": [
+"a sizeable seashell",
+"the sizeable seashell",
+"sizeable seashells",
+2,
+0,
+0
+],
+"emerald moss": [
+"a clump of emerald moss",
+"the emerald moss",
+"clumps of emerald moss",
+2,
+0,
+0
+],
+"magic beast bone": [
+"a magic beast bone",
+"the magic beast bone",
+"magic beast bones",
+2,
+0,
+0
+],
+"fisticup": [
+"a fisticup",
+"the fisticup",
+"fisticups",
+2,
+0,
+0
+],
+"slimedrop": [
+"a slimedrop",
+"the slimedrop",
+"slimedrops",
+2,
+0,
+0
+],
+"fresh water": [
+"a jug of fresh water",
+"the fresh water",
+"jugs of fresh water",
+2,
+0,
+0
+],
+"snakeskin": [
+"a piece of snakeskin",
+"the snakeskin",
+"pieces of snakeskin",
+2,
+0,
+0
+],
+"royal soil": [
+"an urn of royal soil",
+"the royal soil",
+"urns of royal soil",
+2,
+0,
+0
+],
+"belle cap": [
+"a belle cap",
+"the belle cap",
+"belle caps",
+2,
+0,
+0
+],
+"flurry feather": [
+"a flurry feather",
+"the flurry feather",
+"flurry feathers",
+2,
+0,
+0
+],
+"ice crystal": [
+"an ice crystal",
+"the ice crystal",
+"ice crystals",
+2,
+0,
+0
+],
+"toad oil": [
+"a phial of toad oil",
+"the toad oil",
+"phials of toad oil",
+2,
+0,
+0
+],
+"magic beast hide": [
+"a piece of magic beast hide",
+"the magic beast hide",
+"pieces of magic beast hide",
+2,
+0,
+0
+],
+"magic beast horn": [
+"a magic beast horn",
+"the magic beast horn",
+"magic beast horns",
+2,
+0,
+0
+],
+"evencloth": [
+"a piece of evencloth",
+"the evencloth",
+"pieces of evencloth",
+2,
+0,
+0
+],
+"lambswool": [
+"a piece of lambswool",
+"the lambswool",
+"pieces of lambswool",
+2,
+0,
+0
+],
+"dragon hide": [
+"a piece of dragon hide",
+"the dragon hide",
+"pieces of dragon hide",
+2,
+0,
+0
+],
+"thunderball": [
+"a thunderball",
+"the thunderball",
+"thunderballs",
+2,
+0,
+0
+],
+"giant tortoise shell": [
+"a giant tortoise shell",
+"the giant tortoise shell",
+"giant tortoise shells",
+2,
+0,
+0
+],
+"warmaline": [
+"a lump of warmaline",
+"the warmaline",
+"lumps of warmaline",
+2,
+0,
+0
+],
+"birdsong nectar": [
+"a phial of birdsong nectar",
+"the birdsong nectar",
+"phials of birdsong nectar",
+2,
+0,
+0
+],
+"faerie flame": [
+"a faerie flame",
+"the faerie flame",
+"faerie flames",
+2,
+0,
+0
+],
+"technicolour dreamcloth": [
+"a piece of technicolour dreamcloth",
+"the technicolour dreamcloth",
+"pieces of technicolour dreamcloth",
+2,
+0,
+0
+],
+"saint's ashes": [
+"an urn of saint's ashes",
+"the saint's ashes",
+"urns of saint's ashes",
+2,
+1,
+1
+],
+"royal ruby": [
+"a royal ruby",
+"the royal ruby",
+"royal rubies",
+2,
+0,
+0
+],
+"faerie fluff": [
+"a clump of faerie fluff",
+"the faerie fluff",
+"clumps of faerie fluff",
+2,
+0,
+0
+],
+"finessence": [
+"a phial of finessence",
+"the finessence",
+"phials of finessence",
+2,
+0,
+0
+],
+"dragon horn": [
+"a dragon horn",
+"the dragon horn",
+"dragon horns",
+2,
+0,
+0
+],
+"not-colossal fossil": [
+"a not-colossal fossil",
+"the not-colossal fossil",
+"not-colossal fossils",
+2,
+0,
+0
+],
+"ethereal stone": [
+"an ethereal stone",
+"the ethereal stone",
+"ethereal stones",
+2,
+1,
+0
+],
+"platinum ore": [
+"a lump of platinum ore",
+"the platinum ore",
+"lumps of platinum ore",
+2,
+0,
+0
+],
+"pitch pearl": [
+"a pitch pearl",
+"the pitch pearl",
+"pitch pearls",
+2,
+0,
+0
+],
+"gold bar": [
+"a gold bar",
+"the gold bar",
+"gold bars",
+2,
+0,
+0
+],
+"celestial skein": [
+"a celestial skein",
+"the celestial skein",
+"celestial skeins",
+2,
+0,
+0
+],
+"pale pearl": [
+"a pale pearl",
+"the pale pearl",
+"pale pearls",
+2,
+0,
+0
+],
+"lucida shard": [
+"a lucida shard",
+"the lucida shard",
+"lucida shards",
+2,
+0,
+0
+],
+"molten globules": [
+"a spatter of molten globules",
+"the molten globules",
+"spatters of molten globules",
+2,
+0,
+1
+],
+"sainted soma": [
+"a phial of sainted soma",
+"the sainted soma",
+"phials of sainted soma",
+2,
+0,
+0
+],
+"densinium": [
+"a lump of densinium",
+"the densinium",
+"lumps of densinium",
+2,
+0,
+0
+],
+"sparkly sap": [
+"a phial of sparkly sap",
+"the sparkly sap",
+"phials of sparkly sap",
+2,
+0,
+0
+],
+"enchanted stone": [
+"an enchanted stone",
+"the enchanted stone",
+"enchanted stones",
+2,
+0,
+0
+],
+"spellbound bough": [
+"a spellbound bough",
+"the spellbound bough",
+"spellbound boughs",
+2,
+0,
+0
+],
+"chronocrystal": [
+"a chronocrystal",
+"the chronocrystal",
+"chronocrystals",
+2,
+0,
+0
+],
+"kaleidoskin": [
+"a piece of kaleidoskin",
+"the kaleidoskin",
+"pieces of kaleidoskin",
+2,
+0,
+0
+],
+"gold nuglet": [
+"a gold nuglet",
+"the gold nuglet",
+"gold nuglets",
+2,
+0,
+0
+],
+"silver nugget": [
+"a silver nugget",
+"the silver nugget",
+"silver nuggets",
+2,
+0,
+0
+],
+"gold nugget": [
+"a gold nugget",
+"the gold nugget",
+"gold nuggets",
+2,
+0,
+0
+],
+"silver bar": [
+"a silver bar",
+"the silver bar",
+"silver bars",
+2,
+0,
+0
+],
+"singed map": [
+"a singed map",
+"the singed map",
+"singed maps",
+2,
+0,
+0
+],
+"massive map": [
+"a massive map",
+"the massive map",
+"massive maps",
+2,
+0,
+0
+],
+"laser-printed map": [
+"a laser-printed map",
+"the laser-printed map",
+"laser-printed maps",
+2,
+0,
+0
+],
+"stone tablet": [
+"a stone tablet",
+"the stone tablet",
+"stone tablets",
+2,
+0,
+0
+],
+"double-sided map": [
+"a double-sided map",
+"the double-sided map",
+"double-sided maps",
+2,
+0,
+0
+],
+"indestructible map": [
+"an indestructible map",
+"the indestructible map",
+"indestructible maps",
+2,
+1,
+0
+],
+"mauled map": [
+"a mauled map",
+"the mauled map",
+"mauled maps",
+2,
+0,
+0
+],
+"scaly map": [
+"a scaly map",
+"the scaly map",
+"scaly maps",
+2,
+0,
+0
+],
+"blackened map": [
+"a blackened map",
+"the blackened map",
+"blackened maps",
+2,
+0,
+0
+],
+"soggy map": [
+"a soggy map",
+"the soggy map",
+"soggy maps",
+2,
+0,
+0
+],
+"devilish map": [
+"a devilish map",
+"the devilish map",
+"devilish maps",
+2,
+0,
+0
+],
+"slime-spattered map": [
+"a slime-spattered map",
+"the slime-spattered map",
+"slime-spattered maps",
+2,
+0,
+0
+],
+"charred map": [
+"a charred map",
+"the charred map",
+"charred maps",
+2,
+0,
+0
+],
+"very singed map": [
+"a very singed map",
+"the very singed map",
+"very singed maps",
+2,
+0,
+0
+],
+"super-massive map": [
+"a super-massive map",
+"the super-massive map",
+"super-massive maps",
+2,
+0,
+0
+],
+"full-colour laser-printed map": [
+"a full-colour laser-printed map",
+"the full-colour laser-printed map",
+"full-colour laser-printed maps",
+2,
+0,
+0
+],
+"heavy stone tablet": [
+"a heavy stone tablet",
+"the heavy stone tablet",
+"heavy stone tablets",
+2,
+0,
+0
+],
+"quadruple-sided map": [
+"a quadruple-sided map",
+"the quadruple-sided map",
+"quadruple-sided maps",
+2,
+0,
+0
+],
+"completely indestructible map": [
+"a completely indestructible map",
+"the completely indestructible map",
+"completely indestructible maps",
+2,
+0,
+0
+],
+"massively mauled map": [
+"a massively mauled map",
+"the massively mauled map",
+"massively mauled maps",
+2,
+0,
+0
+],
+"seriously scaly map": [
+"a seriously scaly map",
+"the seriously scaly map",
+"seriously scaly maps",
+2,
+0,
+0
+],
+"badly blackened map": [
+"a badly blackened map",
+"the badly blackened map",
+"badly blackened maps",
+2,
+0,
+0
+],
+"soaking map": [
+"a soaking map",
+"the soaking map",
+"soaking maps",
+2,
+0,
+0
+],
+"deeply devilish map": [
+"a deeply devilish map",
+"the deeply devilish map",
+"deeply devilish maps",
+2,
+0,
+0
+],
+"nightmarish map": [
+"a nightmarish map",
+"the nightmarish map",
+"nightmarish maps",
+2,
+0,
+0
+],
+"completely charred map": [
+"a completely charred map",
+"the completely charred map",
+"completely charred maps",
+2,
+0,
+0
+],
+"bloodstained atlas": [
+"a bloodstained atlas",
+"the bloodstained atlas",
+"bloodstained atlases",
+2,
+0,
+0
+],
+"parched parchment": [
+"a parched parchment",
+"the parched parchment",
+"parched parchments",
+2,
+0,
+0
+],
+"wooden signpost": [
+"a wooden signpost",
+"the wooden signpost",
+"wooden signposts",
+2,
+0,
+0
+],
+"long-lost map": [
+"a long-lost map",
+"the long-lost map",
+"long-lost maps",
+2,
+0,
+0
+],
+"nautical chart": [
+"a nautical chart",
+"the nautical chart",
+"nautical charts",
+2,
+0,
+0
+],
+"field map": [
+"a field map",
+"the field map",
+"field maps",
+2,
+0,
+0
+],
+"vast map": [
+"a vast map",
+"the vast map",
+"vast maps",
+2,
+0,
+0
+],
+"infernal map": [
+"an infernal map",
+"the infernal map",
+"infernal maps",
+2,
+1,
+0
+],
+"slime": [
+"a slime",
+"the slime",
+"slimes",
+2,
+0,
+-1
+],
+"dracky": [
+"a dracky",
+"the dracky",
+"drackies",
+2,
+0,
+-1
+],
+"walking corpse": [
+"a walking corpse",
+"the walking corpse",
+"walking corpses",
+2,
+0,
+-1
+],
+"chimaera": [
+"a chimaera",
+"the chimaera",
+"chimaeras",
+2,
+0,
+-1
+],
+"imp": [
+"an imp",
+"the imp",
+"imps",
+2,
+1,
+-1
+],
+"hammerhood": [
+"a hammerhood",
+"the hammerhood",
+"hammerhoods",
+2,
+0,
+-1
+],
+"restless armour": [
+"a restless armour",
+"the restless armour",
+"restless armours",
+2,
+0,
+-1
+],
+"healslime": [
+"a healslime",
+"the healslime",
+"healslimes",
+2,
+0,
+-1
+],
+"rockbomb": [
+"a rockbomb",
+"the rockbomb",
+"rockbombs",
+2,
+0,
+-1
+],
+"goodybag": [
+"a goodybag",
+"the goodybag",
+"goodybags",
+2,
+0,
+-1
+],
+"grim golem": [
+"a grim golem",
+"the grim golem",
+"grim golems",
+2,
+0,
+-1
+],
+"golem": [
+"a golem",
+"the golem",
+"golems",
+2,
+0,
+-1
+],
+"killing machine": [
+"a killing machine",
+"the killing machine",
+"killing machines",
+2,
+0,
+-1
+],
+"tactical wizard": [
+"a tactical wizard",
+"the tactical wizard",
+"tactical wizards",
+2,
+0,
+-1
+],
+"agoomulator": [
+"an agoomulator",
+"the agoomulator",
+"agoomulators",
+2,
+1,
+-1
+],
+"Merry Man": [
+"a Merry Man",
+"the Merry Man",
+"Merry Men",
+2,
+0,
+-1
+],
+"Velasco": [
+"Velasco",
+"Velasco",
+"Velsacos",
+2,
+0,
+-1
+],
+"troll": [
+"a troll",
+"the troll",
+"trolls",
+2,
+0,
+-1
+],
+"king slime": [
+"a king slime",
+"the king slime",
+"king slimes",
+2,
+0,
+-1
+],
+"roseguardin": [
+"a roseguardin",
+"the roseguardin",
+"roseguardins",
+2,
+0,
+-1
+],
+"hacksaurus": [
+"a hacksaurus",
+"the hacksaurus",
+"hacksauruses",
+2,
+0,
+-1
+],
+"living statue": [
+"a living statue",
+"the living statue",
+"living statues",
+2,
+0,
+-1
+],
+"gargoyle": [
+"a gargoyle",
+"the gargoyle",
+"gargoyles",
+2,
+0,
+-1
+],
+"liquid metal slime": [
+"a liquid metal slime",
+"the liquid metal slime",
+"liquid metal slimes",
+2,
+0,
+-1
+],
+"mimic": [
+"a mimic",
+"the mimic",
+"mimics",
+2,
+0,
+-1
+],
+"gigantes": [
+"a gigantes",
+"the gigantes",
+"gigantes",
+2,
+0,
+-1
+],
+"archdemon": [
+"an archdemon",
+"the archdemon",
+"archdemons",
+2,
+1,
+-1
+],
+"silvapithecus": [
+"a silvapithecus",
+"the silvapithecus",
+"silvapithecuses",
+2,
+0,
+-1
+],
+"great sabrecat": [
+"a great sabrecat",
+"the great sabrecat",
+"great sabrecats",
+2,
+0,
+-1
+],
+"slime knight": [
+"a slime knight",
+"the slime knight",
+"slime knights",
+2,
+0,
+-1
+],
+"muddy hand": [
+"a muddy hand",
+"the muddy hand",
+"muddy hands",
+2,
+0,
+-1
+],
+"obstrocktion": [
+"an obstrocktion",
+"the obstrocktion",
+"obstrocktions",
+2,
+1,
+-1
+],
+"mawkeeper": [
+"a mawkeeper",
+"the mawkeeper",
+"mawkeepers",
+2,
+0,
+-1
+],
+"green dragon": [
+"a green dragon",
+"the green dragon",
+"green dragons",
+2,
+0,
+-1
+],
+"KM-001": [
+"KM-001",
+"KM-001",
+"KM-001s",
+2,
+0,
+-1
+],
+"Marquis de Léon": [
+"the  Marquis de Léon",
+"the Marquis de Léon",
+"Marquises de Léon",
+2,
+0,
+-1
+],
+"KM-002": [
+"KM-002",
+"KM-002",
+"KM-002s",
+2,
+0,
+-1
+],
+"KM-003": [
+"KM-003",
+"KM-003",
+"KM-003s",
+2,
+0,
+-1
+],
+"hunter mech": [
+"a hunter mech",
+"the hunter mech",
+"hunter mechs",
+2,
+0,
+-1
+],
+"hocus chimaera": [
+"a hocus chimaera",
+"the hocus chimaera",
+"hocus chimaeras",
+2,
+0,
+-1
+],
+"Robbin' 'Ood": [
+"Robbin' 'Ood",
+"Robbin' 'Ood",
+"Robbin' 'Oods",
+2,
+0,
+-1
+],
+"she-slime": [
+"a she-slime",
+"the she-slime",
+"she-slimes",
+2,
+0,
+-1
+],
+"boss troll": [
+"a boss troll",
+"the boss troll",
+"boss trolls",
+2,
+0,
+-1
+],
+"metal king slime": [
+"a metal king slime",
+"the metal king slime",
+"metal king slimes",
+2,
+0,
+-1
+],
+"cureslime": [
+"a cureslime",
+"the cureslime",
+"cureslimes",
+2,
+0,
+-1
+],
+"stone golem": [
+"a stone golem",
+"the stone golem",
+"stone golems",
+2,
+0,
+-1
+],
+"minidemon": [
+"a minidemon",
+"the minidemon",
+"minidemons",
+2,
+0,
+-1
+],
+"corpse corporal": [
+"a corpse corporal",
+"the corpse corporal",
+"corpse corporals",
+2,
+0,
+-1
+],
+"bomboulder": [
+"a bomboulder",
+"the bomboulder",
+"bomboulders",
+2,
+0,
+-1
+],
+"tyrantosaurus": [
+"a tyrantosaurus",
+"the tyrantosaurus",
+"tyrantosauruses",
+2,
+0,
+-1
+],
+"stone guardian": [
+"a stone guardian",
+"the stone guardian",
+"stone guardians",
+2,
+0,
+-1
+],
+"hawk man": [
+"a hawk man",
+"the hawk man",
+"hawk men",
+2,
+0,
+-1
+],
+"cosmic chimaera": [
+"a cosmic chimaera",
+"the cosmic chimaera",
+"cosmic chimaeras",
+2,
+0,
+-1
+],
+"metal slime": [
+"a metal slime",
+"the metal slime",
+"metal slimes",
+2,
+0,
+-1
+],
+"king cureslime": [
+"a king cureslime",
+"the king cureslime",
+"king cureslimes",
+2,
+0,
+-1
+],
+"man o' war": [
+"a man o' war",
+"the man o' war",
+"men o' war",
+2,
+0,
+-1
+],
+"gold golem": [
+"a gold golem",
+"the gold golem",
+"gold golems",
+2,
+0,
+-1
+],
+"lethal armour": [
+"a lethal armour",
+"the lethal armour",
+"lethal armours",
+2,
+0,
+-1
+],
+"toxic zombie": [
+"a toxic zombie",
+"the toxic zombie",
+"toxic zombies",
+2,
+0,
+-1
+],
+"bubble slime": [
+"a bubble slime",
+"the bubble slime",
+"bubble slimes",
+2,
+0,
+-1
+],
+"drackyma": [
+"a drackyma",
+"the drackyma",
+"drackymas",
+2,
+0,
+-1
+],
+"cannibox": [
+"a cannibox",
+"the cannibox",
+"canniboxes",
+2,
+0,
+-1
+],
+"bag o' laughs": [
+"a bag o' laughs",
+"the bag o' laughs",
+"bags o' laughs",
+2,
+0,
+-1
+],
+"atlas": [
+"an atlas",
+"the atlas",
+"atlases",
+2,
+1,
+-1
+],
+"belial": [
+"a belial",
+"the belial",
+"belials",
+2,
+0,
+-1
+],
+"pazuzu": [
+"a pazuzu",
+"the pazuzu",
+"pazuzus",
+2,
+0,
+-1
+],
+"metal slime knight": [
+"a metal slime knight",
+"the metal slime knight",
+"metal slime knights",
+2,
+0,
+-1
+],
+"bloody hand": [
+"a bloody hand",
+"the bloody hand",
+"bloody hands",
+2,
+0,
+-1
+],
+"drackmage": [
+"a drackmage",
+"the drackmage",
+"drackmages",
+2,
+0,
+-1
+],
+"Pandora's box": [
+"a Pandora's box",
+"the Pandora's box",
+"Pandora's boxes",
+2,
+0,
+-1
+],
+"Type G0": [
+"a Type G0",
+"the Type G0",
+"Type G0s",
+2,
+0,
+-1
+],
+"dread dragon": [
+"a dread dragon",
+"the dread dragon",
+"dread dragons",
+2,
+0,
+-1
+],
+"king hydra": [
+"a king hydra",
+"the king hydra",
+"king hydras",
+2,
+0,
+-1
+],
+"hellion": [
+"a hellion",
+"the hellion",
+"hellions",
+2,
+0,
+-1
+],
+"teeny sanguini": [
+"a teeny sanguini",
+"the teeny sanguini",
+"teeny sanguinis",
+2,
+0,
+-1
+],
+"skeleton soldier": [
+"a skeleton soldier",
+"the skeleton soldier",
+"skeleton soldiers",
+2,
+0,
+-1
+],
+"sorcerer": [
+"a sorcerer",
+"the sorcerer",
+"sorcerers",
+2,
+0,
+-1
+],
+"pink sanguini": [
+"a pink sanguini",
+"the pink sanguini",
+"pink sanguinis",
+2,
+0,
+-1
+],
+"skeleton": [
+"a skeleton",
+"the skeleton",
+"skeletons",
+2,
+0,
+-1
+],
+"veteran green dragon": [
+"a veteran green dragon",
+"the veteran green dragon",
+"veteran green dragons",
+2,
+0,
+-1
+],
+"shaman": [
+"a shaman",
+"the shaman",
+"shamans",
+2,
+0,
+-1
+],
+"genie sanguini": [
+"a genie sanguini",
+"the genie sanguini",
+"genie sanguinis",
+2,
+0,
+-1
+],
+"dark skeleton": [
+"a dark skeleton",
+"the dark skeleton",
+"dark skeletons",
+2,
+0,
+-1
+],
+"magus": [
+"a magus",
+"the magus",
+"magi",
+2,
+0,
+-1
+],
+"moosifer": [
+"a moosifer",
+"the moosifer",
+"moosifers",
+2,
+0,
+-1
+],
+"barbatos": [
+"a barbatos",
+"the barbatos",
+"barbatoses",
+2,
+0,
+-1
+],
+"trialblazer": [
+"a trialblazer",
+"the trialblazer",
+"trialblazers",
+2,
+0,
+-1
+],
+"grinade": [
+"a grinade",
+"the grinade",
+"grinades",
+2,
+0,
+-1
+],
+"stout troll": [
+"a stout troll",
+"the stout troll",
+"stout trolls",
+2,
+0,
+-1
+],
+"brownie": [
+"a brownie",
+"the brownie",
+"brownies",
+2,
+0,
+-1
+],
+"demon-at-arms": [
+"a demon-at-arms",
+"the demon-at-arms",
+"demons-at-arms",
+2,
+0,
+-1
+],
+"zombie gladiator": [
+"a zombie gladiator",
+"the zombie gladiator",
+"zombie gladiators",
+2,
+0,
+-1
+],
+"hell gladiator": [
+"a hell gladiator",
+"the hell gladiator",
+"hell gladiators",
+2,
+0,
+-1
+],
+"überkilling machine": [
+"an überkilling machine",
+"the überkilling machine",
+"überkilling machines",
+2,
+1,
+-1
+],
+"overkilling machine": [
+"an overkilling machine",
+"the overkilling machine",
+"overkilling machines",
+2,
+1,
+-1
+],
+"Shadroth": [
+"Shadroth",
+"Shadroth",
+"Shadroths",
+2,
+0,
+-1
+],
+"Serpent of the Scales": [
+"the Serpent of the Scales",
+"the Serpent of the Scales",
+"Serpents of the Scales",
+2,
+0,
+-1
+],
+"Darkling": [
+"a Darkling",
+"the Darkling",
+"Darklings",
+2,
+0,
+-1
+],
+"hellcaster": [
+"a hellcaster",
+"the hellcaster",
+"hellcasters",
+2,
+0,
+-1
+],
+"Swordkeeper": [
+"the Swordkeeper",
+"the Swordkeeper",
+"Swordkeepers",
+2,
+0,
+-1
+],
+"veteran gigantes": [
+"a veteran gigantes",
+"the veteran gigantes",
+"veteran gigantes",
+2,
+0,
+-1
+],
+"veteran killing machine": [
+"a veteran killing machine",
+"the veteran killing machine",
+"veteran killing machines",
+2,
+0,
+-1
+],
+"veteran stone guardian": [
+"a veteran stone guardian",
+"the veteran stone guardian",
+"veteran stone guardians",
+2,
+0,
+-1
+],
+"veteran boss troll": [
+"a veteran boss troll",
+"the veteran boss troll",
+"veteran boss trolls",
+2,
+0,
+-1
+],
+"veteran cosmic chimaera": [
+"a veteran cosmic chimaera",
+"the veteran cosmic chimaera",
+"veteran cosmic chimaeras",
+2,
+0,
+-1
+],
+"veteran grim golem": [
+"a veteran grim golem",
+"the veteran grim golem",
+"veteran grim golems",
+2,
+0,
+-1
+],
+"veteran Marquis de Léon": [
+"a veteran Marquis de Léon",
+"the veteran Marquis de Léon",
+"veteran Marquises de Léon",
+2,
+0,
+-1
+],
+"veteran Serpent of the Scales": [
+"the veteran Serpent of the Scales",
+"the veteran Serpent of the Scales",
+"veteran Serpents of the Scales",
+2,
+0,
+-1
+],
+"veteran Darkling": [
+"a veteran Darkling",
+"the veteran Darkling",
+"veteran Darklings",
+2,
+0,
+-1
+],
+"veteran demon-at-arms": [
+"a veteran demon-at-arms",
+"the veteran demon-at-arms",
+"veteran demon-at-arms",
+2,
+0,
+-1
+],
+"veteran überkilling machine": [
+"a veteran überkilling machine",
+"the veteran überkilling machine",
+"veteran überkilling machine",
+2,
+0,
+-1
+],
+"veteran barbatos": [
+"a veteran barbatos",
+"the veteran barbatos",
+"veteran barbatoses",
+2,
+0,
+-1
+],
+"veteran king hydra": [
+"a veteran king hydra",
+"the veteran king hydra",
+"veteran king hydras",
+2,
+0,
+-1
+],
+"Nokturnus": [
+"Nokturnus",
+"Nokturnus",
+"Nokturnus",
+2,
+0,
+-1
+],
+"Bjørn the Behemoose": [
+"Bjørn the Behemoose",
+"Bjørn the Behemoose",
+"Bjørn the Behemoose",
+2,
+0,
+-1
+],
+"Zoma": [
+"Zoma",
+"Zoma",
+"Zoma",
+2,
+0,
+-1
+],
+"Psaro": [
+"Psaro",
+"Psaro",
+"Psaro",
+2,
+0,
+-1
+],
+"veteran rockbomb": [
+"a veteran rockbomb",
+"the veteran rockbomb",
+"veteran rockbombs",
+2,
+0,
+-1
+]
+},
+"/dqh2/": {
+"Lazarel": [
+"Lazarel",
+"Lazarel",
+"Lazarel",
+0,
+0,
+0
+],
+"Teresa": [
+"Teresa",
+"Teresa",
+"Teresa",
+1,
+0,
+0
+],
+"Cesar": [
+"Cesar",
+"Cesar",
+"Cesar",
+0,
+0,
+0
+],
+"Desdemona": [
+"Desdemona",
+"Desdemona",
+"Desdemona",
+1,
+0,
+0
+],
+"Alena": [
+"Alena",
+"Alena",
+"Alena",
+1,
+1,
+0
+],
+"Kiryl": [
+"Kiryl",
+"Kiryl",
+"Kiryl",
+0,
+0,
+0
+],
+"Torneko": [
+"Torneko",
+"Torneko",
+"Torneko",
+0,
+0,
+0
+],
+"Meena": [
+"Meena",
+"Meena",
+"Meena",
+1,
+0,
+0
+],
+"Maya": [
+"Maya",
+"Maya",
+"Maya",
+1,
+0,
+0
+],
+"Carver": [
+"Carver",
+"Carver",
+"Carver",
+0,
+0,
+0
+],
+"Terry": [
+"Terry",
+"Terry",
+"Terry",
+0,
+0,
+0
+],
+"Maribel": [
+"Maribel",
+"Maribel",
+"Maribel",
+1,
+0,
+0
+],
+"Ruff": [
+"Ruff",
+"Ruff",
+"Ruff",
+0,
+0,
+0
+],
+"Angelo": [
+"Angelo",
+"Angelo",
+"Angelo",
+0,
+1,
+0
+],
+"Jessica": [
+"Jessica",
+"Jessica",
+"Jessica",
+1,
+0,
+0
+],
+"Luceus": [
+"Luceus",
+"Luceus",
+"Luceus",
+0,
+0,
+0
+],
+"Aurora": [
+"Aurora",
+"Aurora",
+"Aurora",
+1,
+1,
+0
+],
+"Doric": [
+"Doric",
+"Doric",
+"Doric",
+0,
+0,
+0
+],
+"Isla": [
+"Isla",
+"Isla",
+"Isla",
+1,
+1,
+0
+],
+"Psaro": [
+"Psaro",
+"Psaro",
+"Psaro",
+0,
+0,
+0
+],
+"Bianca": [
+"Bianca",
+"Bianca",
+"Bianca",
+1,
+0,
+0
+],
+"Nera": [
+"Nera",
+"Nera",
+"Nera",
+1,
+0,
+0
+],
+"Yangus": [
+"Yangus",
+"Yangus",
+"Yangus",
+0,
+0,
+0
+],
+"King of Harba": [
+"the King of Harba",
+"the King of Harba",
+"Kings of Harba",
+0,
+0,
+0
+],
+"King of Accordia": [
+"the King of Accordia",
+"the King of Accordia",
+"Kings of Accordia",
+0,
+0,
+0
+],
+"Queen of Ingenia": [
+"the Queen of Ingenia",
+"the Queen of Ingenia",
+"Queens of Ingenia",
+1,
+0,
+0
+],
+"Healix": [
+"Healix",
+"Healix",
+"Healixes",
+0,
+0,
+0
+],
+"Harban Soldier": [
+"a Harban Soldier",
+"the Harban Soldier",
+"Harban Soldiers",
+0,
+0,
+0
+],
+"Dunisian Soldier": [
+"a Dunisian Soldier",
+"the Dunisian Soldier",
+"Dunisian Soldiers",
+0,
+0,
+0
+],
+"Ingenian Soldier": [
+"an Ingenian Soldier",
+"the Ingenian Soldier",
+"Ingenian Soldiers",
+0,
+0,
+0
+],
+"Accordian Soldier": [
+"an Accordian Soldier",
+"the Accordian Soldier",
+"Accordian Soldiers",
+0,
+1,
+0
+],
+"toughie": [
+"a toughie",
+"the toughie",
+"toughies",
+0,
+0,
+0
+],
+"young man": [
+"a young man",
+"the young man",
+"young men",
+0,
+0,
+0
+],
+"Harban General": [
+"a Harban General",
+"the Harban General",
+"Harban Generals",
+0,
+0,
+0
+],
+"Field Marshal Donk": [
+"Field Marshal Donk",
+"Field Marshal Donk",
+"Field Marshal Donks",
+0,
+0,
+0
+],
+"Major Domo": [
+"Major Domo",
+"Major Domo",
+"Major Domos",
+0,
+0,
+0
+],
+"Major Arcana": [
+"Major Arcana",
+"Major Arcana",
+"Major Arcanas",
+0,
+0,
+0
+],
+"King of Al-Khazam": [
+"the King of Al-Khazam",
+"the King of Al-Khazam",
+"Kings of Al-Khazam",
+0,
+0,
+0
+],
+"imp": [
+"an imp",
+"the imp",
+"imps",
+2,
+1,
+0
+],
+"hacksaurus": [
+"a hacksaurus",
+"the hacksaurus",
+"hacksauruses",
+2,
+0,
+0
+],
+"slime": [
+"a slime",
+"the slime",
+"slimes",
+2,
+0,
+0
+],
+"bodkin fletcher": [
+"a bodkin fletcher",
+"the bodkin fletcher",
+"bodkin fletchers",
+2,
+0,
+0
+],
+"shaman": [
+"a shaman",
+"the shaman",
+"shamans",
+2,
+0,
+0
+],
+"hood": [
+"a hood",
+"the hood",
+"hoods",
+2,
+0,
+0
+],
+"night clubber": [
+"a night clubber",
+"the night clubber",
+"night clubbers",
+2,
+0,
+0
+],
+"Gatekeeper": [
+"a Gatekeeper",
+"the Gatekeeper",
+"Gatekeepers",
+2,
+0,
+0
+],
+"moony milksop": [
+"the moony milksop",
+"the moony milksop",
+"moony milksops",
+0,
+0,
+0
+],
+"dracky": [
+"a dracky",
+"the dracky",
+"drackies",
+2,
+0,
+0
+],
+"walking corpse": [
+"a walking corpse",
+"the walking corpse",
+"walking corpses",
+2,
+0,
+0
+],
+"chimaera": [
+"a chimaera",
+"the chimaera",
+"chimaeras",
+2,
+0,
+0
+],
+"hammerhood": [
+"a hammerhood",
+"the hammerhood",
+"hammerhoods",
+2,
+0,
+0
+],
+"restless armour": [
+"a restless armour",
+"the restless armour",
+"restless armours",
+2,
+0,
+0
+],
+"healslime": [
+"a healslime",
+"the healslime",
+"healslimes",
+2,
+0,
+0
+],
+"rockbomb": [
+"a rockbomb",
+"the rockbomb",
+"rockbombs",
+2,
+0,
+0
+],
+"goodybag": [
+"a goodybag",
+"the goodybag",
+"goodybags",
+2,
+0,
+0
+],
+"mummy": [
+"a mummy",
+"the mummy",
+"mummies",
+2,
+0,
+0
+],
+"golem": [
+"a golem",
+"the golem",
+"golems",
+2,
+0,
+0
+],
+"killing machine": [
+"a killing machine",
+"the killing machine",
+"killing machines",
+2,
+0,
+0
+],
+"platypunk": [
+"a platypunk",
+"the platypunk",
+"platypunks",
+2,
+0,
+0
+],
+"agoomulator": [
+"an agoomulator",
+"the agoomulator",
+"agoomulators",
+2,
+1,
+0
+],
+"jailcat": [
+"a jailcat",
+"the jailcat",
+"jailcats",
+2,
+0,
+0
+],
+"Merry Man": [
+"a Merry Man",
+"the Merry Man",
+"Merry Men",
+0,
+0,
+0
+],
+"bodkin archer": [
+"a bodkin archer",
+"the bodkin archer",
+"bodkin archers",
+2,
+0,
+0
+],
+"troll": [
+"a troll",
+"the troll",
+"trolls",
+2,
+0,
+0
+],
+"king slime": [
+"a king slime",
+"the king slime",
+"king slimes",
+2,
+0,
+0
+],
+"roseguardin": [
+"a roseguardin",
+"the roseguardin",
+"roseguardins",
+2,
+0,
+0
+],
+"living statue": [
+"a living statue",
+"the living statue",
+"living statues",
+2,
+0,
+0
+],
+"gargoyle": [
+"a gargoyle",
+"the gargoyle",
+"gargoyles",
+2,
+0,
+0
+],
+"liquid metal slime": [
+"a liquid metal slime",
+"the liquid metal slime",
+"liquid metal slimes",
+2,
+0,
+0
+],
+"mimic": [
+"a mimic",
+"the mimic",
+"mimics",
+2,
+0,
+0
+],
+"gigantes": [
+"a gigantes",
+"the gigantes",
+"gigantes",
+2,
+0,
+0
+],
+"archdemon": [
+"an archdemon",
+"the archdemon",
+"archdemons",
+2,
+1,
+0
+],
+"silvapithecus": [
+"a silvapithecus",
+"the silvapithecus",
+"silvapithecuses",
+2,
+0,
+0
+],
+"great sabrecat": [
+"a great sabrecat",
+"the great sabrecat",
+"great sabrecats",
+2,
+0,
+0
+],
+"slime knight": [
+"a slime knight",
+"the slime knight",
+"slime knights",
+2,
+0,
+0
+],
+"muddy hand": [
+"a muddy hand",
+"the muddy hand",
+"muddy hands",
+2,
+0,
+0
+],
+"obstrocktion": [
+"an obstrocktion",
+"the obstrocktion",
+"obstrocktions",
+2,
+1,
+0
+],
+"mawkeeper": [
+"a mawkeeper",
+"the mawkeeper",
+"mawkeepers",
+2,
+0,
+0
+],
+"float-o-copier": [
+"a float-o-copier",
+"the float-o-copier",
+"float-o-copiers",
+2,
+0,
+0
+],
+"ghost": [
+"a ghost",
+"the ghost",
+"ghosts",
+2,
+0,
+0
+],
+"mud mannequin": [
+"a mud mannequin",
+"the mud mannequin",
+"mud mannequins",
+2,
+0,
+0
+],
+"ice sculpture": [
+"an ice sculpture",
+"the ice sculpture",
+"ice sculptures",
+2,
+1,
+0
+],
+"cumaulus": [
+"a cumaulus",
+"the cumaulus",
+"cumauluses",
+2,
+0,
+0
+],
+"hunter mech": [
+"a hunter mech",
+"the hunter mech",
+"hunter mechs",
+2,
+0,
+0
+],
+"hocus chimaera": [
+"a hocus chimaera",
+"the hocus chimaera",
+"hocus chimaeras",
+2,
+0,
+0
+],
+"Robbin' 'Ood": [
+"Robbin' 'Ood",
+"Robbin' 'Ood",
+"Robbin' 'Oods",
+0,
+0,
+0
+],
+"she-slime": [
+"a she-slime",
+"the she-slime",
+"she-slimes",
+2,
+0,
+0
+],
+"dancing flame": [
+"a dancing flame",
+"the dancing flame",
+"dancing flames",
+2,
+0,
+0
+],
+"metal king slime": [
+"a metal king slime",
+"the metal king slime",
+"metal king slimes",
+2,
+0,
+0
+],
+"cureslime": [
+"a cureslime",
+"the cureslime",
+"cureslimes",
+2,
+0,
+0
+],
+"stone golem": [
+"a stone golem",
+"the stone golem",
+"stone golems",
+2,
+0,
+0
+],
+"minidemon": [
+"a minidemon",
+"the minidemon",
+"minidemons",
+2,
+0,
+0
+],
+"corpse corporal": [
+"a corpse corporal",
+"the corpse corporal",
+"corpse corporals",
+2,
+0,
+0
+],
+"bomboulder": [
+"a bomboulder",
+"the bomboulder",
+"bomboulders",
+2,
+0,
+0
+],
+"tyrantosaurus": [
+"a tyrantosaurus",
+"the tyrantosaurus",
+"tyrantosauruses",
+2,
+0,
+0
+],
+"shadow": [
+"a shadow",
+"the shadow",
+"shadows",
+2,
+0,
+0
+],
+"hawk man": [
+"a hawk man",
+"the hawk man",
+"hawk men",
+2,
+0,
+0
+],
+"powie yowie": [
+"a powie yowie",
+"the powie yowie",
+"powie yowies",
+2,
+0,
+0
+],
+"metal slime": [
+"a metal slime",
+"the metal slime",
+"metal slimes",
+2,
+0,
+0
+],
+"king cureslime": [
+"a king cureslime",
+"the king cureslime",
+"king cureslimes",
+2,
+0,
+0
+],
+"man o' war": [
+"a man o' war",
+"the man o' war",
+"men o' war",
+2,
+0,
+0
+],
+"gold golem": [
+"a gold golem",
+"the gold golem",
+"gold golems",
+2,
+0,
+0
+],
+"lethal armour": [
+"a lethal armour",
+"the lethal armour",
+"lethal armours",
+2,
+0,
+0
+],
+"toxic zombie": [
+"a toxic zombie",
+"the toxic zombie",
+"toxic zombies",
+2,
+0,
+0
+],
+"bubble slime": [
+"a bubble slime",
+"the bubble slime",
+"bubble slimes",
+2,
+0,
+0
+],
+"drackyma": [
+"a drackyma",
+"the drackyma",
+"drackymas",
+2,
+0,
+0
+],
+"cannibox": [
+"a cannibox",
+"the cannibox",
+"canniboxes",
+2,
+0,
+0
+],
+"bag o' laughs": [
+"a bag o' laughs",
+"the bag o' laughs",
+"bags o' laughs",
+2,
+0,
+0
+],
+"Atlas": [
+"Atlas",
+"Atlas",
+"Atlases",
+0,
+1,
+0
+],
+"treeface": [
+"a treeface",
+"the treeface",
+"treefaces",
+2,
+0,
+0
+],
+"hoodlum": [
+"a hoodlum",
+"the hoodlum",
+"hoodlums",
+2,
+0,
+0
+],
+"metal slime knight": [
+"a metal slime knight",
+"the metal slime knight",
+"metal slime knights",
+2,
+0,
+0
+],
+"bloody hand": [
+"a bloody hand",
+"the bloody hand",
+"bloody hands",
+2,
+0,
+0
+],
+"green dragon": [
+"a green dragon",
+"the green dragon",
+"green dragons",
+2,
+0,
+0
+],
+"mandrake major": [
+"a mandrake major",
+"the mandrake major",
+"mandrake majors",
+2,
+0,
+0
+],
+"drackmage": [
+"a drackmage",
+"the drackmage",
+"drackmages",
+2,
+0,
+0
+],
+"Pandora's box": [
+"a Pandora's box",
+"the Pandora's box",
+"Pandora's boxes",
+2,
+0,
+0
+],
+"bone baron": [
+"a bone baron",
+"the bone baron",
+"bone barons",
+2,
+0,
+0
+],
+"Type G0": [
+"a Type G0",
+"the Type G0",
+"Type G0s",
+2,
+0,
+0
+],
+"dread dragon": [
+"a dread dragon",
+"the dread dragon",
+"dread dragons",
+2,
+0,
+0
+],
+"gryphon": [
+"a gryphon",
+"the gryphon",
+"gryphons",
+2,
+0,
+0
+],
+"hellion": [
+"a hellion",
+"the hellion",
+"hellions",
+2,
+0,
+0
+],
+"cosmic chimaera": [
+"a cosmic chimaera",
+"the cosmic chimaera",
+"cosmic chimaeras",
+2,
+0,
+0
+],
+"teeny sanguini": [
+"a teeny sanguini",
+"the teeny sanguini",
+"teeny sanguinis",
+2,
+0,
+0
+],
+"skeleton soldier": [
+"a skeleton soldier",
+"the skeleton soldier",
+"skeleton soldiers",
+2,
+0,
+0
+],
+"boss troll": [
+"a boss troll",
+"the boss troll",
+"boss trolls",
+2,
+0,
+0
+],
+"sorcerer": [
+"a sorcerer",
+"the sorcerer",
+"sorcerers",
+2,
+0,
+0
+],
+"pink sanguini": [
+"a pink sanguini",
+"the pink sanguini",
+"pink sanguinis",
+2,
+0,
+0
+],
+"skeleton": [
+"a skeleton",
+"the skeleton",
+"skeletons",
+2,
+0,
+0
+],
+"wight king": [
+"a wight king",
+"the wight king",
+"wight kings",
+2,
+0,
+0
+],
+"genie sanguini": [
+"a genie sanguini",
+"the genie sanguini",
+"genie sanguinis",
+2,
+0,
+0
+],
+"dark skeleton": [
+"a dark skeleton",
+"the dark skeleton",
+"dark skeletons",
+2,
+0,
+0
+],
+"stone guardian": [
+"a stone guardian",
+"the stone guardian",
+"stone guardians",
+2,
+0,
+0
+],
+"magus": [
+"a magus",
+"the magus",
+"magi",
+2,
+0,
+0
+],
+"moosifer": [
+"a moosifer",
+"the moosifer",
+"moosifers",
+2,
+0,
+0
+],
+"drakulard": [
+"a drakulard",
+"the drakulard",
+"drakulards",
+2,
+0,
+0
+],
+"knight aberrant": [
+"a knight aberrant",
+"the knight aberrant",
+"knights aberrant",
+2,
+0,
+0
+],
+"grinade": [
+"a grinade",
+"the grinade",
+"grinades",
+2,
+0,
+0
+],
+"stout troll": [
+"a stout troll",
+"the stout troll",
+"stout trolls",
+2,
+0,
+0
+],
+"brownie": [
+"a brownie",
+"the brownie",
+"brownies",
+2,
+0,
+0
+],
+"missing lynx": [
+"a missing lynx",
+"the missing lynx",
+"missing lynxes",
+2,
+0,
+0
+],
+"zombie gladiator": [
+"a zombie gladiator",
+"the zombie gladiator",
+"zombie gladiators",
+2,
+0,
+0
+],
+"hell gladiator": [
+"a hell gladiator",
+"the hell gladiator",
+"hell gladiators",
+2,
+0,
+0
+],
+"King of Klor": [
+"the King of Klor",
+"the King of Klor",
+"Kings of Klor",
+0,
+0,
+0
+],
+"overkilling machine": [
+"an overkilling machine",
+"the overkilling machine",
+"overkilling machines",
+2,
+1,
+0
+],
+"low djinks": [
+"a low djinks",
+"the low djinks",
+"low djinks",
+2,
+0,
+0
+],
+"blood mummy": [
+"a blood mummy",
+"the blood mummy",
+"blood mummies",
+2,
+0,
+0
+],
+"Crack-billed platypunk": [
+"a Crack-billed platypunk",
+"the Crack-billed platypunk",
+"Crack-billed platypunks",
+2,
+0,
+0
+],
+"candy cat": [
+"a candy cat",
+"the candy cat",
+"candy cats",
+2,
+0,
+0
+],
+"Marquis de Léon": [
+"the Marquis de Léon",
+"the Marquis de Léon",
+"Marquises de Léon",
+0,
+0,
+0
+],
+"barbatos": [
+"a barbatos",
+"the barbatos",
+"barbatoses",
+2,
+0,
+0
+],
+"demon-at-arms": [
+"a demon-at-arms",
+"the demon-at-arms",
+"demons-at-arms",
+2,
+0,
+0
+],
+"pazuzu": [
+"a pazuzu",
+"the pazuzu",
+"pazuzus",
+2,
+0,
+0
+],
+"überkilling machine": [
+"an überkilling machine",
+"the überkilling machine",
+"überkilling machines",
+2,
+1,
+0
+],
+"belial": [
+"a belial",
+"the belial",
+"belials",
+2,
+0,
+0
+],
+"lost soul": [
+"a lost soul",
+"the lost soul",
+"lost souls",
+2,
+0,
+0
+],
+"spitegeist": [
+"a spitegeist",
+"the spitegeist",
+"spitegeists",
+2,
+0,
+0
+],
+"magic marionette": [
+"a magic marionette",
+"the magic marionette",
+"magic marionettes",
+2,
+0,
+0
+],
+"King of Kadava": [
+"the King of Kadava",
+"the King of Kadava",
+"Kings of Kadava",
+0,
+0,
+0
+],
+"hell niño": [
+"a hell niño",
+"the hell niño",
+"hell niños",
+2,
+0,
+0
+],
+"frostburn": [
+"a frostburn",
+"the frostburn",
+"frostburns",
+2,
+0,
+0
+],
+"shade": [
+"a shade",
+"the shade",
+"shades",
+2,
+0,
+0
+],
+"sasquash": [
+"a sasquash",
+"the sasquash",
+"sasquashes",
+2,
+0,
+0
+],
+"treevil": [
+"a treevil",
+"the treevil",
+"treevils",
+2,
+0,
+0
+],
+"mandrake marauder": [
+"a mandrake marauder",
+"the mandrake marauder",
+"mandrake marauders",
+2,
+0,
+0
+],
+"grim rider": [
+"a grim rider",
+"the grim rider",
+"grim riders",
+2,
+0,
+0
+],
+"war gryphon": [
+"a war gryphon",
+"the war gryphon",
+"war gryphons",
+2,
+0,
+0
+],
+"tortured soul": [
+"a tortured soul",
+"the tortured soul",
+"tortured souls",
+2,
+0,
+0
+],
+"Balzack": [
+"Balzack",
+"Balzack",
+"Balzacks",
+0,
+0,
+0
+],
+"knight errant": [
+"a knight errant",
+"the knight errant",
+"knights errant",
+2,
+0,
+0
+],
+"winged sabrecat": [
+"a winged sabrecat",
+"the winged sabrecat",
+"winged sabrecats",
+2,
+0,
+0
+],
+"cloud surfer": [
+"a cloud surfer",
+"the cloud surfer",
+"cloud surfers",
+2,
+0,
+0
+],
+"mummy boy": [
+"a mummy boy",
+"the mummy boy",
+"mummy boys",
+2,
+0,
+0
+],
+"splatypunk": [
+"a splatypunk",
+"the splatypunk",
+"splatypunks",
+2,
+0,
+0
+],
+"terror tabby": [
+"a terror tabby",
+"the terror tabby",
+"terror tabbies",
+2,
+0,
+0
+],
+"bodkin bowyer": [
+"a bodkin bowyer",
+"the bodkin bowyer",
+"bodkin bowyers",
+2,
+0,
+0
+],
+"firespirit": [
+"a firespirit",
+"the firespirit",
+"firespirits",
+2,
+0,
+0
+],
+"fightgeist": [
+"a fightgeist",
+"the fightgeist",
+"fightgeists",
+2,
+0,
+0
+],
+"multicolour mannequin": [
+"a multicolour mannequin",
+"the multicolour mannequin",
+"multicolour mannequins",
+2,
+0,
+0
+],
+"hellcaster": [
+"a hellcaster",
+"the hellcaster",
+"hellcasters",
+2,
+0,
+0
+],
+"freezing fog": [
+"a freezing fog",
+"the freezing fog",
+"freezing fogs",
+2,
+0,
+0
+],
+"silhouette": [
+"a silhouette",
+"the silhouette",
+"silhouettes",
+2,
+0,
+0
+],
+"sweaty yeti": [
+"a sweaty yeti",
+"the sweaty yeti",
+"sweaty yetis",
+2,
+0,
+0
+],
+"antiquitree": [
+"an antiquitree",
+"the antiquitree",
+"antiquitrees",
+2,
+1,
+0
+],
+"heavy hood": [
+"a heavy hood",
+"the heavy hood",
+"heavy hoods",
+2,
+0,
+0
+],
+"mandrake marshal": [
+"a mandrake marshal",
+"the mandrake marshal",
+"mandrake marshals",
+2,
+0,
+0
+],
+"night rider": [
+"a night rider",
+"the night rider",
+"night riders",
+2,
+0,
+0
+],
+"jamirus": [
+"a jamirus",
+"the jamirus",
+"jamiruses",
+2,
+0,
+0
+],
+"wight priest": [
+"a wight priest",
+"the wight priest",
+"wight priests",
+2,
+0,
+0
+],
+"pruslas": [
+"a pruslas",
+"the pruslas",
+"pruslases",
+2,
+0,
+0
+],
+"knight abhorrent": [
+"a knight abhorrent",
+"the knight abhorrent",
+"knights abhorrent",
+2,
+0,
+0
+],
+"draguar": [
+"a draguar",
+"the draguar",
+"draguars",
+2,
+0,
+0
+],
+"high djinks": [
+"a high djinks",
+"the high djinks",
+"high djinkses",
+2,
+0,
+0
+],
+"bodkin bloodbow": [
+"a bodkin bloodbow",
+"the bodkin bloodbow",
+"bodkin bloodbows",
+2,
+0,
+0
+],
+"zamtasm": [
+"a zamtasm",
+"the zamtasm",
+"zamtasms",
+2,
+0,
+0
+],
+"dungeon master": [
+"a dungeon master",
+"the dungeon master",
+"dungeon masters",
+2,
+0,
+0
+],
+"Fractos": [
+"Fractos",
+"Fractos",
+"Fractoses",
+0,
+0,
+0
+],
+"blue dragon": [
+"a blue dragon",
+"the blue dragon",
+"blue dragons",
+2,
+0,
+0
+],
+"master moosifer": [
+"a master moosifer",
+"the master moosifer",
+"master moosifers",
+2,
+0,
+0
+],
+"Dhuran": [
+"Dhuran",
+"Dhuran",
+"Dhurans",
+0,
+0,
+0
+],
+"dark brownie": [
+"a dark brownie",
+"the dark brownie",
+"dark brownies",
+2,
+0,
+0
+],
+"great troll": [
+"a great troll",
+"the great troll",
+"great trolls",
+2,
+0,
+0
+],
+"axesaurus": [
+"an axesaurus",
+"the axesaurus",
+"axesauruses",
+2,
+1,
+0
+],
+"Fractos Unfettered": [
+"Fractos Unfettered",
+"Fractos Unfettered",
+"Fractoses Unfettered",
+0,
+0,
+0
+],
+"ghoul": [
+"a ghoul",
+"the ghoul",
+"ghouls",
+2,
+0,
+0
+],
+"infernal armour": [
+"an infernal armour",
+"the infernal armour",
+"infernal armours",
+2,
+1,
+0
+],
+"batmandrill": [
+"a batmandrill",
+"the batmandrill",
+"batmandrills",
+2,
+0,
+0
+],
+"bullion": [
+"a bullion",
+"the bullion",
+"bullions",
+2,
+0,
+0
+],
+"loss leader": [
+"a loss leader",
+"the loss leader",
+"loss leaders",
+2,
+0,
+0
+],
+"mysterious swordsman": [
+"a mysterious swordsman",
+"the mysterious swordsman",
+"mysterious swordsmen",
+0,
+0,
+0
+],
+"mysterious martial artist": [
+"a mysterious martial artist",
+"the mysterious martial artist",
+"mysterious martial artists",
+0,
+0,
+0
+],
+"Sinister Cesar": [
+"Sinister Cesar",
+"Sinister Cesar",
+"Sinister Cesars",
+0,
+0,
+0
+],
+"Demonic Desdemona": [
+"Demonic Desdemona",
+"Demonic Desdemona",
+"Demonic Desdemonas",
+1,
+0,
+0
+],
+"Evil Alena": [
+"Evil Alena",
+"Evil Alena",
+"Evil Alenas",
+1,
+1,
+0
+],
+"Cruel Kiryl": [
+"Cruel Kiryl",
+"Cruel Kiryl",
+"Cruel Kiryls",
+0,
+0,
+0
+],
+"Malign Maya": [
+"Malign Maya",
+"Malign Maya",
+"Malign Mayas",
+1,
+0,
+0
+],
+"Malicious Meena": [
+"Malicious Meena",
+"Malicious Meena",
+"Malicious Meenas",
+1,
+0,
+0
+],
+"Tainted Torneko": [
+"Tainted Torneko",
+"Tainted Torneko",
+"Tainted Tornekos",
+0,
+0,
+0
+],
+"Tainted Terry": [
+"Tainted Terry",
+"Tainted Terry",
+"Tainted Terrys",
+0,
+0,
+0
+],
+"Callous Carver": [
+"Callous Carver",
+"Callous Carver",
+"Callous Carvers",
+0,
+0,
+0
+],
+"Malevolent Maribel": [
+"Malevolent Maribel",
+"Malevolent Maribel",
+"Malevolent Maribels",
+1,
+0,
+0
+],
+"Gruff Ruff": [
+"Gruff Ruff",
+"Gruff Ruff",
+"Gruff Ruffs",
+0,
+0,
+0
+],
+"Jaundiced Jessica": [
+"Jaundiced Jessica",
+"Jaundiced Jessica",
+"Jaundiced Jessicas",
+1,
+0,
+0
+],
+"Unpleasant Angelo": [
+"Unpleasant Angelo",
+"Unpleasant Angelo",
+"Unpleasant Angelos",
+0,
+1,
+0
+],
+"Hard-Hearted Healix": [
+"Hard-Hearted Healix",
+"Hard-Hearted Healix",
+"Hard-Hearted Healixes",
+0,
+0,
+0
+],
+"Dunisian soldier": [
+"a Dunisian soldier",
+"the Dunisian soldier",
+"Dunisian soldiers",
+0,
+0,
+0
+],
+"Ingenian soldier": [
+"an Ingenian soldier",
+"the Ingenian soldier",
+"Ingenian soldiers",
+0,
+1,
+0
+],
+"Abominable Showman": [
+"the Abominable Showman",
+"the Abominable Showman",
+"Abominable Showmen",
+0,
+1,
+0
+],
+"Whameses": [
+"Whameses",
+"Whameses",
+"Whameseses",
+0,
+0,
+0
+],
+"Lionidas": [
+"Lionidas",
+"Lionidas",
+"Lionidas",
+0,
+0,
+0
+],
+"veteran knight aberrant": [
+"a veteran knight aberrant",
+"the veteran knight aberrant",
+"veteran knights aberrant",
+2,
+0,
+0
+],
+"tomb terror": [
+"a tomb terror",
+"the tomb terror",
+"tomb terrors",
+2,
+0,
+0
+],
+"tomb bowyer": [
+"a tomb bowyer",
+"the tomb bowyer",
+"tomb bowyers",
+2,
+0,
+0
+],
+"treasure troll": [
+"a treasure troll",
+"the treasure troll",
+"treasure trolls",
+2,
+0,
+0
+],
+"autombaton": [
+"an autombaton",
+"the autombaton",
+"autombata",
+2,
+1,
+0
+],
+"tombinator": [
+"a tombinator",
+"the tombinator",
+"tombinators",
+2,
+0,
+0
+],
+"silver sabrecat": [
+"a silver sabrecat",
+"the silver sabrecat",
+"silver sabrecats",
+2,
+0,
+0
+],
+"sand sniper": [
+"a sand sniper",
+"the sand sniper",
+"sand snipers",
+2,
+0,
+0
+],
+"veteran night clubber": [
+"a veteran night clubber",
+"the veteran night clubber",
+"veteran night clubbers",
+2,
+0,
+0
+],
+"glade invader": [
+"the glade invader",
+"the glade invader",
+"glade invaders",
+2,
+0,
+0
+],
+"crimson killing machine": [
+"a crimson killing machine",
+"the crimson killing machine",
+"crimson killing machines",
+2,
+0,
+0
+],
+"Ingenian royal guard": [
+"an Ingenian royal guard",
+"the Ingenian royal guard",
+"Ingenian royal guard",
+0,
+1,
+0
+],
+"Kadavan commander": [
+"the Kadavan commander",
+"the Kadavan commander",
+"Kadavan commanders",
+2,
+0,
+0
+],
+"Cranked-Up King of Kadava": [
+"the Cranked-Up King of Kadava",
+"the Cranked-Up King of Kadava",
+"Cranked-Up Kings of Kadava",
+0,
+0,
+0
+],
+"Cranked-Up King of Klor": [
+"the Cranked-Up King of Klor",
+"the Cranked-Up King of Klor",
+"Cranked-Up Kings of Klor",
+0,
+0,
+0
+],
+"Absolutely Abominable Showman": [
+"the Absolutely Abominable Showman",
+"the Absolutely Abominable Showman",
+"Absolutely Abominable Showmen",
+0,
+1,
+0
+],
+"Ultimate Atlas": [
+"Ultimate Atlas",
+"Ultimate Atlas",
+"Ultimate Atlases",
+0,
+1,
+0
+],
+"veteran pazuzu": [
+"a veteran pazuzu",
+"the veteran pazuzu",
+"veteran pazuzus",
+2,
+0,
+0
+],
+"veteran belial": [
+"a veteran belial",
+"the veteran belial",
+"veteran belials",
+2,
+0,
+0
+],
+"Cranked-Up King of Al-Khazam": [
+"the Cranked-Up King of Al-Khazam",
+"the Cranked-Up King of Al-Khazam",
+"Cranked-Up Kings of Al-Khazam",
+0,
+0,
+0
+],
+"Cranked-Up King of Accordia": [
+"the Cranked-Up King of Accordia",
+"the Cranked-Up King of Accordia",
+"Cranked-Up Kings of Accordia",
+0,
+0,
+0
+],
+"Lord Lionidas": [
+"Lord Lionidas",
+"Lord Lionidas",
+"Lord Lionidas",
+0,
+0,
+0
+],
+"veteran master moosifer": [
+"a veteran master moosifer",
+"the veteran master moosifer",
+"veteran master moosifers",
+2,
+0,
+0
+],
+"veteran pruslas ": [
+"a veteran pruslas ",
+"the veteran pruslas ",
+"veteran pruslas ",
+2,
+0,
+0
+],
+"Full-On Fractos": [
+"Full-On Fractos",
+"Full-On Fractos",
+"Full-On Fractoses",
+0,
+0,
+0
+],
+"Full-On Fractos Unfettered": [
+"Full-On Fractos Unfettered",
+"Full-On Fractos Unfettered",
+"Full-On Fractoses Unfettered",
+0,
+0,
+0
+],
+"veteran drakulard": [
+"a veteran drakulard",
+"the veteran drakulard",
+"veteran drakulards",
+2,
+0,
+0
+],
+"veteran hood": [
+"a veteran hood",
+"the veteran hood",
+"veteran hoods",
+2,
+0,
+0
+],
+"Big Bad Balzack": [
+"Big Bad Balzack",
+"Big Bad Balzack",
+"Big Bad Balzacks",
+0,
+0,
+0
+],
+"veteran platypunk": [
+"a veteran platypunk",
+"the veteran platypunk",
+"veteran platypunk",
+2,
+0,
+0
+],
+"veteran candy cat": [
+"a veteran candy cat",
+"the veteran candy cat",
+"veteran candy cat",
+2,
+0,
+0
+],
+"veteran great sabrecat": [
+"a veteran great sabrecat",
+"the veteran great sabrecat",
+"veteran great sabrecat",
+2,
+0,
+0
+],
+"veteran missing lynx": [
+"a veteran missing lynx",
+"the veteran missing lynx",
+"veteran missing lynxes",
+2,
+0,
+0
+],
+"veteran wight priest": [
+"a veteran wight priest",
+"the veteran wight priest",
+"veteran wight priests",
+2,
+0,
+0
+],
+"Estark": [
+"Estark",
+"Estark",
+"Estarks",
+0,
+1,
+0
+],
+"Dragonlord": [
+"the Dragonlord",
+"the Dragonlord",
+"Dragonlords",
+0,
+0,
+0
+],
+"Samson Knight": [
+"Samson Knight",
+"Samson Knight",
+"Samson Knights",
+2,
+0,
+0
+],
+"Estark Extreme": [
+"Estark Extreme",
+"Estark Extreme",
+"Estark Extremes",
+0,
+1,
+0
+],
+"Dread Dragonlord": [
+"the Dread Dragonlord",
+"the Dread Dragonlord",
+"Dread Dragonlords",
+0,
+0,
+0
+],
+"Devastating Dragonlord": [
+"the Devastating Dragonlord",
+"the Devastating Dragonlord",
+"Devastating Dragonlords",
+0,
+0,
+0
+],
+"Warrior": [
+"Warrior",
+"Warrior",
+"Warrior",
+-1,
+0,
+-1
+],
+"Martial Artist": [
+"Martial Artist",
+"Martial Artist",
+"Martial Artist",
+-1,
+0,
+-1
+],
+"Mage": [
+"Mage",
+"Mage",
+"Mage",
+-1,
+0,
+-1
+],
+"Priest": [
+"Priest",
+"Priest",
+"Priest",
+-1,
+0,
+-1
+],
+"Thief": [
+"Thief",
+"Thief",
+"Thief",
+-1,
+0,
+-1
+],
+"Gladiator": [
+"Gladiator",
+"Gladiator",
+"Gladiator",
+-1,
+0,
+-1
+],
+"Sage": [
+"Sage",
+"Sage",
+"Sage",
+-1,
+0,
+-1
+],
+"Priestess": [
+"Priestess",
+"Priestess",
+"Priestess",
+-1,
+0,
+-1
+],
+"iron broadsword": [
+"an iron broadsword",
+"the iron broadsword",
+"iron broadswords",
+2,
+1,
+0
+],
+"steel broadsword": [
+"a steel broadsword",
+"the steel broadsword",
+"steel broadswords",
+2,
+0,
+0
+],
+"hero's twin swords": [
+"a pair of hero's twin swords",
+"the hero's twin swords",
+"pairs of hero's twin swords",
+2,
+0,
+1
+],
+"bronze blades": [
+"a pair of bronze blades",
+"the bronze blades",
+"pairs of bronze blades",
+2,
+0,
+1
+],
+"iron axe": [
+"an iron axe",
+"the iron axe",
+"iron axes",
+2,
+1,
+0
+],
+"battle-axe": [
+"a battle-axe",
+"the battle-axe",
+"battle-axes",
+2,
+0,
+0
+],
+"iron lance": [
+"an iron lance",
+"the iron lance",
+"iron lances",
+2,
+1,
+0
+],
+"holy lance": [
+"a holy lance",
+"the holy lance",
+"holy lances",
+2,
+0,
+0
+],
+"iron fans": [
+"a pair of iron fans",
+"the iron fans",
+"pairs of iron fans",
+2,
+0,
+1
+],
+"lunar fans": [
+"a pair of lunar fans",
+"the lunar fans",
+"pairs of lunar fans",
+2,
+0,
+1
+],
+"blessed blades": [
+"a pair of blessed blades",
+"the blessed blades",
+"pairs of blessed blades",
+2,
+0,
+1
+],
+"bastard sword": [
+"a bastard sword",
+"the bastard sword",
+"bastard swords",
+2,
+0,
+0
+],
+"champion's swords": [
+"a pair of champion's swords",
+"the champion's swords",
+"pairs of champion's swords",
+2,
+0,
+1
+],
+"twin knight's swords": [
+"a pair of twin knight's swords",
+"the twin knight's swords",
+"pairs of twin knight's swords",
+2,
+0,
+1
+],
+"short bow": [
+"a short bow",
+"the short bow",
+"short bows",
+2,
+0,
+0
+],
+"Eros' bow": [
+"an Eros' bow",
+"the Eros' bow",
+"Eros' bows",
+2,
+1,
+0
+],
+"iron gauntlets": [
+"a pair of iron gauntlets",
+"the iron gauntlets",
+"pairs of iron gauntlets",
+2,
+0,
+1
+],
+"talismains": [
+"a pair of talismains",
+"the talismains",
+"pairs of talismains",
+2,
+0,
+1
+],
+"slicicles": [
+"a pair of slicicles",
+"the slicicles",
+"pairs of slicicles",
+2,
+0,
+1
+],
+"bolt cutters": [
+"a pair of bolt cutters",
+"the bolt cutters",
+"pairs of bolt cutters",
+2,
+0,
+1
+],
+"swish buckler": [
+"a swish buckler",
+"the swish buckler",
+"swish bucklers",
+2,
+0,
+0
+],
+"twin stardust swords": [
+"a pair of twin stardust swords",
+"the twin stardust swords",
+"pairs of twin stardust swords",
+2,
+0,
+1
+],
+"twin metal king swords": [
+"a pair of twin metal king swords",
+"the twin metal king swords",
+"pairs of twin metal king swords",
+2,
+0,
+1
+],
+"gryphon's talon": [
+"a gryphon's talon",
+"the gryphon's talon",
+"gryphon's talons",
+2,
+0,
+0
+],
+"über twin knight's swords": [
+"a pair of über twin knight's swords",
+"the über twin knight's swords",
+"pairs of über twin knight's swords",
+2,
+1,
+1
+],
+"chain whip": [
+"a chain whip",
+"the chain whip",
+"chain whips",
+2,
+0,
+0
+],
+"morning star": [
+"a morning star",
+"the morning star",
+"morning stars",
+2,
+0,
+0
+],
+"bronze boomerang": [
+"a bronze boomerang",
+"the bronze boomerang",
+"bronze boomerangs",
+2,
+0,
+0
+],
+"gusterang": [
+"a gusterang",
+"the gusterang",
+"gusterangs",
+2,
+0,
+0
+],
+"peafowl fans": [
+"a pair of peafowl fans",
+"the peafowl fans",
+"pairs of peafowl fans",
+2,
+0,
+1
+],
+"potshot bow": [
+"a potshot bow",
+"the potshot bow",
+"potshot bows",
+2,
+0,
+0
+],
+"cautery sword": [
+"a cautery sword",
+"the cautery sword",
+"cautery swords",
+2,
+0,
+0
+],
+"dragonsbane": [
+"a dragonsbane",
+"the dragonsbane",
+"dragonsbanes",
+2,
+0,
+0
+],
+"miracle sword": [
+"a miracle sword",
+"the miracle sword",
+"miracle swords",
+2,
+0,
+0
+],
+"knight's sword": [
+"a knight's sword",
+"the knight's sword",
+"knight's swords",
+2,
+0,
+0
+],
+"broad sword": [
+"a broad sword",
+"the broad sword",
+"broad swords",
+2,
+0,
+0
+],
+"zombiesbane": [
+"a zombiesbane",
+"the zombiesbane",
+"zombiesbanes",
+2,
+0,
+0
+],
+"über knight's sword": [
+"an über knight's sword",
+"the über knight's sword",
+"über knight's swords",
+2,
+1,
+0
+],
+"sunderbolt blade": [
+"a sunderbolt blade",
+"the sunderbolt blade",
+"sunderbolt blades",
+2,
+0,
+0
+],
+"über gryphon's talon": [
+"an über gryphon's talon",
+"the über gryphon's talon",
+"über gryphon's talons",
+2,
+1,
+0
+],
+"warsword": [
+"a warsword",
+"the warsword",
+"warswords",
+2,
+0,
+0
+],
+"bloodletter": [
+"a bloodletter",
+"the bloodletter",
+"bloodletters",
+2,
+0,
+0
+],
+"battle fork": [
+"a battle fork",
+"the battle fork",
+"battle forks",
+2,
+0,
+0
+],
+"demon spear": [
+"a demon spear",
+"the demon spear",
+"demon spears",
+2,
+0,
+0
+],
+"storm spear": [
+"a storm spear",
+"the storm spear",
+"storm spears",
+2,
+0,
+0
+],
+"blue blood's blade": [
+"a blue blood's blade",
+"the blue blood's blade",
+"blue blood's blades",
+2,
+0,
+0
+],
+"king axe": [
+"a king axe",
+"the king axe",
+"king axes",
+2,
+0,
+0
+],
+"obliteratoriser": [
+"an obliteratoriser",
+"the obliteratoriser",
+"obliteratorisers",
+2,
+1,
+0
+],
+"legate's blade": [
+"a legate's blade",
+"the legate's blade",
+"legate's blades",
+2,
+0,
+0
+],
+"über blue blood's blade": [
+"an über blue blood's blade",
+"the über blue blood's blade",
+"über blue blood's blades",
+2,
+-1,
+0
+],
+"Accordian axe": [
+"an Accordian axe",
+"the Accordian axe",
+"Accordian axes",
+2,
+1,
+0
+],
+"orichalcum gauntlets": [
+"a pair of orichalcum gauntlets",
+"the orichalcum gauntlets",
+"pairs of orichalcum gauntlets",
+2,
+0,
+1
+],
+"devil's dukes": [
+"a pair of devil's dukes",
+"the devil's dukes",
+"pairs of devil's dukes",
+2,
+0,
+1
+],
+"cypress sticks": [
+"a pair of cypress sticks",
+"the cypress sticks",
+"pairs of cypress sticks",
+2,
+0,
+1
+],
+"hypnowhip": [
+"a hypnowhip",
+"the hypnowhip",
+"hypnowhips",
+2,
+0,
+0
+],
+"sidewinder": [
+"a sidewinder",
+"the sidewinder",
+"sidewinders",
+2,
+0,
+0
+],
+"dragontail whip": [
+"a dragontail whip",
+"the dragontail whip",
+"dragontail whips",
+2,
+0,
+0
+],
+"stellar fans": [
+"a pair of stellar fans",
+"the stellar fans",
+"pairs of stellar fans",
+2,
+0,
+1
+],
+"solar fans": [
+"a pair of solar fans",
+"the solar fans",
+"pairs of solar fans",
+2,
+0,
+1
+],
+"magic circle": [
+"a magic circle",
+"the magic circle",
+"magic circles",
+2,
+0,
+0
+],
+"pro's axe": [
+"a pro's axe",
+"the pro's axe",
+"pro's axes",
+2,
+0,
+0
+],
+"cypress stick": [
+"a cypress stick",
+"the cypress stick",
+"cypress sticks",
+2,
+0,
+-1
+],
+"great axe": [
+"a great axe",
+"the great axe",
+"great axes",
+2,
+0,
+0
+],
+"Cheiron's bow": [
+"a Cheiron's bow",
+"the Cheiron's bow",
+"Cheiron's bows",
+2,
+0,
+0
+],
+"über queen axe": [
+"an über queen axe",
+"the über queen axe",
+"über queen axes",
+2,
+1,
+0
+],
+"bonny boomerang": [
+"a bonny boomerang",
+"the bonny boomerang",
+"bonny boomerangs",
+2,
+0,
+0
+],
+"flametang boomerang": [
+"a flametang boomerang",
+"the flametang boomerang",
+"flametang boomerangs",
+2,
+0,
+0
+],
+"falcon blade": [
+"a falcon blade",
+"the falcon blade",
+"falcon blades",
+2,
+0,
+0
+],
+"nightcleaver": [
+"a nightcleaver",
+"the nightcleaver",
+"nightcleavers",
+2,
+0,
+0
+],
+"crimson crescent": [
+"a crimson crescent",
+"the crimson crescent",
+"crimson crescents",
+2,
+0,
+0
+],
+"thunderbolt blade": [
+"a thunderbolt blade",
+"the thunderbolt blade",
+"thunderbolt blades",
+2,
+0,
+0
+],
+"hero spear": [
+"a hero spear",
+"the hero spear",
+"hero spears",
+2,
+0,
+0
+],
+"bad axe": [
+"a bad axe",
+"the bad axe",
+"bad axes",
+2,
+0,
+0
+],
+"dark star": [
+"a dark star",
+"the dark star",
+"dark stars",
+2,
+0,
+0
+],
+"beast paws": [
+"a pair of beast paws",
+"the beast paws",
+"pairs of beast paws",
+2,
+0,
+1
+],
+"queen's whip": [
+"a queen's whip",
+"the queen's whip",
+"queen's whips",
+2,
+0,
+0
+],
+"über crimson crescent": [
+"an über crimson crescent",
+"the über crimson crescent",
+"über crimson crescents",
+2,
+1,
+0
+],
+"meteorang": [
+"a meteorang",
+"the meteorang",
+"meteorangs",
+2,
+0,
+0
+],
+"great bow": [
+"a great bow",
+"the great bow",
+"great bows",
+2,
+0,
+0
+],
+"platinum gauntlets": [
+"a pair of platinum gauntlets",
+"the platinum gauntlets",
+"pairs of platinum gauntlets",
+2,
+0,
+1
+],
+"metal king sword": [
+"a metal king sword",
+"the metal king sword",
+"metal king swords",
+2,
+0,
+0
+],
+"godly gauntlets": [
+"a pair of godly gauntlets",
+"the godly gauntlets",
+"pairs of godly gauntlets",
+2,
+0,
+1
+],
+"crystal fists": [
+"a pair of crystal fists",
+"the crystal fists",
+"pairs of crystal fists",
+2,
+0,
+1
+],
+"heroine's sword": [
+"a heroine's sword",
+"the heroine's sword",
+"heroine's swords",
+2,
+0,
+0
+],
+"metal king spear": [
+"a metal king spear",
+"the metal king spear",
+"metal king spears",
+2,
+0,
+0
+],
+"über majestic mitts": [
+"a pair of über majestic mitts",
+"the über majestic mitts",
+"pairs of über majestic mitts",
+2,
+0,
+1
+],
+"sparring gloves": [
+"a pair of sparring gloves",
+"the sparring gloves",
+"pairs of sparring gloves",
+2,
+0,
+1
+],
+"golden claws": [
+"a pair of golden claws",
+"the golden claws",
+"pairs of golden claws",
+2,
+0,
+1
+],
+"Gringham whip": [
+"a Gringham whip",
+"the Gringham whip",
+"Gringham whips",
+2,
+0,
+0
+],
+"critical fans": [
+"a pair of critical fans",
+"the critical fans",
+"pairs of critical fans",
+2,
+0,
+1
+],
+"metal wing boomerang": [
+"a metal wing boomerang",
+"the metal wing boomerang",
+"metal wing boomerangs",
+2,
+0,
+0
+],
+"Odin's bow": [
+"an Odin's bow",
+"the Odin's bow",
+"Odin's bows",
+2,
+1,
+0
+],
+"dauntless gauntlets": [
+"a pair of dauntless gauntlets",
+"the dauntless gauntlets",
+"pairs of dauntless gauntlets",
+2,
+0,
+1
+],
+"wyrmfang": [
+"a wyrmfang",
+"the wyrmfang",
+"wyrmfangs",
+2,
+0,
+0
+],
+"grandmaster's gauntlets": [
+"a pair of grandmaster's gauntlets",
+"the grandmaster's gauntlets",
+"pairs of grandmaster's gauntlets",
+2,
+0,
+1
+],
+"monster mashers": [
+"a pair of monster mashers",
+"the monster mashers",
+"pairs of monster mashers",
+2,
+0,
+1
+],
+"saint's spear": [
+"a saint's spear",
+"the saint's spear",
+"saint's spears",
+2,
+0,
+0
+],
+"frostfire fists": [
+"a pair of frostfire fists",
+"the frostfire fists",
+"pairs of frostfire fists",
+2,
+0,
+1
+],
+"über dauntless gauntlets": [
+"a pair of über dauntless gauntlets",
+"the über dauntless gauntlets",
+"pairs of über dauntless gauntlets",
+2,
+0,
+1
+],
+"majestic mitts": [
+"a pair of majestic mitts",
+"the majestic mitts",
+"pairs of majestic mitts",
+2,
+0,
+1
+],
+"sage's scourge": [
+"a sage's scourge",
+"the sage's scourge",
+"sage's scourges",
+2,
+0,
+0
+],
+"fancy fans": [
+"a pair of fancy fans",
+"the fancy fans",
+"pairs of fancy fans",
+2,
+0,
+1
+],
+"wolf claws": [
+"a pair of wolf claws",
+"the wolf claws",
+"pairs of wolf claws",
+2,
+0,
+1
+],
+"iron claws": [
+"a pair of iron claws",
+"the iron claws",
+"pairs of iron claws",
+2,
+0,
+1
+],
+"steel claws": [
+"a pair of steel claws",
+"the steel claws",
+"pairs of steel claws",
+2,
+0,
+1
+],
+"panther claws": [
+"a pair of panther claws",
+"the panther claws",
+"pairs of panther claws",
+2,
+0,
+1
+],
+"white wolf claws": [
+"a pair of white wolf claws",
+"the white wolf claws",
+"pairs of white wolf claws",
+2,
+0,
+1
+],
+"lord's sword": [
+"a lord's sword",
+"the lord's sword",
+"lord's swords",
+2,
+0,
+0
+],
+"Erdrick's sword": [
+"Erdrick's sword",
+"Erdrick's sword",
+"Erdrick's swords",
+2,
+0,
+0
+],
+"Zenithian sword": [
+"a Zenithian sword",
+"the Zenithian sword",
+"Zenithian swords",
+2,
+0,
+0
+],
+"wanderer's sword": [
+"a wanderer's sword",
+"the wanderer's sword",
+"wanderer's swords",
+2,
+0,
+0
+],
+"dragon claws": [
+"a pair of dragon claws",
+"the dragon claws",
+"pairs of dragon claws",
+2,
+0,
+1
+],
+"captain's hooks": [
+"a pair of captain's hooks",
+"the captain's hooks",
+"pairs of captain's hooks",
+2,
+0,
+1
+],
+"Dragonlord claws": [
+"a pair of Dragonlord claws",
+"the Dragonlord claws",
+"pairs of Dragonlord claws",
+2,
+0,
+1
+],
+"über white wolf claws": [
+"a pair of über white wolf claws",
+"the über white wolf claws",
+"pairs of über white wolf claws",
+2,
+0,
+1
+],
+"entrepreneur's abacus": [
+"an entrepreneur's abacus",
+"the entrepreneur's abacus",
+"entrepreneur's abacuses",
+2,
+1,
+0
+],
+"iron abacus": [
+"an iron abacus",
+"the iron abacus",
+"iron abacuses",
+2,
+1,
+0
+],
+"parson's partisan": [
+"a parson's partisan",
+"the parson's partisan",
+"parson's partisans",
+2,
+0,
+0
+],
+"stainless steel abacus": [
+"a stainless steel abacus",
+"the stainless steel abacus",
+"stainless steel abacuses",
+2,
+0,
+0
+],
+"rich man's paw": [
+"a rich man's paw",
+"the rich man's paw",
+"rich man's paws",
+2,
+0,
+0
+],
+"gutsy gloves": [
+"a pair of gutsy gloves",
+"the gutsy gloves",
+"pairs of gutsy gloves",
+2,
+0,
+1
+],
+"lady's lash": [
+"a lady's lash",
+"the lady's lash",
+"lady's lashes",
+2,
+0,
+0
+],
+"fans fatale": [
+"a pair of fans fatale",
+"the fans fatale",
+"pairs of fans fatale",
+2,
+0,
+1
+],
+"abracadabracus": [
+"an abracadabracus",
+"the abracadabracus",
+"abracadabracuses",
+2,
+1,
+0
+],
+"Astraea's abacus": [
+"an Astraea's abacus",
+"the Astraea's abacus",
+"Astraea's abacuses",
+2,
+1,
+0
+],
+"energising abacus": [
+"an energising abacus",
+"the energising abacus",
+"energising abacuses",
+2,
+1,
+0
+],
+"metal king greatsword": [
+"a metal king greatsword",
+"the metal king greatsword",
+"metal king greatswords",
+2,
+0,
+0
+],
+"Builder's mallet": [
+"a Builder's mallet",
+"the Builder's mallet",
+"Builder's mallets",
+2,
+0,
+0
+],
+"jade adder": [
+"a jade adder",
+"the jade adder",
+"jade adders",
+2,
+0,
+0
+],
+"House of Payin'": [
+"a House of Payin'",
+"the House of Payin'",
+"Houses of Payin'",
+2,
+0,
+0
+],
+"über Astraea's abacus": [
+"an über Astraea's abacus",
+"the über Astraea's abacus",
+"über Astraea's abacuses",
+2,
+1,
+0
+],
+"diviner's deck": [
+"a diviner's deck",
+"the diviner's deck",
+"diviner's decks",
+2,
+0,
+0
+],
+"time-worn tarot cards": [
+"a deck of time-worn tarot cards",
+"the time-worn tarot cards",
+"decks of time-worn tarot cards",
+2,
+0,
+1
+],
+"Puck's pack": [
+"a Puck's pack",
+"the Puck's pack",
+"Puck's packs",
+2,
+0,
+0
+],
+"pack of truths": [
+"a pack of truths",
+"the pack of truths",
+"packs of truths",
+2,
+0,
+0
+],
+"Deck of Destiny": [
+"a Deck of Destiny",
+"the Deck of Destiny",
+"Decks of Destiny",
+2,
+0,
+0
+],
+"silver tarot cards": [
+"a deck of silver tarot cards",
+"the silver tarot cards",
+"decks of silver tarot cards",
+2,
+0,
+1
+],
+"Oberon's Tarot": [
+"an Oberon's Tarot",
+"the Oberon's Tarot",
+"Oberon's Tarots",
+2,
+1,
+0
+],
+"Lodestar Tarot": [
+"a Lodestar Tarot",
+"the Lodestar Tarot",
+"Lodestar Tarots",
+2,
+0,
+0
+],
+"Hand of Fate": [
+"a Hand of Fate",
+"the Hand of Fate",
+"Hands of Fate",
+2,
+0,
+0
+],
+"über silver tarot cards": [
+"a deck of über silver tarot cards",
+"the über silver tarot cards",
+"decks of über silver tarot cards",
+2,
+0,
+1
+],
+"über saint's spear": [
+"an über saint's spear",
+"the über saint's spear",
+"über saint's spears",
+2,
+1,
+0
+],
+"über sage's scourge": [
+"an über sage's scourge",
+"the über sage's scourge",
+"über sage's scourges",
+2,
+1,
+0
+],
+"ebony bow": [
+"an ebony bow",
+"the ebony bow",
+"ebony bows",
+2,
+1,
+0
+],
+"feather bow": [
+"a feather bow",
+"the feather bow",
+"feather bows",
+2,
+0,
+0
+],
+"lyre of legend": [
+"a lyre of legend",
+"the lyre of legend",
+"lyres of legend",
+2,
+0,
+0
+],
+"über feather bow": [
+"an über feather bow",
+"the über feather bow",
+"über feather bows",
+2,
+1,
+0
+],
+"rose-tinted spectaculars": [
+"a pair of rose-tinted spectaculars",
+"the rose-tinted spectaculars",
+"pairs of rose-tinted spectaculars",
+2,
+0,
+1
+],
+"über fancy fans": [
+"a pair of über fancy fans",
+"the über fancy fans",
+"pairs of über fancy fans",
+2,
+0,
+1
+],
+"queen axe": [
+"a queen axe",
+"the queen axe",
+"queen axes",
+2,
+0,
+0
+],
+"hero's shield": [
+"a hero's shield",
+"the hero's shield",
+"hero's shields",
+2,
+0,
+0
+],
+"wanderer's shield": [
+"a wanderer's shield",
+"the wanderer's shield",
+"wanderer's shields",
+2,
+0,
+0
+],
+"magic shield": [
+"a magic shield",
+"the magic shield",
+"magic shields",
+2,
+0,
+0
+],
+"power shield": [
+"a power shield",
+"the power shield",
+"power shields",
+2,
+0,
+0
+],
+"saintess shield": [
+"a saintess shield",
+"the saintess shield",
+"saintess shields",
+2,
+0,
+0
+],
+"Erdrick's shield": [
+"Erdrick's shield",
+"Erdrick's shield",
+"Erdrick's shields",
+2,
+0,
+0
+],
+"Zenithian Shield": [
+"a Zenithian Shield",
+"the Zenithian Shield",
+"Zenithian Shields",
+2,
+0,
+0
+],
+"ogre shield": [
+"an ogre shield",
+"the ogre shield",
+"ogre shields",
+2,
+1,
+0
+],
+"metal king shield": [
+"a metal king shield",
+"the metal king shield",
+"metal king shields",
+2,
+0,
+0
+],
+"slime shield": [
+"a slime shield",
+"the slime shield",
+"slime shields",
+2,
+0,
+0
+],
+"pocus pin": [
+"a pocus pin",
+"the pocus pin",
+"pocus pins",
+2,
+0,
+0
+],
+"twinkle twinkle little staff": [
+"a twinkle twinkle little staff",
+"the twinkle twinkle little staff",
+"twinkle twinkle little staves",
+2,
+0,
+0
+],
+"winged wand": [
+"a winged wand",
+"the winged wand",
+"winged wands",
+2,
+0,
+0
+],
+"fond wand": [
+"a fond wand",
+"the fond wand",
+"fond wands",
+2,
+0,
+0
+],
+"pixie stick": [
+"a pixie stick",
+"the pixie stick",
+"pixie sticks",
+2,
+0,
+0
+],
+"wyvern wand": [
+"a wyvern wand",
+"the wyvern wand",
+"wyvern wands",
+2,
+0,
+0
+],
+"seraphic sceptre": [
+"a seraphic sceptre",
+"the seraphic sceptre",
+"seraphic sceptres",
+2,
+0,
+0
+],
+"butterfly baton": [
+"a butterfly baton",
+"the butterfly baton",
+"butterfly batons",
+2,
+0,
+0
+],
+"olde-worlde wande": [
+"an olde-worlde wande",
+"the olde-worlde wande",
+"olde-worlde wandes",
+2,
+1,
+0
+],
+"über scirocco sceptre": [
+"an über scirocco sceptre",
+"the über scirocco sceptre",
+"über scirocco sceptres",
+2,
+1,
+0
+],
+"hero's staff": [
+"a hero's staff",
+"the hero's staff",
+"hero's staves",
+2,
+0,
+0
+],
+"driller pillar": [
+"a driller pillar",
+"the driller pillar",
+"driller pillars",
+2,
+0,
+0
+],
+"barbed bludgeon": [
+"a barbed bludgeon",
+"the barbed bludgeon",
+"barbed bludgeons",
+2,
+0,
+0
+],
+"mistick": [
+"a mistick",
+"the mistick",
+"misticks",
+2,
+0,
+0
+],
+"diabolicane": [
+"a diabolicane",
+"the diabolicane",
+"diabolicanes",
+2,
+0,
+0
+],
+"dragon rod": [
+"a dragon rod",
+"the dragon rod",
+"dragon rods",
+2,
+0,
+0
+],
+"sunburst staff": [
+"a sunburst staff",
+"the sunburst staff",
+"sunburst staves",
+2,
+0,
+0
+],
+"knockout rod": [
+"a knockout rod",
+"the knockout rod",
+"knockout rods",
+2,
+0,
+0
+],
+"pole of opposites": [
+"a pole of opposites",
+"the pole of opposites",
+"poles of opposites",
+2,
+0,
+0
+],
+"über king's cudgel": [
+"an über king's cudgel",
+"the über king's cudgel",
+"über king's cudgels",
+2,
+1,
+0
+],
+"oak staff": [
+"an oak staff",
+"the oak staff",
+"oak staves",
+2,
+1,
+0
+],
+"wizard's staff": [
+"a wizard's staff",
+"the wizard's staff",
+"wizard's staves",
+2,
+0,
+0
+],
+"faerie staff": [
+"a faerie staff",
+"the faerie staff",
+"faerie staves",
+2,
+0,
+0
+],
+"staff of sentencing": [
+"a staff of sentencing",
+"the staff of sentencing",
+"staves of sentencing",
+2,
+0,
+0
+],
+"spirit staff": [
+"a spirit staff",
+"the spirit staff",
+"spirit staves",
+2,
+0,
+0
+],
+"lightning staff": [
+"a lightning staff",
+"the lightning staff",
+"lightning staves",
+2,
+0,
+0
+],
+"rune staff": [
+"a rune staff",
+"the rune staff",
+"rune staves",
+2,
+0,
+0
+],
+"magma staff": [
+"a magma staff",
+"the magma staff",
+"magma staves",
+2,
+0,
+0
+],
+"wyrmwand": [
+"a wyrmwand",
+"the wyrmwand",
+"wyrmwands",
+2,
+0,
+0
+],
+"Staff of Night": [
+"a Staff of Night",
+"the Staff of Night",
+"Staves of Night",
+2,
+0,
+0
+],
+"pot lid": [
+"a pot lid",
+"the pot lid",
+"pot lids",
+2,
+0,
+0
+],
+"heroine's shield": [
+"a heroine's shield",
+"the heroine's shield",
+"heroine's shields",
+2,
+0,
+0
+],
+"hero's claws": [
+"a pair of hero's claws",
+"the hero's claws",
+"pairs of hero's claws",
+2,
+0,
+1
+],
+"hero's wand": [
+"a hero's wand",
+"the hero's wand",
+"hero's wands",
+2,
+0,
+0
+],
+"hero's spear": [
+"a hero's spear",
+"the hero's spear",
+"hero's spears",
+2,
+0,
+0
+],
+"knight's shield": [
+"a knight's shield",
+"the knight's shield",
+"knight's shields",
+2,
+0,
+0
+],
+"hero's axe": [
+"a hero's axe",
+"the hero's axe",
+"hero's axes",
+2,
+0,
+0
+],
+"hero's heavy wand": [
+"a hero's heavy wand",
+"the hero's heavy wand",
+"hero's heavy wands",
+2,
+0,
+0
+],
+"heroine's claws": [
+"a pair of heroine's claws",
+"the heroine's claws",
+"pairs of heroine's claws",
+2,
+0,
+1
+],
+"heroine's wand": [
+"a heroine's wand",
+"the heroine's wand",
+"heroine's wands",
+2,
+0,
+0
+],
+"heroine's spear": [
+"a heroine's spear",
+"the heroine's spear",
+"heroine's spears",
+2,
+0,
+0
+],
+"Dragonlord's sceptre": [
+"a Dragonlord's sceptre",
+"the Dragonlord's sceptre",
+"Dragonlord's sceptres",
+2,
+0,
+0
+],
+"heroine's axe": [
+"a heroine's axe",
+"the heroine's axe",
+"heroine's axes",
+2,
+0,
+0
+],
+"heroine's heavy wand": [
+"a heroine's heavy wand",
+"the heroine's heavy wand",
+"heroine's heavy wands",
+2,
+0,
+0
+],
+"heroine's twin swords": [
+"a pair of heroine's twin swords",
+"the heroine's twin swords",
+"pairs of heroine's twin swords",
+2,
+0,
+1
+],
+"hero's sword": [
+"a hero's sword",
+"the hero's sword",
+"hero's swords",
+2,
+0,
+0
+],
+"heroine's staff": [
+"a heroine's staff",
+"the heroine's staff",
+"heroine's staves",
+2,
+0,
+0
+],
+"Estark's sabres": [
+"a pair of Estark's sabres",
+"the Estark's sabres",
+"pairs of Estark's sabres",
+2,
+0,
+1
+],
+"slime sword": [
+"a slime sword",
+"the slime sword",
+"slime swords",
+2,
+0,
+0
+],
+"gooreat sword": [
+"a gooreat sword",
+"the gooreat sword",
+"gooreat swords",
+2,
+0,
+0
+],
+"slime-on-a-stick": [
+"a slime-on-a-stick",
+"the slime-on-a-stick",
+"slimes-on-sticks",
+2,
+0,
+0
+],
+"jelly caster": [
+"a jelly caster",
+"the jelly caster",
+"jelly casters",
+2,
+0,
+0
+],
+"gungenir": [
+"a gungenir",
+"the gungenir",
+"gungenirs",
+2,
+0,
+0
+],
+"goolden axe": [
+"a goolden axe",
+"the goolden axe",
+"goolden axes",
+2,
+0,
+0
+],
+"squishing rod": [
+"a squishing rod",
+"the squishing rod",
+"squishing rods",
+2,
+0,
+0
+],
+"gooey gloves": [
+"a pair of gooey gloves",
+"the gooey gloves",
+"gooey gloves",
+2,
+0,
+1
+],
+"splat o' nine tails": [
+"a splat o' nine tails",
+"the splat o' nine tails",
+"splats o' nine tails",
+2,
+0,
+0
+],
+"fandangoos": [
+"a pair of fandangoos",
+"the fandangoos",
+"fandangoos",
+2,
+0,
+0
+],
+"goomerang": [
+"a goomerang",
+"the goomerang",
+"goomerangs",
+2,
+0,
+0
+],
+"goopid's bow": [
+"a goopid's bow",
+"the goopid's bow",
+"goopid's bows",
+2,
+0,
+0
+],
+"goosome twosome": [
+"a goosome twosome",
+"the goosome twosome",
+"goosome twosomes",
+2,
+0,
+0
+],
+"blobacus": [
+"a blobacus",
+"the blobacus",
+"blobacuses",
+2,
+0,
+0
+],
+"gloop deck": [
+"a gloop deck",
+"the gloop deck",
+"gloop decks",
+2,
+0,
+0
+],
+"gel-o-tines": [
+"a pair of gel-o-tines",
+"the gel-o-tines",
+"pairs of gel-o-tines",
+2,
+0,
+1
+],
+"captain's sword": [
+"a captain's sword",
+"the captain's sword",
+"captain's swords",
+2,
+0,
+0
+],
+"captain's rapier": [
+"a captain's rapier",
+"the captain's rapier",
+"captain's rapiers",
+2,
+0,
+0
+],
+"Luceus's shield": [
+"a Luceus's shield",
+"the Luceus's shield",
+"Luceus's shields",
+2,
+0,
+0
+],
+"king's cudgel": [
+"a king's cudgel",
+"the king's cudgel",
+"king's cudgels",
+2,
+0,
+0
+],
+"razer-wing boomerang": [
+"a razer-wing boomerang",
+"the razer-wing boomerang",
+"razer-wing boomerangs",
+2,
+0,
+0
+],
+"emerald bow": [
+"an emerald bow",
+"the emerald bow",
+"emerald bows",
+2,
+1,
+0
+],
+"scirocco sceptre": [
+"a scirocco sceptre",
+"the scirocco sceptre",
+"scirocco sceptres",
+2,
+0,
+0
+],
+"almighty axe": [
+"an almighty axe",
+"the almighty axe",
+"almighty axes",
+2,
+1,
+0
+],
+"conqueror's sword": [
+"a conqueror's sword",
+"the conqueror's sword",
+"conqueror's swords",
+2,
+0,
+0
+],
+"giga captain's sword": [
+"a giga captain's sword",
+"the giga captain's sword",
+"giga captain's swords",
+2,
+0,
+0
+],
+"giga captain's rapier": [
+"a giga captain's rapier",
+"the giga captain's rapier",
+"giga captain's rapiers",
+2,
+0,
+0
+],
+"giga king's cudgel": [
+"a giga king's cudgel",
+"the giga king's cudgel",
+"giga king's cudgels",
+2,
+0,
+0
+],
+"giga razer-wing boomerang": [
+"a giga razer-wing boomerang",
+"the giga razer-wing boomerang",
+"giga razer-wing boomerangs",
+2,
+0,
+0
+],
+"giga emerald bow": [
+"a giga emerald bow",
+"the giga emerald bow",
+"giga emerald bows",
+2,
+0,
+0
+],
+"giga scirocco sceptre": [
+"a giga scirocco sceptre",
+"the giga scirocco sceptre",
+"giga scirocco sceptres",
+2,
+0,
+0
+],
+"giga almighty axe": [
+"a giga almighty axe",
+"the giga almighty axe",
+"giga almighty axes",
+2,
+0,
+0
+],
+"giga conqueror's sword": [
+"a giga conqueror's sword",
+"the giga conqueror's sword",
+"giga conqueror's swords",
+2,
+0,
+0
+],
+"Aurora's shield": [
+"a Aurora's shield",
+"the Aurora's shield",
+"Aurora's shields",
+2,
+0,
+0
+],
+"goodybag abacus": [
+"a goodybag abacus",
+"the goodybag abacus",
+"goodybag abacuses",
+2,
+0,
+0
+],
+"gem slime sword": [
+"a gem slime sword",
+"the gem slime sword",
+"gem slime swords",
+2,
+0,
+0
+],
+"night club": [
+"a night club",
+"the night club",
+"night clubs",
+2,
+0,
+0
+],
+"slime knight's shield": [
+"a slime knight's shield",
+"the slime knight's shield",
+"slime knight's shields",
+2,
+0,
+0
+],
+"imp's fork": [
+"an imp's fork",
+"the imp's fork",
+"imp's forks",
+2,
+0,
+0
+],
+"robo-bow": [
+"a robo-bow",
+"the robo-bow",
+"robo-bows",
+2,
+0,
+0
+],
+"plat o' one tails": [
+"a plat o' one tails",
+"the plat o' one tails",
+"plats o' one tails",
+2,
+0,
+0
+],
+"slime stack stick": [
+"a slime stack stick",
+"the slime stack stick",
+"slime stack sticks",
+2,
+0,
+0
+],
+"great sabreclaws": [
+"a pair of great sabreclaws",
+"the great sabreclaws",
+"pairs of great sabreclaws",
+2,
+0,
+1
+],
+"drackerang": [
+"a drackerang",
+"the drackerang",
+"drackerangs",
+2,
+0,
+0
+],
+"golem gauntlets": [
+"a pair of golem gauntlets",
+"the golem gauntlets",
+"pairs of golem gauntlets",
+2,
+0,
+0
+],
+"shadowblade": [
+"a shadowblade",
+"the shadowblade",
+"shadowblades",
+2,
+0,
+0
+],
+"robo-razor": [
+"a robo-razor",
+"the robo-razor",
+"robo-razors",
+2,
+0,
+0
+],
+"royal flush": [
+"a royal flush",
+"the royal flush",
+"royal flushes",
+2,
+0,
+0
+],
+"archdemon arcs": [
+"a pair of archdemon arcs",
+"the archdemon arcs",
+"archdemon arcs",
+2,
+0,
+1
+],
+"twin swords": [
+"a pair of twin swords",
+"the twin swords",
+"twin swords",
+2,
+0,
+1
+],
+"sword": [
+"a sword",
+"the sword",
+"swords",
+2,
+0,
+0
+],
+"greatsword": [
+"a greatsword",
+"the greatsword",
+"greatswords",
+2,
+0,
+0
+],
+"axe": [
+"an axe",
+"the axe",
+"axes",
+2,
+1,
+0
+],
+"gauntlets": [
+"a pair of gauntlets",
+"the gauntlets",
+"gauntlets",
+2,
+0,
+1
+],
+"spear": [
+"a spear",
+"the spear",
+"spears",
+2,
+0,
+0
+],
+"abacus": [
+"an abacus",
+"the abacus",
+"abacuses",
+2,
+1,
+0
+],
+"cards": [
+"a deck of cards",
+"the cards",
+"cards",
+2,
+0,
+1
+],
+"fans": [
+"a pair of fans",
+"the fans",
+"fans",
+2,
+0,
+1
+],
+"boomerang": [
+"a boomerang",
+"the boomerang",
+"boomerangs",
+2,
+0,
+0
+],
+"claws": [
+"a set of claws",
+"the claws",
+"claws",
+2,
+0,
+1
+],
+"bow": [
+"a bow",
+"the bow",
+"bows",
+2,
+0,
+0
+],
+"whip": [
+"a whip",
+"the whip",
+"whips",
+2,
+0,
+0
+],
+"wand": [
+"a wand",
+"the wand",
+"wands",
+2,
+0,
+0
+],
+"heavy wand": [
+"a heavy wand",
+"the heavy wand",
+"heavy wands",
+2,
+0,
+0
+],
+"staff": [
+"a staff",
+"the staff",
+"staves",
+2,
+0,
+0
+],
+"shield": [
+"a shield",
+"the shield",
+"shields",
+2,
+0,
+0
+],
+"plain orb": [
+"a plain orb",
+"the plain orb",
+"plain orbs",
+2,
+0,
+0
+],
+"wayfarer's orb": [
+"a wayfarer's orb",
+"the wayfarer's orb",
+"wayfarer's orbs",
+2,
+0,
+0
+],
+"leather orb": [
+"a leather orb",
+"the leather orb",
+"leather orbs",
+2,
+0,
+0
+],
+"scale orb": [
+"a scale orb",
+"the scale orb",
+"scale orbs",
+2,
+0,
+0
+],
+"Unused": [
+"Unused",
+"Unused",
+"Unused",
+2,
+0,
+0
+],
+"iron orb": [
+"an iron orb",
+"the iron orb",
+"iron orbs",
+2,
+1,
+0
+],
+"steel orb": [
+"a steel orb",
+"the steel orb",
+"steel orbs",
+2,
+0,
+0
+],
+"orb of evasion": [
+"an orb of evasion",
+"the orb of evasion",
+"orbs of evasion",
+2,
+1,
+0
+],
+"orb of serenity": [
+"an orb of serenity",
+"the orb of serenity",
+"orbs of serenity",
+2,
+1,
+0
+],
+"magic orb": [
+"a magic orb",
+"the magic orb",
+"magic orbs",
+2,
+0,
+0
+],
+"orbolero": [
+"an orbolero",
+"the orbolero",
+"orboleros",
+2,
+1,
+0
+],
+"illusionist's orb": [
+"an illusionist's orb",
+"the illusionist's orb",
+"illusionist's orbs",
+2,
+1,
+0
+],
+"witch's orb": [
+"a witch's orb",
+"the witch's orb",
+"witch's orbs",
+2,
+0,
+0
+],
+"heavy orb": [
+"a heavy orb",
+"the heavy orb",
+"heavy orbs",
+2,
+0,
+0
+],
+"flowing orb": [
+"a flowing orb",
+"the flowing orb",
+"flowing orbs",
+2,
+0,
+0
+],
+"exorcist's orb": [
+"an exorcist's orb",
+"the exorcist's orb",
+"exorcist's orbs",
+2,
+1,
+0
+],
+"dragon orb": [
+"a dragon orb",
+"the dragon orb",
+"dragon orbs",
+2,
+0,
+0
+],
+"enchanted orb": [
+"an enchanted orb",
+"the enchanted orb",
+"enchanted orbs",
+2,
+1,
+0
+],
+"dark orb": [
+"a dark orb",
+"the dark orb",
+"dark orbs",
+2,
+0,
+0
+],
+"tectonic orb": [
+"a tectonic orb",
+"the tectonic orb",
+"tectonic orbs",
+2,
+0,
+0
+],
+"wizard's orb": [
+"a wizard's orb",
+"the wizard's orb",
+"wizard's orbs",
+2,
+0,
+0
+],
+"gigant orb": [
+"a gigant orb",
+"the gigant orb",
+"gigant orbs",
+2,
+0,
+0
+],
+"orbus regale": [
+"an orbus regale",
+"the orbus regale",
+"orbi regalia",
+2,
+1,
+0
+],
+"orb of enlightenment": [
+"an orb of enlightenment",
+"the orb of enlightenment",
+"orbs of enlightenment",
+2,
+1,
+0
+],
+"princess's orb": [
+"a princess's orb",
+"the princess's orb",
+"princess's orbs",
+2,
+0,
+0
+],
+"sacred orb": [
+"a sacred orb",
+"the sacred orb",
+"sacred orbs",
+2,
+0,
+0
+],
+"metal king orb": [
+"a metal king orb",
+"the metal king orb",
+"metal king orbs",
+2,
+0,
+0
+],
+"angel's orb": [
+"an angel's orb",
+"the angel's orb",
+"angel's orbs",
+2,
+1,
+0
+],
+"elevating orb": [
+"an elevating orb",
+"the elevating orb",
+"elevating orbs",
+2,
+1,
+0
+],
+"Erdrick's orb": [
+"an Erdrick's orb",
+"the Erdrick's orb",
+"Erdrick's orbs",
+2,
+1,
+0
+],
+"Zenithian orb": [
+"a Zenithian orb",
+"the Zenithian orb",
+"Zenithian orbs",
+2,
+0,
+0
+],
+"Dragovian orb": [
+"a Dragovian orb",
+"the Dragovian orb",
+"Dragovian orbs",
+2,
+0,
+0
+],
+"Gaia orb": [
+"a Gaia orb",
+"the Gaia orb",
+"Gaia orbs",
+2,
+0,
+0
+],
+"orb of implacability": [
+"an orb of implacability",
+"the orb of implacability",
+"orbs of implacability",
+2,
+1,
+0
+],
+"ominous orb": [
+"an ominous orb",
+"the ominous orb",
+"ominous orbs",
+2,
+1,
+0
+],
+"ill-omened orb": [
+"an ill-omened orb",
+"the ill-omened orb",
+"ill-omened orbs",
+2,
+1,
+0
+],
+"slime earrings": [
+"a pair of slime earrings",
+"the slime earrings",
+"pairs of slime earrings",
+2,
+0,
+1
+],
+"restless heart": [
+"a restless heart",
+"the restless heart",
+"restless hearts",
+2,
+0,
+-1
+],
+"monocle": [
+"a monocle",
+"the monocle",
+"monocles",
+2,
+0,
+0
+],
+"gold ring": [
+"a gold ring",
+"the gold ring",
+"gold rings",
+2,
+0,
+0
+],
+"bunny tail": [
+"a bunny tail",
+"the bunny tail",
+"bunny tails",
+2,
+0,
+0
+],
+"mechanical monocle": [
+"a mechanical monocle",
+"the mechanical monocle",
+"mechanical monocles",
+2,
+0,
+0
+],
+"gold bracer": [
+"a gold bracer",
+"the gold bracer",
+"gold bracers",
+2,
+0,
+0
+],
+"champion's choker": [
+"a champion's choker",
+"the champion's choker",
+"champion's chokers",
+2,
+0,
+0
+],
+"earthwyrm's eye": [
+"an earthwyrm's eye",
+"the earthwyrm's eye",
+"earthwyrm's eyes",
+2,
+1,
+0
+],
+"scholar's specs": [
+"a pair of scholar's specs",
+"the scholar's specs",
+"pairs of scholar's specs",
+2,
+0,
+1
+],
+"Kamikazee bracer": [
+"a Kamikazee bracer",
+"the Kamikazee bracer",
+"Kamikazee bracers",
+2,
+0,
+-1
+],
+"ring of riddance": [
+"a ring of riddance",
+"the ring of riddance",
+"rings of riddance",
+2,
+0,
+0
+],
+"tough guy tattoo": [
+"a tough guy tattoo",
+"the tough guy tattoo",
+"tough guy tattoos",
+2,
+0,
+0
+],
+"strength ring": [
+"a strength ring",
+"the strength ring",
+"strength rings",
+2,
+0,
+0
+],
+"meteorite bracer": [
+"a meteorite bracer",
+"the meteorite bracer",
+"meteorite bracers",
+2,
+0,
+0
+],
+"agility ring": [
+"an agility ring",
+"the agility ring",
+"agility rings",
+2,
+1,
+0
+],
+"raging ruby": [
+"a raging ruby",
+"the raging ruby",
+"raging rubies",
+2,
+0,
+0
+],
+"ruby of protection": [
+"a ruby of protection",
+"the ruby of protection",
+"rubies of protection",
+2,
+0,
+0
+],
+"prayer ring": [
+"a prayer ring",
+"the prayer ring",
+"prayer rings",
+2,
+0,
+0
+],
+"gold rosary": [
+"a gold rosary",
+"the gold rosary",
+"gold rosaries",
+2,
+0,
+0
+],
+"beckoning bell": [
+"a beckoning bell",
+"the beckoning bell",
+"beckoning bells",
+2,
+0,
+0
+],
+"titan belt": [
+"a titan belt",
+"the titan belt",
+"titan belts",
+2,
+0,
+0
+],
+"life ring": [
+"a life ring",
+"the life ring",
+"life rings",
+2,
+0,
+0
+],
+"über ace of spoils": [
+"an über ace of spoils",
+"the über ace of spoils",
+"über aces of spoils",
+2,
+1,
+0
+],
+"elevating shoes": [
+"a pair of elevating shoes",
+"the elevating shoes",
+"pairs of elevating shoes",
+2,
+0,
+1
+],
+"gospel ring": [
+"a gospel ring",
+"the gospel ring",
+"gospel rings",
+2,
+0,
+-1
+],
+"sorcerer's ring": [
+"a sorcerer's ring",
+"the sorcerer's ring",
+"sorcerer's rings",
+2,
+0,
+0
+],
+"lucky dragon's wing": [
+"a lucky dragon's wing",
+"the lucky dragon's wing",
+"lucky dragon's wings",
+2,
+0,
+0
+],
+"ace of spoils": [
+"an ace of spoils",
+"the ace of spoils",
+"aces of spoils",
+2,
+1,
+0
+],
+"catholicon ring": [
+"a catholicon ring",
+"the catholicon ring",
+"catholicon rings",
+2,
+0,
+0
+],
+"wrecklace": [
+"a wrecklace",
+"the wrecklace",
+"wrecklaces",
+2,
+0,
+0
+],
+"loin-girder": [
+"a loin-girder",
+"the loin-girder",
+"loin-girders",
+2,
+0,
+0
+],
+"care ring": [
+"a care ring",
+"the care ring",
+"care rings",
+2,
+0,
+0
+],
+"dogged collar": [
+"a dogged collar",
+"the dogged collar",
+"dogged collars",
+2,
+0,
+0
+],
+"Venus' tear": [
+"a Venus' tear",
+"the Venus' tear",
+"Venus' tears",
+2,
+0,
+0
+],
+"adamant pendant": [
+"an adamant pendant",
+"the adamant pendant",
+"adamant pendants",
+2,
+1,
+0
+],
+"rousing ring": [
+"a rousing ring",
+"the rousing ring",
+"rousing rings",
+2,
+0,
+0
+],
+"papillon pendant": [
+"a papillon pendant",
+"the papillon pendant",
+"papillon pendants",
+2,
+0,
+0
+],
+"allure ring": [
+"an allure ring",
+"the allure ring",
+"allure rings",
+2,
+1,
+0
+],
+"monarchic mark": [
+"a monarchic mark",
+"the monarchic mark",
+"monarchic marks",
+2,
+0,
+0
+],
+"endure ring": [
+"an endure ring",
+"the endure ring",
+"endure rings",
+2,
+1,
+0
+],
+"ring of truth": [
+"a ring of truth",
+"the ring of truth",
+"rings of truth",
+2,
+0,
+0
+],
+"ring of immunity": [
+"a ring of immunity",
+"the ring of immunity",
+"rings of immunity",
+2,
+0,
+0
+],
+"sock-it locket": [
+"a sock-it locket",
+"the sock-it locket",
+"sock-it lockets",
+2,
+0,
+0
+],
+"block-it locket": [
+"a block-it locket",
+"the block-it locket",
+"block-it lockets",
+2,
+0,
+0
+],
+"nacreous necromonocle": [
+"a nacreous necromonocle",
+"the nacreous necromonocle",
+"nacreous necromonocles",
+2,
+0,
+0
+],
+"horse manure": [
+"a dollop of horse manure",
+"the horse manure",
+"dollops of horse manure",
+2,
+0,
+0
+],
+"salt of the earth": [
+"a pinch of salt of the earth",
+"the salt of the earth",
+"pinches of salt of the earth",
+2,
+0,
+0
+],
+"iron nails": [
+"a bag of iron nails",
+"the iron nails",
+"bags of iron nails",
+2,
+0,
+1
+],
+"butterfly wing": [
+"a butterfly wing",
+"the butterfly wing",
+"butterfly wings",
+2,
+0,
+0
+],
+"cruel claw": [
+"a cruel claw",
+"the cruel claw",
+"cruel claws",
+2,
+0,
+0
+],
+"nectar": [
+"a phial of nectar",
+"the nectar",
+"phials of nectar",
+2,
+0,
+0
+],
+"manky mud": [
+"a splat of manky mud",
+"the manky mud",
+"splats of manky mud",
+2,
+0,
+0
+],
+"kitty litter": [
+"a bag of kitty litter",
+"the kitty litter",
+"bags of kitty litter",
+2,
+0,
+0
+],
+"narspicious": [
+"a narspicious",
+"the narspicious",
+"narspiciouses",
+2,
+0,
+0
+],
+"lava lump": [
+"a lava lump",
+"the lava lump",
+"lava lumps",
+2,
+0,
+0
+],
+"thinkincense": [
+"a clump of thinkincense",
+"the thinkincense",
+"clumps of thinkincense",
+2,
+0,
+0
+],
+"flintstone": [
+"a piece of flintstone",
+"the flintstone",
+"pieces of flintstone",
+2,
+0,
+0
+],
+"glass frit": [
+"a pinch of glass frit",
+"the glass frit",
+"pinches of glass frits",
+2,
+0,
+0
+],
+"fresh milk": [
+"a bottle of fresh milk",
+"the fresh milk",
+"bottles of fresh milk",
+2,
+0,
+0
+],
+"sturdy stick": [
+"a sturdy stick",
+"the sturdy stick",
+"sturdy sticks",
+2,
+0,
+0
+],
+"wing of bat": [
+"a wing of bat",
+"the wing of bat",
+"wings of bat",
+2,
+0,
+0
+],
+"grubby bandage": [
+"a grubby bandage",
+"the grubby bandage",
+"grubby bandages",
+2,
+0,
+0
+],
+"iron ore": [
+"a lump of iron ore",
+"the iron ore",
+"lumps of iron ore",
+2,
+0,
+0
+],
+"slipweed": [
+"a bunch of slipweed",
+"the slipweed",
+"bunches of slipweed",
+2,
+0,
+0
+],
+"mirrorstone": [
+"a lump of mirrorstone",
+"the mirrorstone",
+"lumps of mirrorstone",
+2,
+0,
+0
+],
+"sizeable seashell": [
+"a sizeable seashell",
+"the sizeable seashell",
+"sizeable seashells",
+2,
+0,
+0
+],
+"emerald moss": [
+"a clump of emerald moss",
+"the emerald moss",
+"clumps of emerald moss",
+2,
+0,
+0
+],
+"magic beast bone": [
+"a magic beast bone",
+"the magic beast bone",
+"magic beast bones",
+2,
+0,
+0
+],
+"fisticup": [
+"a fisticup",
+"the fisticup",
+"fisticups",
+2,
+0,
+0
+],
+"slimedrop": [
+"a slimedrop",
+"the slimedrop",
+"slimedrops",
+2,
+0,
+0
+],
+"fresh water": [
+"a jug of fresh water",
+"the fresh water",
+"jugs of fresh water",
+2,
+0,
+0
+],
+"snakeskin": [
+"a piece of snakeskin",
+"the snakeskin",
+"pieces of snakeskin",
+2,
+0,
+0
+],
+"royal soil": [
+"an urn of royal soil",
+"the royal soil",
+"urns of royal soil",
+2,
+1,
+0
+],
+"belle cap": [
+"a belle cap",
+"the belle cap",
+"belle caps",
+2,
+0,
+0
+],
+"flurry feather": [
+"a flurry feather",
+"the flurry feather",
+"flurry feathers",
+2,
+0,
+0
+],
+"ice crystal": [
+"an ice crystal",
+"the ice crystal",
+"ice crystals",
+2,
+0,
+0
+],
+"toad oil": [
+"a phial of toad oil",
+"the toad oil",
+"phials of toad oil",
+2,
+0,
+0
+],
+"magic beast hide": [
+"a piece of magic beast hide",
+"the magic beast hide",
+"pieces of magic beast hide",
+2,
+0,
+0
+],
+"magic beast horn": [
+"a magic beast horn",
+"the magic beast horn",
+"magic beast horns",
+2,
+0,
+0
+],
+"evencloth": [
+"a piece of evencloth",
+"the evencloth",
+"pieces of evencloth",
+2,
+0,
+0
+],
+"lambswool": [
+"a piece of lambswool",
+"the lambswool",
+"pieces of lambswool",
+2,
+0,
+0
+],
+"dragon hide": [
+"a piece of dragon hide",
+"the dragon hide",
+"pieces of dragon hide",
+2,
+0,
+0
+],
+"thunderball": [
+"a thunderball",
+"the thunderball",
+"thunderballs",
+2,
+0,
+0
+],
+"giant tortoise shell": [
+"a giant tortoise shell",
+"the giant tortoise shell",
+"giant tortoise shells",
+2,
+0,
+0
+],
+"warmaline": [
+"a lump of warmaline",
+"the warmaline",
+"lumps of warmaline",
+2,
+0,
+0
+],
+"birdsong nectar": [
+"a phial of birdsong nectar",
+"the birdsong nectar",
+"phials of birdsong nectar",
+2,
+0,
+0
+],
+"faerie flame": [
+"a faerie flame",
+"the faerie flame",
+"faerie flames",
+2,
+0,
+0
+],
+"technicolour dreamcloth": [
+"a piece of technicolour dreamcloth",
+"the technicolour dreamcloth",
+"pieces of technicolour dreamcloth",
+2,
+0,
+0
+],
+"saint's ashes": [
+"an urn of saint's ashes",
+"the saint's ashes",
+"urns of saint's ashes",
+2,
+1,
+1
+],
+"royal ruby": [
+"a royal ruby",
+"the royal ruby",
+"royal rubies",
+2,
+0,
+0
+],
+"faerie fluff": [
+"a clump of faerie fluff",
+"the faerie fluff",
+"clumps of faerie fluff",
+2,
+0,
+0
+],
+"finessence": [
+"a phial of finessence",
+"the finessence",
+"phials of finessence",
+2,
+0,
+0
+],
+"dragon horn": [
+"a dragon horn",
+"the dragon horn",
+"dragon horns",
+2,
+0,
+0
+],
+"not-colossal fossil": [
+"a not-colossal fossil",
+"the not-colossal fossil",
+"not-colossal fossils",
+2,
+0,
+0
+],
+"ethereal stone": [
+"an ethereal stone",
+"the ethereal stone",
+"ethereal stones",
+2,
+1,
+0
+],
+"platinum ore": [
+"a lump of platinum ore",
+"the platinum ore",
+"lumps of platinum ore",
+2,
+0,
+0
+],
+"pitch pearl": [
+"a pitch pearl",
+"the pitch pearl",
+"pitch pearls",
+2,
+0,
+0
+],
+"gold bar": [
+"a gold bar",
+"the gold bar",
+"gold bars",
+2,
+0,
+0
+],
+"celestial skein": [
+"a celestial skein",
+"the celestial skein",
+"celestial skeins",
+2,
+0,
+0
+],
+"pale pearl": [
+"a pale pearl",
+"the pale pearl",
+"pale pearls",
+2,
+0,
+0
+],
+"lucida shard": [
+"a lucida shard",
+"the lucida shard",
+"lucida shards",
+2,
+0,
+0
+],
+"molten globules": [
+"a spatter of molten globules",
+"the molten globules",
+"spatters of molten globules",
+2,
+0,
+1
+],
+"sainted soma": [
+"a phial of sainted soma",
+"the sainted soma",
+"phials of sainted soma",
+2,
+0,
+0
+],
+"densinium": [
+"a lump of densinium",
+"the densinium",
+"lumps of densinium",
+2,
+0,
+0
+],
+"sparkly sap": [
+"a phial of sparkly sap",
+"the sparkly sap",
+"phials of sparkly sap",
+2,
+0,
+0
+],
+"enchanted stone": [
+"an enchanted stone",
+"the enchanted stone",
+"enchanted stones",
+2,
+1,
+0
+],
+"spellbound bough": [
+"a spellbound bough",
+"the spellbound bough",
+"spellbound boughs",
+2,
+0,
+0
+],
+"chronocrystal": [
+"a chronocrystal",
+"the chronocrystal",
+"chronocrystals",
+2,
+0,
+0
+],
+"kaleidoskin": [
+"a piece of kaleidoskin",
+"the kaleidoskin",
+"pieces of kaleidoskin",
+2,
+0,
+0
+],
+"gold nuglet": [
+"a gold nuglet",
+"the gold nuglet",
+"gold nuglets",
+2,
+0,
+0
+],
+"silver nugget": [
+"a silver nugget",
+"the silver nugget",
+"silver nuggets",
+2,
+0,
+0
+],
+"gold nugget": [
+"a gold nugget",
+"the gold nugget",
+"gold nuggets",
+2,
+0,
+0
+],
+"silver bar": [
+"a silver bar",
+"the silver bar",
+"silver bars",
+2,
+0,
+0
+],
+"hardy hide": [
+"a hardy hide",
+"the hardy hide",
+"hardy hides",
+2,
+0,
+0
+],
+"twisted talons": [
+"a pair of twisted talons",
+"the twisted talons",
+"pairs of twisted talons",
+2,
+0,
+1
+],
+"itty-bitty bone": [
+"an itty-bitty bone",
+"the itty-bitty bone",
+"itty-bitty bones",
+2,
+1,
+0
+],
+"small scale": [
+"a small scale",
+"the small scale",
+"small scales",
+2,
+0,
+0
+],
+"permasnow": [
+"a handful of permasnow",
+"the permasnow",
+"handfuls of permasnow",
+2,
+0,
+0
+],
+"colossal cactus": [
+"a colossal cactus",
+"the colossal cactus",
+"colossal cacti",
+2,
+0,
+0
+],
+"waveweed": [
+"a sprig of waveweed",
+"the waveweed",
+"sprigs of waveweed",
+2,
+0,
+0
+],
+"bendy branch": [
+"a bendy branch",
+"the bendy branch",
+"bendy branches",
+2,
+0,
+0
+],
+"deadwood": [
+"a scrap of deadwood",
+"the deadwood",
+"scraps of deadwood",
+2,
+0,
+0
+],
+"malicite": [
+"a piece of malicite",
+"the malicite",
+"pieces of malicite",
+2,
+0,
+0
+],
+"flaxen thread": [
+"a spool of flaxen thread",
+"the flaxen thread",
+"spools of flaxen thread",
+2,
+0,
+0
+],
+"cottontop": [
+"a sprig of cottontop",
+"the cottontop",
+"sprigs of cottontop",
+2,
+0,
+0
+],
+"silkblossom": [
+"a sprig of silkblossom",
+"the silkblossom",
+"sprigs of silkblossom",
+2,
+0,
+0
+],
+"glimmergrass": [
+"a sprig of glimmergrass",
+"the glimmergrass",
+"sprigs of glimmergrass",
+2,
+0,
+0
+],
+"colourful cocoon": [
+"a colourful cocoon",
+"the colourful cocoon",
+"colourful cocoons",
+2,
+0,
+0
+],
+"silver ore": [
+"a chunk of silver ore",
+"the silver ore",
+"chunks of silver ore",
+2,
+0,
+0
+],
+"darkonium": [
+"a chunk of darkonium",
+"the darkonium",
+"chunks of darkonium",
+2,
+0,
+0
+],
+"orichalcum": [
+"a chunk of orichalcum",
+"the orichalcum",
+"chunks of orichalcum",
+2,
+0,
+0
+],
+"fine fur": [
+"a clump of fine fur",
+"the fine fur",
+"clumps of fine fur",
+2,
+0,
+0
+],
+"odd clod": [
+"an odd clod",
+"the odd clod",
+"odd clods",
+2,
+1,
+0
+],
+"red eye": [
+"a red eye",
+"the red eye",
+"red eyes",
+2,
+0,
+0
+],
+"blue eye": [
+"a blue eye",
+"the blue eye",
+"blue eyes",
+2,
+0,
+0
+],
+"savvy sapphire": [
+"a savvy sapphire",
+"the savvy sapphire",
+"savvy sapphires",
+2,
+0,
+0
+],
+"large scale": [
+"a large scale",
+"the large scale",
+"large scales",
+2,
+0,
+0
+],
+"big bone": [
+"a big bone",
+"the big bone",
+"big bones",
+2,
+0,
+0
+],
+"colossal fossil": [
+"a colossal fossil",
+"the colossal fossil",
+"colossal fossils",
+2,
+0,
+0
+],
+"mythic beast bone": [
+"a mythic beast bone",
+"the mythic beast bone",
+"mythic beast bones",
+2,
+0,
+0
+],
+"powdered slime earrings": [
+"a pouch of powdered slime earrings",
+"the powdered slime earrings",
+"pouches of powdered slime earrings",
+2,
+0,
+0
+],
+"powdered restless heart": [
+"a pouch of powdered restless heart",
+"the powdered restless heart",
+"pouches of powdered restless heart",
+2,
+0,
+0
+],
+"powdered monocle": [
+"a pouch of powdered monocle",
+"the powdered monocle",
+"pouches of powdered monocle",
+2,
+0,
+0
+],
+"powdered gold ring": [
+"a pouch of powdered gold ring",
+"the powdered gold ring",
+"pouches of powdered gold ring",
+2,
+0,
+0
+],
+"powdered bunny tail": [
+"a pouch of powdered bunny tail",
+"the powdered bunny tail",
+"pouches of powdered bunny tail",
+2,
+0,
+0
+],
+"powdered mechanical monocle": [
+"a pouch of powdered mechanical monocle",
+"the powdered mechanical monocle",
+"pouches of powdered mechanical monocle",
+2,
+0,
+0
+],
+"powdered gold bracer": [
+"a pouch of powdered gold bracer",
+"the powdered gold bracer",
+"pouches of powdered gold bracer",
+2,
+0,
+0
+],
+"powdered champion's choker": [
+"a pouch of powdered champion's choker",
+"the powdered champion's choker",
+"pouches of powdered champion's choker",
+2,
+0,
+0
+],
+"powdered earthwyrm's eye": [
+"a pouch of powdered earthwyrm's eye",
+"the powdered earthwyrm's eye",
+"pouches of powdered earthwyrm's eye",
+2,
+0,
+0
+],
+"powdered scholar's specs": [
+"a pouch of powdered scholar's specs",
+"the powdered scholar's specs",
+"pouches of powdered scholar's specs",
+2,
+0,
+0
+],
+"powdered Kamikazee bracer": [
+"a pouch of powdered Kamikazee bracer",
+"the powdered Kamikazee bracer",
+"pouches of powdered Kamikazee bracer",
+2,
+0,
+0
+],
+"powdered ring of riddance": [
+"a pouch of powdered ring of riddance",
+"the powdered ring of riddance",
+"pouches of powdered ring of riddance",
+2,
+0,
+0
+],
+"powdered tough guy tattoo": [
+"a pouch of powdered tough guy tattoo",
+"the powdered tough guy tattoo",
+"pouches of powdered tough guy tattoo",
+2,
+0,
+0
+],
+"powdered strength ring": [
+"a pouch of powdered strength ring",
+"the powdered strength ring",
+"pouches of powdered strength ring",
+2,
+0,
+0
+],
+"powdered meteorite bracer": [
+"a pouch of powdered meteorite bracer",
+"the powdered meteorite bracer",
+"pouches of powdered meteorite bracer",
+2,
+0,
+0
+],
+"powdered agility ring": [
+"a pouch of powdered agility ring",
+"the powdered agility ring",
+"pouches of powdered agility ring",
+2,
+0,
+0
+],
+"powdered raging ruby": [
+"a pouch of powdered raging ruby",
+"the powdered raging ruby",
+"pouches of powdered raging ruby",
+2,
+0,
+0
+],
+"powdered ruby of protection": [
+"a pouch of powdered ruby of protection",
+"the powdered ruby of protection",
+"pouches of powdered ruby of protection",
+2,
+0,
+0
+],
+"powdered prayer ring": [
+"a pouch of powdered prayer ring",
+"the powdered prayer ring",
+"pouches of powdered prayer ring",
+2,
+0,
+0
+],
+"powdered gold rosary": [
+"a pouch of powdered gold rosary",
+"the powdered gold rosary",
+"pouches of powdered gold rosary",
+2,
+0,
+0
+],
+"powdered beckoning bell": [
+"a pouch of powdered beckoning bell",
+"the powdered beckoning bell",
+"pouches of powdered beckoning bell",
+2,
+0,
+0
+],
+"powdered titan belt": [
+"a pouch of powdered titan belt",
+"the powdered titan belt",
+"pouches of powdered titan belt",
+2,
+0,
+0
+],
+"powdered life ring": [
+"a pouch of powdered life ring",
+"the powdered life ring",
+"pouches of powdered life ring",
+2,
+0,
+0
+],
+"powdered elevating shoes": [
+"a pouch of powdered elevating shoes",
+"the powdered elevating shoes",
+"pouches of powdered elevating shoes",
+2,
+0,
+0
+],
+"powdered über ace of spoils": [
+"a pouch of powdered über ace of spoils",
+"the powdered über ace of spoils",
+"pouches of powdered über ace of spoils",
+2,
+0,
+0
+],
+"powdered sorcerer's ring": [
+"a pouch of powdered sorcerer's ring",
+"the powdered sorcerer's ring",
+"pouches of powdered sorcerer's ring",
+2,
+0,
+0
+],
+"powdered lucky dragon's wing": [
+"a pouch of powdered lucky dragon's wing",
+"the powdered lucky dragon's wing",
+"pouches of powdered lucky dragon's wing",
+2,
+0,
+0
+],
+"powdered ace of spoils": [
+"a pouch of powdered ace of spoils",
+"the powdered ace of spoils",
+"pouches of powdered ace of spoils",
+2,
+0,
+0
+],
+"powdered catholicon ring": [
+"a pouch of powdered catholicon ring",
+"the powdered catholicon ring",
+"pouches of powdered catholicon ring",
+2,
+0,
+0
+],
+"powdered wrecklace": [
+"a pouch of powdered wrecklace",
+"the powdered wrecklace",
+"pouches of powdered wrecklace",
+2,
+0,
+0
+],
+"powdered loin-girder": [
+"a pouch of powdered loin-girder",
+"the powdered loin-girder",
+"pouches of powdered loin-girder",
+2,
+0,
+0
+],
+"powdered care ring": [
+"a pouch of powdered care ring",
+"the powdered care ring",
+"pouches of powdered care ring",
+2,
+0,
+0
+],
+"powdered dogged collar": [
+"a pouch of powdered dogged collar",
+"the powdered dogged collar",
+"pouches of powdered dogged collar",
+2,
+0,
+0
+],
+"powdered Venus' tear": [
+"a pouch of powdered Venus' tear",
+"the powdered Venus' tear",
+"pouches of powdered Venus' tear",
+2,
+0,
+0
+],
+"powdered adamant pendant": [
+"a pouch of powdered adamant pendant",
+"the powdered adamant pendant",
+"pouches of powdered adamant pendant",
+2,
+0,
+0
+],
+"powdered rousing ring": [
+"a pouch of powdered rousing ring",
+"the powdered rousing ring",
+"pouches of powdered rousing ring",
+2,
+0,
+0
+],
+"powdered papillon pendant": [
+"a pouch of powdered papillon pendant",
+"the powdered papillon pendant",
+"pouches of powdered papillon pendant",
+2,
+0,
+0
+],
+"powdered allure ring": [
+"a pouch of powdered allure ring",
+"the powdered allure ring",
+"pouches of powdered allure ring",
+2,
+0,
+0
+],
+"powdered monarchic mark": [
+"a pouch of powdered monarchic mark",
+"the powdered monarchic mark",
+"pouches of powdered monarchic mark",
+2,
+0,
+0
+],
+"powdered endure ring": [
+"a pouch of powdered endure ring",
+"the powdered endure ring",
+"pouches of powdered endure ring",
+2,
+0,
+0
+],
+"powdered ring of truth": [
+"a pouch of powdered ring of truth",
+"the powdered ring of truth",
+"pouches of powdered ring of truth",
+2,
+0,
+0
+],
+"powdered ring of immunity": [
+"a pouch of powdered ring of immunity",
+"the powdered ring of immunity",
+"pouches of powdered ring of immunity",
+2,
+0,
+0
+],
+"powdered sock-it locket": [
+"a pouch of powdered sock-it locket",
+"the powdered sock-it locket",
+"pouches of powdered sock-it locket",
+2,
+0,
+0
+],
+"powdered block-it locket": [
+"a pouch of powdered block-it locket",
+"the powdered block-it locket",
+"pouches of powdered block-it locket",
+2,
+0,
+0
+],
+"powdered nacreous necromonocle": [
+"a pouch of powdered nacreous necromonocle",
+"the powdered nacreous necromonocle",
+"pouches of powdered nacreous necromonocle",
+2,
+0,
+0
+],
+"twin sword shards": [
+"a handful of twin sword shards",
+"the twin sword shards",
+"handfuls of twin sword shards",
+2,
+0,
+1
+],
+"sword shards": [
+"a handful of sword shards",
+"the sword shards",
+"handfuls of sword shards",
+2,
+0,
+1
+],
+"broadsword shards": [
+"a handful of broadsword shards",
+"the broadsword shards",
+"handfuls of broadsword shards",
+2,
+0,
+1
+],
+"greatsword shards": [
+"a handful of greatsword shards",
+"the greatsword shards",
+"handfuls of greatsword shards",
+2,
+0,
+1
+],
+"axe shards": [
+"a handful of axe shards",
+"the axe shards",
+"handfuls of axe shards",
+2,
+0,
+1
+],
+"boomerang shards": [
+"a handful of boomerang shards",
+"the boomerang shards",
+"handfuls of boomerang shards",
+2,
+0,
+1
+],
+"glove shards": [
+"a handful of glove shards",
+"the glove shards",
+"handfuls of glove shards",
+2,
+0,
+1
+],
+"gauntlet shards": [
+"a handful of gauntlet shards",
+"the gauntlet shards",
+"handfuls of gauntlet shards",
+2,
+0,
+1
+],
+"claw shards": [
+"a handful of claw shards",
+"the claw shards",
+"handfuls of claw shards",
+2,
+0,
+1
+],
+"abacus shards": [
+"a handful of abacus shards",
+"the abacus shards",
+"handfuls of abacus shards",
+2,
+0,
+1
+],
+"card shards": [
+"a handful of card shards",
+"the card shards",
+"handfuls of card shards",
+2,
+0,
+1
+],
+"spear shards": [
+"a handful of spear shards",
+"the spear shards",
+"handfuls of spear shards",
+2,
+0,
+1
+],
+"whip shards": [
+"a handful of whip shards",
+"the whip shards",
+"handfuls of whip shards",
+2,
+0,
+1
+],
+"bow shards": [
+"a handful of bow shards",
+"the bow shards",
+"handfuls of bow shards",
+2,
+0,
+1
+],
+"fan shards": [
+"a handful of fan shards",
+"the fan shards",
+"handfuls of fan shards",
+2,
+0,
+1
+],
+"wand shards": [
+"a handful of wand shards",
+"the wand shards",
+"handfuls of wand shards",
+2,
+0,
+1
+],
+"staff shards": [
+"a handful of staff shards",
+"the staff shards",
+"handfuls of staff shards",
+2,
+0,
+1
+],
+"heavy wand shards": [
+"a handful of heavy wand shards",
+"the heavy wand shards",
+"handfuls of heavy wand shards",
+2,
+0,
+1
+],
+"twin sword essence": [
+"a lump of twin sword essence",
+"the twin sword essence",
+"lumps of twin sword essence",
+2,
+0,
+0
+],
+"sword essence": [
+"a lump of sword essence",
+"the sword essence",
+"lumps of sword essence",
+2,
+0,
+0
+],
+"broadsword essence": [
+"a lump of broadsword essence",
+"the broadsword essence",
+"lumps of broadsword essence",
+2,
+0,
+0
+],
+"greatsword essence": [
+"a lump of greatsword essence",
+"the greatsword essence",
+"lumps of greatsword essence",
+2,
+0,
+0
+],
+"axe essence": [
+"a lump of axe essence",
+"the axe essence",
+"lumps of axe essence",
+2,
+0,
+0
+],
+"boomerang essence": [
+"a lump of boomerang essence",
+"the boomerang essence",
+"lumps of boomerang essence",
+2,
+0,
+0
+],
+"glove essence": [
+"a lump of glove essence",
+"the glove essence",
+"lumps of glove essence",
+2,
+0,
+0
+],
+"gauntlet essence": [
+"a lump of gauntlet essence",
+"the gauntlet essence",
+"gauntlet essences",
+2,
+0,
+0
+],
+"claw essence": [
+"a lump of claw essence",
+"the claw essence",
+"lumps of claw essence",
+2,
+0,
+0
+],
+"abacus essence": [
+"a lump of abacus essence",
+"the abacus essence",
+"lumps of abacus essence",
+2,
+0,
+0
+],
+"card essence": [
+"a lump of card essence",
+"the card essence",
+"lumps of card essence",
+2,
+0,
+0
+],
+"spear essence": [
+"a lump of spear essence",
+"the spear essence",
+"lumps of spear essence",
+2,
+0,
+0
+],
+"whip essence": [
+"a lump of whip essence",
+"the whip essence",
+"lumps of whip essence",
+2,
+0,
+0
+],
+"bow essence": [
+"a lump of bow essence",
+"the bow essence",
+"lumps of bow essence",
+2,
+0,
+0
+],
+"fan essence": [
+"a lump of fan essence",
+"the fan essence",
+"lumps of fan essence",
+2,
+0,
+0
+],
+"wand essence": [
+"a lump of wand essence",
+"the wand essence",
+"lumps of wand essence",
+2,
+0,
+0
+],
+"staff essence": [
+"a lump of staff essence",
+"the staff essence",
+"lumps of staff essence",
+2,
+0,
+0
+],
+"heavy wand essence": [
+"a lump of heavy wand essence",
+"the heavy wand essence",
+"lumps of heavy wand essence",
+2,
+0,
+0
+],
+"bondstone": [
+"a bondstone",
+"the bondstone",
+"bondstones",
+2,
+0,
+0
+],
+"remedial rock": [
+"a remedial rock",
+"the remedial rock",
+"remedial rocks",
+2,
+0,
+0
+],
+"walking stick": [
+"a walking stick",
+"the walking stick",
+"walking sticks",
+2,
+0,
+0
+],
+"monsterium ore": [
+"a pinch of monsterium ore",
+"the monsterium ore",
+"pinches of monsterium ore",
+2,
+0,
+0
+],
+"cracking egg": [
+"a cracking egg",
+"the cracking egg",
+"cracking eggs",
+2,
+0,
+0
+],
+"true lovage": [
+"a sprig of true lovage",
+"the true lovage",
+"sprigs of true lovage",
+2,
+0,
+0
+],
+"curative crystal": [
+"a curative crystal",
+"the curative crystal",
+"curative crystals",
+2,
+0,
+0
+],
+"monsterium nugget": [
+"a monsterium nugget",
+"the monsterium nugget",
+"monsterium nuggets",
+2,
+0,
+0
+],
+"frozen fire": [
+"a piece of frozen fire",
+"the frozen fire",
+"pieces of frozen fire",
+2,
+0,
+0
+],
+"rejuvenating jewel": [
+"a rejuvenating jewel",
+"the rejuvenating jewel",
+"rejuvenating jewels",
+2,
+0,
+0
+],
+"monsterium ingot": [
+"a monsterium ingot",
+"the monsterium ingot",
+"monsterium ingots",
+2,
+0,
+0
+],
+"broadsword fragments": [
+"a handful of broadsword fragments",
+"the broadsword fragments",
+"handfuls of broadsword fragments",
+2,
+0,
+1
+],
+"rapier fragments": [
+"a handful of rapier fragments",
+"the rapier fragments",
+"handfuls of rapier fragments",
+2,
+0,
+1
+],
+"staff fragments": [
+"a handful of staff fragments",
+"the staff fragments",
+"handfuls of staff fragments",
+2,
+0,
+1
+],
+"boomerang fragments": [
+"a handful of boomerang fragments",
+"the boomerang fragments",
+"handfuls of boomerang fragments",
+2,
+0,
+1
+],
+"bow fragments": [
+"a handful of bow fragments",
+"the bow fragments",
+"handfuls of bow fragments",
+2,
+0,
+1
+],
+"wand fragments": [
+"a handful of wand fragments",
+"the wand fragments",
+"handfuls of wand fragments",
+2,
+0,
+1
+],
+"axe fragments": [
+"a handful of axe fragments",
+"the axe fragments",
+"handfuls of axe fragments",
+2,
+0,
+1
+],
+"greatsword fragments": [
+"a handful of greatsword fragments",
+"the greatsword fragments",
+"handfuls of greatsword fragments",
+2,
+0,
+1
+],
+"broadsword extract": [
+"a lump of broadsword extract",
+"the broadsword extract",
+"lumps of broadsword extract",
+2,
+0,
+0
+],
+"rapier extract": [
+"a lump of rapier extract",
+"the rapier extract",
+"lumps of rapier extract",
+2,
+0,
+0
+],
+"staff extract": [
+"a lump of staff extract",
+"the staff extract",
+"lumps of staff extract",
+2,
+0,
+0
+],
+"boomerang extract": [
+"a lump of boomerang extract",
+"the boomerang extract",
+"lumps of boomerang extract",
+2,
+0,
+0
+],
+"bow extract": [
+"a lump of bow extract",
+"the bow extract",
+"lumps of bow extract",
+2,
+0,
+0
+],
+"wand extract": [
+"a lump of wand extract",
+"the wand extract",
+"lumps of wand extract",
+2,
+0,
+0
+],
+"axe extract": [
+"a lump of axe extract",
+"the axe extract",
+"lumps of axe extract",
+2,
+0,
+0
+],
+"greatsword extract": [
+"a lump of greatsword extract",
+"the greatsword extract",
+"lumps of greatsword extract",
+2,
+0,
+0
+],
+"Victory's Secret": [
+"a dose of Victory's Secret",
+"the Victory's Secret",
+"doses of Victory's Secret",
+2,
+0,
+0
+],
+"would-be weapon": [
+"a would-be weapon",
+"the would-be weapon",
+"would-be weapons",
+2,
+0,
+0
+],
+"would-be weapon of worth": [
+"a would-be weapon of worth",
+"the would-be weapon of worth",
+"would-be weapons of worth",
+2,
+0,
+0
+],
+"would-be weapon of wonder": [
+"a would-be weapon of wonder",
+"the would-be weapon of wonder",
+"would-be weapons of wonder",
+2,
+0,
+0
+],
+"thief's key": [
+"the thief's key",
+"the thief's key",
+"thief's keys",
+2,
+0,
+0
+],
+"Zoomethyst": [
+"a Zoomethyst",
+"the Zoomethyst",
+"Zoomethysts",
+2,
+0,
+0
+],
+"monster medal holder": [
+"the monster medal holder",
+"the monster medal holder",
+"monster medal holders",
+2,
+0,
+0
+],
+"client list": [
+"a client list",
+"the client list",
+"client lists",
+2,
+0,
+0
+],
+"writ of passage": [
+"a writ of passage",
+"the writ of passage",
+"writs of passage",
+2,
+0,
+0
+],
+"Healstone": [
+"a Healstone",
+"the Healstone",
+"Healstones",
+2,
+0,
+0
+],
+"Midhealstone": [
+"Midhealstone",
+"Midhealstone",
+"Midhealstone",
+-1,
+0,
+0
+],
+"Morehealstone": [
+"Morehealstone",
+"Morehealstone",
+"Morehealstone",
+-1,
+0,
+0
+],
+"Fullhealstone": [
+"Fullhealstone",
+"Fullhealstone",
+"Fullhealstone",
+-1,
+0,
+0
+],
+"pepstone": [
+"a pepstone",
+"the pepstone",
+"pepstones",
+2,
+0,
+0
+],
+"powerstone": [
+"a powerstone",
+"the powerstone",
+"powerstones",
+2,
+0,
+0
+],
+"Trinity Stone": [
+"the Trinity Stone",
+"the Trinity Stone",
+"Trinity Stones",
+2,
+0,
+0
+],
+"curious container": [
+"a curious container",
+"the curious container",
+"curious containers",
+2,
+0,
+0
+],
+"Heart of Brightness": [
+"the Heart of Brightness",
+"the Heart of Brightness",
+"Hearts of Brightness",
+2,
+0,
+0
+],
+"wed herring": [
+"a wed herring",
+"the wed herring",
+"wed herrings",
+2,
+0,
+0
+],
+"Lapis Leveli": [
+"a Lapis Leveli",
+"the Lapis Leveli",
+"Lapis Levelis",
+2,
+0,
+0
+],
+"warrior's ring": [
+"a warrior's ring",
+"the warrior's ring",
+"warrior's rings",
+2,
+0,
+0
+],
+"good wood": [
+"a piece of good wood",
+"the good wood",
+"pieces of good wood",
+2,
+0,
+0
+],
+"mini medal": [
+"a mini medal",
+"the mini medal",
+"mini medals",
+2,
+0,
+0
+],
+"gold coin": [
+"a gold coin",
+"the gold coin",
+"gold coins",
+2,
+0,
+0
+],
+"Yggdrasil leaf": [
+"an Yggdrasil leaf",
+"the Yggdrasil leaf",
+"Yggdrasil leaves",
+2,
+1,
+0
+],
+"bonus ball": [
+"a bonus ball",
+"the bonus ball",
+"bonus balls",
+2,
+0,
+0
+],
+"quicksilver key": [
+"a quicksilver key",
+"the quicksilver key",
+"quicksilver keys",
+2,
+0,
+0
+]
+}
+}

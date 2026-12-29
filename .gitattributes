@@ -1,0 +1,12 @@
+# Normalise line endings for text files
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.tsv text eol=lf
+*.json text eol=lf
+*.bat text eol=crlf
+
+# Binary patch data
+data/*.add.* binary
+data/*.idx binary
+exefs/*.ips binary
