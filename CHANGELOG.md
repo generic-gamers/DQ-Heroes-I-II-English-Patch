@@ -1,7 +1,7 @@
 # Changelog
 
-## Unreleased (source only, internal program build 44; no patch version built)
-Changes after v1.25, tested in Eden with the v1.25 Undub data. Program file: tools/dqh2_ps4text/internal_44f80.ips.
+## v1.26 (2026-12-29)
+Full patch, Undub and Dub, for the unmodified Japanese game. Content = v1.25 with program build 44 at 80% lettering (tools/dqh2_ps4text/internal_44f80.ips, sha256 69dd502c06bf07c117786c5d51acee305fdbb3a33dad1084293b5a378d2226db). Text, graphics, voices and movies are the same as in v1.25. Tested in Eden with the v1.25 Undub data.
 - **DQH2 manual crash fixed:** "Returning Characters", "Actions and Controls", "Preparing to Venture Forth", "Shops and Facilities" and "Setting Out on an Adventure" stopped the game. The list window has room for 16 heading letters and took the length of the heading without a limit. It now uses at most 16 slots and the storage for extra letters draws the rest. The same limit is set in the DQH1 list window. Test: tools/dqh2_ps4text/t_listhead.py.
 - **DQH2 manual lists at the PS4 width** (500 px rows, was 432): "Getting Fired Up/Evading Attacks" and "The Armourer and the Orb Seller" stood out of the box.
 

@@ -10,7 +10,7 @@
 # FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 # You should have received a copy of the GNU General Public License along with this program.
 # If not, see <https://www.gnu.org/licenses/>.
-"""DRAGON QUEST HEROES I-II (Switch, JP v1.0.3) English patch v1.25 (Undub and Dub editions) - builder.
+"""DRAGON QUEST HEROES I-II (Switch, JP v1.0.3) English patch v1.26 (Undub and Dub editions) - builder.
 
 Builds a LayeredFS mod folder from YOUR OWN dumped RomFS. Needs Python 3.8+ only.
 
@@ -34,7 +34,7 @@ OUTPUT_FOLDER where to write the mod (default: DQHeroes_EN_mod next to this scri
 """
 import sys, os, json, hashlib, shutil, struct, glob, zlib
 TITLE='0100CD3000BDC000'
-VERSION='1.25'   # the edition (Undub or Dub) is read from data/manifest.json
+VERSION='1.26'   # the edition (Undub or Dub) is read from data/manifest.json
 HERE=os.path.dirname(os.path.abspath(__file__))
 DATA=os.path.join(HERE,'data')
 ARCH={'root':'', 'dqh1':'dqh1', 'dqh2':'dqh2'}

@@ -13,7 +13,7 @@ DQH_VARIANT     Undub (default) or Dub
 DQH_DUB_WORK    Dub only: folder with the outputs of dub_voice.py and dub_movies.py
 """
 import os, sys, pickle
-VERSION='1.25'; DATE='2026-12-29'   # one version number for both editions
+VERSION='1.26'; DATE='2026-12-29'   # one version number for both editions
 # Editions: Undub (English text, Japanese voices) and Dub (English text plus the PS4 English voices and movie audio).
 # Both are built from the same text, graphics and executable steps; set DQH_VARIANT=Dub for the Dub-only steps.
 VARIANTS=('Undub','Dub')

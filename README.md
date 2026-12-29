@@ -3,9 +3,9 @@
 # Dragon Quest Heroes I・II — English Translation Patch
 
 **Fan translation of the Japanese Nintendo Switch release**<br>
-*ドラゴンクエストヒーローズI・II for Nintendo Switch* · title ID `0100CD3000BDC000` · **Patch version 1.25**
+*ドラゴンクエストヒーローズI・II for Nintendo Switch* · title ID `0100CD3000BDC000` · **Patch version 1.26**
 
-![Version](https://img.shields.io/badge/version-1.25-blue)
+![Version](https://img.shields.io/badge/version-1.26-blue)
 ![Editions](https://img.shields.io/badge/editions-Undub%20%7C%20Dub-informational)
 ![Game update](https://img.shields.io/badge/game%20update-1.0.3-orange)
 ![Platforms](https://img.shields.io/badge/platforms-Switch%20%7C%20Ryujinx%20%7C%20yuzu--family-lightgrey)
@@ -35,7 +35,7 @@ Both editions share the same text, graphics, font and executable patch, and alwa
 
 | | **Undub** | **Dub** |
 |---|---|---|
-| Patch version | 1.25 | 1.25 |
+| Patch version | 1.26 | 1.26 |
 | Voices | Original Switch Japanese voices | PS4 English voices, both in-game and in cutscenes |
 | Text and subtitles | English | English |
 | Download | `DQH_English_Undub.zip` | `DQH_English_Dub.zip` |
@@ -72,6 +72,13 @@ The full list is in [docs/Dub_Remaining_Japanese_Voice.md](docs/Dub_Remaining_Ja
 | **Characters** | **Ragnar McRyan** (Switch-only, DQH2) speaks in his DQ IV (DS) Scots brogue.<br><br>His healslime companion **Healie** talks in the official slime style ("goo-whiz!", "(slurp)") and has the skill *Call Healie*. He is Healie everywhere in DQH2 (story, speaker name, monster list, subtitles). DQH1's healslime is **Healix**, (the one "Healie" left in DQH1 is the official PS4 nickname option in the healslime nickname list). See the [style guide](docs/RAGNAR_BROGUE_STYLE.md). |
 
 The newly translated lines were written by **Claude (claude-opus-5-5)**. They include three DQH1 stage banners that are still Japanese in the PS4 data ([before/after](docs/d1_banners_translated.png)).
+
+## New in version 1.26
+
+- **Fixed: DQ Heroes II manual crash.** In version 1.25 the sections "Returning Characters", "Actions and Controls", "Preparing to Venture Forth", "Shops and Facilities" and "Setting Out on an Adventure" stopped the game. They open now, with the complete headings.
+- **DQ Heroes II manual lists have the PS4 width**, so "Getting Fired Up/Evading Attacks" and "The Armourer and the Orb Seller" fit their box.
+
+The full list is in the [changelog](CHANGELOG.md).
 
 ## New in version 1.25
 
@@ -209,6 +216,7 @@ python homemenu/make_home_menu_files.py control.nacp icon_Japanese.dat HomeMenu_
 ## Known issues
 
 - **Testing:** version 1.23 was tested as a series of test builds in emulators (mostly Eden, shorter runs in Ryujinx, Ryubing and Citron Neo): the first hours of both games, not the whole story, and not on a real Switch. The finished 1.23 files have the same content as the last test build. Not seen in the running game yet: most shops, the DQH1 world map, online play, the Switch-only lines whose line breaks changed, and the later Dub movies. Please report any crash or misplaced text.
+  - Version 1.26: the manual fix was seen in Eden (Undub): all nine DQ Heroes II manual sections open; the DQ Heroes I manual was checked too.
   - Version 1.25: the text box fixes were seen in Eden in a test build with larger letters. The new pictures, the 33 changed lines and the finished 1.25 files have not been seen in the running game yet.
   - It was checked offline: every patched entry round-trips, text placeholders match the Japanese, every line fits its text box, and the installer was tested end to end.
   - In-game reports are still wanted for the DLC unlock, the Dub audio and the Ragnar episode.

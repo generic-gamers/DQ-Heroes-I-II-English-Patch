@@ -1,5 +1,7 @@
 # Technical notes (v1.23, Undub and Dub editions)
 
+Version 1.26 (2026-12-29): program build 44 at 80% lettering (tools/dqh2_ps4text/internal_44f80.ips), sha256 69dd502c06bf07c117786c5d51acee305fdbb3a33dad1084293b5a378d2226db. Same data as 1.25. New in build 44: the list window heading of both games is limited to its 16 letter slots (build17.py section 32; DQH2 0x8b7734, DQH1 0x1637ec), and the DQH2 manual lists have the PS4 width (section 33). Test: tools/dqh2_ps4text/t_listhead.py.
+
 Version 1.25 (2026-12-29): program build 42 at 80% lettering (tools/dqh2_ps4text/internal_42f80.ips); 113 archive entries with new pictures (tools/gfx_update.py, tools/bcbest.py, tools/manual_switch, tools/battle_labels); Switch terms (translation/switch_terms_v125.json). DQH1 now has 70 (Undub) / 122 (Dub) changed entries, DQH2 145 / 258, launcher 6. bcbest.py keeps the texture blocks of the game where the picture is unchanged and otherwise takes the better of two encoders.
 
 Version 1.24 (2026-12-28): the notes below were written for 1.23 and still apply. New in 1.24: program build 37 (tools/dqh2_ps4text/build17.py, internal_37.ips), the PS4 letter width table (tools/ps4_letter_widths.json), the PS4 keyboard and ten-letter names (tools/ps4kb), DQH1 width table and label limits (tools/namefmt/wrap1.c), accented letters with their own codes (tools/fontpatch.py). Details in CHANGELOG.md and tools/ps4cmp/README.md.
