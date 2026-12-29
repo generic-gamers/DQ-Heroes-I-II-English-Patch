@@ -1,7 +1,15 @@
 # Changelog
 
-## Unreleased (source only, internal program build 44; no patch version built)
-Changes after v1.25, tested in Eden with the v1.25 Undub data. Program file: tools/dqh2_ps4text/internal_44f80.ips.
+## v2.00 (2026-12-29)
+Undub and Dub, for the unmodified Japanese game. The patched game is the same as v1.26, byte for byte (checked: the installer output equals the v1.26 output for Undub and Dub, emulator and Atmosphère layouts).
+- **The release download contains no game data.** It has the installer, the program patch (build 44, sha256 69dd502c…) and the English text tables `translation/text_tables_<edition>.json`: for each of the 61 changed text entries, the English strings of each changed table cell (30,772 strings), the new subtitle display times and the layout of the entry. `textlib.py` applies them to the user's own Japanese entry; the result is checked against the SHA-256 of the v1.26 entry.
+- **Graphics, font, English voices, the three English-picture movies and the Dub movie audio** (391 files, 1.79 GB, shared by both editions) are in the public repository generic-gamers/dq-heroes-i-ii-english-patch-assets, branch v2.00 (the installer downloads from its fixed commit 1c87ac9c2ce30ecd3ec1a3ccdaeccc8bf48390bb), as `objects/<2>/<sha256>.NNN` parts of at most 25 MB. The installer downloads them into `downloads/`, checks every part and every file against its SHA-256, retries 5 times and keeps finished parts.
+- New options: `--download-only`, `--assets FOLDER` (local copy of the assets repository), `--assets-url URL` (mirror). `--exclude` also takes `voice`.
+- Build tool: `tools/v2/make_v2.py` makes the release folders and the asset store from the v1.26 release data.
+
+
+## v1.26 (2026-12-29)
+Full patch, Undub and Dub, for the unmodified Japanese game. Content = v1.25 with program build 44 at 80% lettering (tools/dqh2_ps4text/internal_44f80.ips, sha256 69dd502c06bf07c117786c5d51acee305fdbb3a33dad1084293b5a378d2226db). Text, graphics, voices and movies are the same as in v1.25. Tested in Eden with the v1.25 Undub data.
 - **DQH2 manual crash fixed:** "Returning Characters", "Actions and Controls", "Preparing to Venture Forth", "Shops and Facilities" and "Setting Out on an Adventure" stopped the game. The list window has room for 16 heading letters and took the length of the heading without a limit. It now uses at most 16 slots and the storage for extra letters draws the rest. The same limit is set in the DQH1 list window. Test: tools/dqh2_ps4text/t_listhead.py.
 - **DQH2 manual lists at the PS4 width** (500 px rows, was 432): "Getting Fired Up/Evading Attacks" and "The Armourer and the Orb Seller" stood out of the box.
 
