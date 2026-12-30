@@ -1,12 +1,15 @@
 # Changelog
 
+## Documentation (2026-12-29)
+README.md, docs/TECHNICAL.md and the READMEs under tools/ brought up to date for v1.26: download links, how to install from this branch, test status, name length, Healie / Healix, version counts. Older statements are marked with the version they belong to. The patch itself is unchanged; the tag v1.26 still points to the commit of the release.
+
 ## v1.26 (2026-12-29)
-Full patch, Undub and Dub, for the unmodified Japanese game. Content = v1.25 with program build 44 at 80% lettering (tools/dqh2_ps4text/internal_44f80.ips, sha256 69dd502c06bf07c117786c5d51acee305fdbb3a33dad1084293b5a378d2226db). Text, graphics, voices and movies are the same as in v1.25. Tested in Eden with the v1.25 Undub data.
+Full patch, Undub and Dub, for the unmodified Japanese game. Content = v1.25 with program build 44 at 80% lettering (tools/dqh2_ps4text/internal_44f80.ips, sha256 69dd502c06bf07c117786c5d51acee305fdbb3a33dad1084293b5a378d2226db). Text, graphics, voices and movies are the same as in v1.25. Tested in Eden with the v1.25 Undub data. The finished v1.26 files were checked with the installer (Undub, Dub), not in a running game.
 - **DQH2 manual crash fixed:** "Returning Characters", "Actions and Controls", "Preparing to Venture Forth", "Shops and Facilities" and "Setting Out on an Adventure" stopped the game. The list window has room for 16 heading letters and took the length of the heading without a limit. It now uses at most 16 slots and the storage for extra letters draws the rest. The same limit is set in the DQH1 list window. Test: tools/dqh2_ps4text/t_listhead.py.
 - **DQH2 manual lists at the PS4 width** (500 px rows, was 432): "Getting Fired Up/Evading Attacks" and "The Armourer and the Orb Seller" stood out of the box.
 
 ## v1.25 (2026-12-29)
-Full patch, Undub and Dub, for the unmodified Japanese game. Content = v1.24 plus everything in the "Unreleased" section below (program build 42 at 80% lettering, sha256 105fc042814d727be235a3050276e8a4358b95969e40546294fb1f9d6bb22b03). Built with tools/gfx_update.py and tools/assemble_from_release.py from the v1.24 data and checked with tools/verify_release125.py: every changed archive entry equals the new text, font or picture build, every other entry equals v1.24; voices, movie audio and opening movies are the v1.24 files, byte for byte. The points marked "100% letters only" are not in this version. The finished files have not been started in a game yet.
+Full patch, Undub and Dub, for the unmodified Japanese game. Content = v1.24 plus everything in the "Unreleased" section below (program build 42 at 80% lettering, sha256 105fc042814d727be235a3050276e8a4358b95969e40546294fb1f9d6bb22b03). Built with tools/gfx_update.py and tools/assemble_from_release.py from the v1.24 data and checked with tools/verify_release125.py: every changed archive entry equals the new text, font or picture build, every other entry equals v1.24; voices, movie audio and opening movies are the v1.24 files, byte for byte. The points marked "100% letters only" are not in this version. The finished files have not been started in a game yet. (Later on 29 Dec 2026 they were run in Eden, Undub: most points pass; the DQH2 manual crash was found and is fixed in v1.26.)
 
 ## Unreleased (source only, internal program build 42; no patch version built)
 Changes after v1.24, tested in Eden as test_29a (letters at 100%); the 80% program assembles and passes the emulated tests.
