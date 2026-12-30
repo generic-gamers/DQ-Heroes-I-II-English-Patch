@@ -1,4 +1,16 @@
-# Technical notes (v1.23, Undub and Dub editions)
+# Technical notes (Undub and Dub editions)
+
+**Current state (v1.26 and v2.00, which build the same game):**
+
+| | Undub | Dub |
+|---|---|---|
+| Changed entries: launcher / DQH1 / DQH2 | 6 / 70 / 145 (221) | 6 / 122 / 258 (386) |
+| of these: text / graphics / font / voices | 61 / 157 / 3 / 0 | 61 / 157 / 3 / 165 |
+| Changed text strings | 30,772 | 30,772 |
+| Program patch | build 44 at 80% lettering, 37,381 bytes, sha256 `69dd502c06bf07c117786c5d51acee305fdbb3a33dad1084293b5a378d2226db` | the same file |
+
+Four text entries differ between the editions (DQH1 58 and 101, DQH2 122 and 917: subtitles and their times). How v2.00 delivers the entries is described in the last section, "Version 2.00".
+The sections below were written version by version and are kept. Where a later version changed something, a note says so; the newest notes are right below and in CHANGELOG.md.
 
 Version 1.26 (2026-12-29): program build 44 at 80% lettering (tools/dqh2_ps4text/internal_44f80.ips), sha256 69dd502c06bf07c117786c5d51acee305fdbb3a33dad1084293b5a378d2226db. Same data as 1.25. New in build 44: the list window heading of both games is limited to its 16 letter slots (build17.py section 32; DQH2 0x8b7734, DQH1 0x1637ec), and the DQH2 manual lists have the PS4 width (section 33). Test: tools/dqh2_ps4text/t_listhead.py.
 
@@ -9,7 +21,7 @@ Version 1.24 (2026-12-28): the notes below were written for 1.23 and still apply
 ## Format
 - LayeredFS: `atmosphere/contents/0100CD3000BDC000/romfs/{LINKDATA.*, dqh1/, dqh2/, dqh2/movie/PROLOGUE.mp4}` plus `atmosphere/exefs_patches/DQHeroes_EN/5C598E5025BF97BCEC69E67213B48503.ips` (IPS32, offset = memory offset + 0x100). Emulator layout: `mods/contents/0100cd3000bdc000/DQHeroes_EN/{romfs,exefs}`.
 - Changed LINKDATA entries are appended (aligned to 0x200). Entries that were compressed in the original IDX (flag 1) are KT-compressed (zlib chunks of 0x80000); entries that were stored uncompressed (flag 0, e.g. text tables and many textures) MUST stay uncompressed with flag 0: record `[off, size, size, 0]`. Marking them compressed crashes the game's zlib task (buffer overrun). They are appended after the original BIN end, aligned to 0x200. The new IDX points at them. `apply_patch.py` copies the user's BIN, appends `data/<arc>.add.NNN` (split into 25 MB parts) and writes the new IDX. It checks the SHA-256 of the original IDX and the BIN size first. Update 1.0.3 does not touch the IDX, so the patch works on base or updated files.
-- Counts (v1.19): Undub dqh1 68 entries (+59.3 MB), dqh2 144 (+126.5 MB), root 6 (+8.9 MB); Dub dqh1 120 (+348.8 MB), dqh2 257 (+433.8 MB), root 6 (+8.9 MB). The patched BINs are each under 4 GiB, so they are FAT32-safe.
+- Counts (v1.19; see the table at the top for the current ones): Undub dqh1 68 entries (+59.3 MB), dqh2 144 (+126.5 MB), root 6 (+8.9 MB); Dub dqh1 120 (+348.8 MB), dqh2 257 (+433.8 MB), root 6 (+8.9 MB). The patched BINs are each under 4 GiB, so they are FAT32-safe.
 
 ## Archive formats
 - `LINKDATA.IDX` is an array of `<QQQQ` records: offset, size, compressed size, compressed flag.
@@ -18,7 +30,7 @@ Version 1.24 (2026-12-28): the notes below were written for 1.23 and still apply
 - Textures are linear G1T (platform 0xA) in BC3, BC1 or RGBA8.
 
 ## Text
-- `assemble_text.py`: TT rows → `codes.convert` (PS4 → Switch control codes) → width-aware wrap → XL/container rebuild. 29,394 strings changed, with 0 placeholder mismatches.
+- `assemble_text.py`: TT rows → `codes.convert` (PS4 → Switch control codes) → width-aware wrap → XL/container rebuild. 29,394 strings changed (early versions; 30,772 in v1.26), with 0 placeholder mismatches.
 - `text/overrides.tsv` holds 40 fixes; rows starting with `*` are retranslations of misaligned PS4 rows. `text/unused_en.tsv` holds 148 rows whose PS4 text was "Unused". All 188 were written into the TT workbook, marked as Claude translations.
 
 ## Font (PS4 font)
@@ -28,20 +40,20 @@ Version 1.24 (2026-12-28): the notes below were written for 1.23 and still apply
   - DQH2 24.0 → 31.0 (51 sites)
   - shrink path 0.5 → 0.875 (3 sites)
 - `m_ascii_dw` width tables are rewritten from PS4 metrics.
-- Unused ASCII slots are remapped to ‘ ’ é ü â ø Ü è ñ ê à.
+- Unused ASCII slots are remapped to ‘ ’ é ü â ø Ü è ñ ê à. (Up to v1.23. Since v1.24 these letters have their own codes and font cells, and the widths come from the PS4 programs' own table.)
 
 ## Graphics
 - `gfxbuild.py` encodes 597 textures (BC3/BC1/RGBA8, linear G1T) with etcpak. 181 of them sit inside KT-compressed sub-entries of count containers (dqh2 906: title logo; dqh2 192 sub 280: Thwack message-box effect, from PS4 2952 scaled 1024×256 → 512×128; dqh1 5571: 179 stage/objective/tutorial banners). dqh1 4282 sub 39 (Thwack box, RGBA, uncompressed sub) is patched in place from PS4 DQH1 3736 sub 39. These sub-entries are decompressed, patched and recompressed with their own chunk size (0x40000), and the container is rebuilt with packed (offset, size) pairs. `bleed.py` fills transparent texels by push-pull before BC encoding, which removes dark fringes. Mean error is 8.1, and the worst cases (staff roll text) look visually identical.
 
-## Verification done
-All 207 entries round-trip. The installer was tested end to end on a synthetic RomFS (real IDX files, sparse BINs), and the installed entries decode identically. The IPS changes only the 61 code sites plus tables and strings. **It has not yet been tested on hardware or an emulator.**
+## Verification done (state of the first versions)
+All 207 entries round-trip. The installer was tested end to end on a synthetic RomFS (real IDX files, sparse BINs), and the installed entries decode identically. The IPS changes only the 61 code sites plus tables and strings. **It has not yet been tested on hardware or an emulator.** (Written for the first versions. Since then test builds and releases up to v1.25 plus program build 44 were run in emulators, mostly Eden; see "Known issues" in README.md. Still not tested on a real Switch.)
 
 ## Limitations
 - Six PS4/PC-only executable strings in DQH1 have no room and stay Japanese.
-- Name-entry keyboard is still kana.
-- ç ß á ï fall back to plain letters.
-- Gender lines use they/them; number lines always use the plural.
-- Box widths are estimated.
+- Name-entry keyboard is still kana. (First versions only; an English keyboard followed, and since v1.24 it is the PS4 keyboard with names of up to ten letters.)
+- ç ß á ï fall back to plain letters. (Up to v1.23; solved in v1.24.)
+- Gender lines use they/them; number lines always use the plural. (Up to v1.22; since v1.23 names, articles, plurals and he/she follow the PS4 forms, except about ten lines.)
+- Box widths are estimated. (Up to v1.22; since v1.23 the PS4 window widths are used.)
 - The HOME menu icon and title are not patchable by the mod: they live in the Control NCA (`control.nacp`: 15 language slots of 0x300 bytes, 0x200 name + 0x100 publisher, UTF-8; `icon_<Language>.dat`: 256×256 JPEG). The optional `homemenu/make_home_menu_files.py` (v1.20) builds the English NACP (AmericanEnglish and BritishEnglish slots) and icon from the user's own files; applying them needs an NSP repack and is untested.
 
 ## Cutscene subtitles

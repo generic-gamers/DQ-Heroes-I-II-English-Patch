@@ -11,7 +11,7 @@
 ![Platforms](https://img.shields.io/badge/platforms-Switch%20%7C%20Ryujinx%20%7C%20yuzu--family-lightgrey)
 ![License](https://img.shields.io/badge/license-GPL--3.0-green)
 
-[**Download**](https://github.com/dragonquestarchive/Dragon-Quest-Heroes-I-II/releases/latest) ·
+[**Download**](https://github.com/generic-gamers/DQ-Heroes-I-II-English-Patch/releases/latest) ·
 [Install](#installation) ·
 [Known issues](#known-issues) ·
 [FAQ](#faq) ·
@@ -38,10 +38,11 @@ Both editions share the same text, graphics, font and executable patch, and alwa
 | Patch version | 2.00 | 2.00 |
 | Voices | Original Switch Japanese voices | PS4 English voices, both in-game and in cutscenes |
 | Text and subtitles | English | English |
-| Download | `DQH_English_Undub.zip` | `DQH_English_Dub.zip` |
-| Free disk space | about 7.5 GB | about 27 GB |
+| Download | `DQH_English_v2.00_Undub.zip` (1.2 MB) | `DQH_English_v2.00_Dub.zip` (1.3 MB) |
+| Downloaded while installing | about 670 MB | about 1.8 GB |
+| Free disk space | about 8.5 GB | about 29 GB |
 
-Each release has three files: `DQH_English_Undub.zip`, `DQH_English_Dub.zip` and `DQH_English_Source.zip` (the source code and build tools, without the patch data). Players need only one of the first two.
+The release has two files, one per edition; you need only one of them. The source code and build tools are in this repository (the "Source code" files that GitHub adds to a release hold the same).
 
 <details>
 <summary><b>What the Dub edition replaces</b></summary>
@@ -63,13 +64,13 @@ The full list is in [docs/Dub_Remaining_Japanese_Voice.md](docs/Dub_Remaining_Ja
 
 | Area | Details |
 |---|---|
-| **Text** | 29,394 strings across DQH1, DQH2 and the launcher. This covers menus, UI, story, battle messages, items, skills, monsters, help, the encyclopedia and the staff roll. |
+| **Text** | 30,772 strings in the text tables of DQH1 and DQH2, plus the launcher texts and system messages in the program. This covers menus, UI, story, battle messages, items, skills, monsters, help, the encyclopedia and the staff roll. |
 | **Terminology** | The official PS4/PC English names and terms are used throughout. |
 | **Graphics** | More than 600 textures, including: <br>• title screens and logos<br>• menu labels<br>• DQH1 stage-title, objective and tutorial banners<br>• button guides and boot notices<br>• the versus score sheet and both staff rolls<br>The Switch button icons are kept.<br><br>**Since version 1.25:** the manual pages show Switch buttons too. |
 | **Cutscenes** | All 3,731 subtitle lines are translated (1,749 in DQH1, 1,982 in DQH2). The game draws them from its text tables, so none are burned into the movies.<br><br>The English opening and prologue movies are installed by default, because their credits, logo and prophecy text are part of the picture. |
 | **Font** | The PS4 English font. An executable patch restores the PS4 letter widths and spacing.<br><br>**Since version 1.24:** every letter uses the width from the PS4 programs' own width table, and accented letters, curly quotes, ♪ and ♥ have their own places in the font. |
-| **Name entry** | An English keyboard (A–Z, a–z, digits, punctuation and accented letters). Names can be up to 7 letters long.<br><br>**Since version 1.24:** the PS4 keyboard (capitals, accented capitals, small letters, accented small letters, back and OK; no digits, as on the PS4) and names of up to 10 letters. |
-| **Characters** | **Ragnar McRyan** (Switch-only, DQH2) speaks in his DQ IV (DS) Scots brogue.<br><br>His healslime companion **Healie** talks in the official slime style ("goo-whiz!", "(slurp)") and has the skill *Call Healie*. He is Healie everywhere in DQH2 (story, speaker name, monster list, subtitles). DQH1's healslime is **Healix**, (the one "Healie" left in DQH1 is the official PS4 nickname option in the healslime nickname list). See the [style guide](docs/RAGNAR_BROGUE_STYLE.md). |
+| **Name entry** | An English keyboard (A–Z, a–z, digits, punctuation and accented letters). Names could be up to 7 letters long (up to version 1.23).<br><br>**Since version 1.24:** the PS4 keyboard (capitals, accented capitals, small letters, accented small letters, back and OK; no digits, as on the PS4) and names of up to 10 letters. |
+| **Characters** | **Ragnar McRyan** (Switch-only, DQH2) speaks in his DQ IV (DS) Scots brogue.<br><br>His healslime companion **Healie** talks in the official slime style ("goo-whiz!", "(slurp)") and has the skill *Call Healie*. The name Healie is used only in this Switch-only content (Ragnar's episode, *Call Healie*, Ragnar's manual page). Every line that exists on the PS4 keeps the official name **Healix** in both games. (The PS4 nickname lists for healslimes also contain "Healie".) See the [style guide](docs/RAGNAR_BROGUE_STYLE.md). |
 
 The newly translated lines were written by **Claude (claude-opus-5-5)**. They include three DQH1 stage banners that are still Japanese in the PS4 data ([before/after](docs/d1_banners_translated.png)).
 
@@ -89,7 +90,7 @@ The full list is in the [changelog](CHANGELOG.md).
 
 ## New in version 1.25
 
-- **Manual and action pages with Switch buttons and wording:** 87 pages in both games and two DQ Heroes II tutorial pictures showed PlayStation buttons or services.
+- **Manual and action pages with Switch buttons and wording:** 87 pages in both games and two DQ Heroes II tutorial pictures no longer show PlayStation buttons or services.
 - **Graphics:** the last labels that were still Japanese are in English. The online play sheets (DQ Heroes II), the KOEI TECMO logo and the loading, connecting and saving labels have their right colours; missing icons on a DQ Heroes I sheet are back; "Level Up!" is no longer cut off. Unchanged parts of the interface sheets keep the picture quality of the game.
 - **Text boxes:** the DQ Heroes I hero descriptions no longer run off the screen; long names fit the name plates and save lists; the camera and settings help box has the PS4 size.
 - **Text:** 33 lines name the Switch services and features instead of the PlayStation ones; one wrong battle message and four item names corrected (DQ Heroes II).
@@ -175,7 +176,7 @@ The dumped folder must contain `LINKDATA.BIN`/`.IDX`, `dqh1/LINKDATA.BIN`/`.IDX`
 
 ### 2. Apply the patch
 
-1. From the [latest release](https://github.com/dragonquestarchive/Dragon-Quest-Heroes-I-II/releases/latest), download **one** edition: `DQH_English_Undub.zip` or `DQH_English_Dub.zip`. Don't mix editions.
+1. From the [latest release](https://github.com/generic-gamers/DQ-Heroes-I-II-English-Patch/releases/latest), download **one** edition: `DQH_English_v2.00_Undub.zip` or `DQH_English_v2.00_Dub.zip`. Don't mix editions.
 2. Extract the zip into an **empty** folder.
 3. Run the installer on your RomFS folder:
    - **Windows:** drag the RomFS folder onto `apply_patch_switch.bat` (real Switch) or `apply_patch_emulator.bat` (emulators).
@@ -188,8 +189,8 @@ The installer:
 
 1. checks that your files are the expected Japanese version;
 2. checks that every file of the release is present;
-2a. (version 2.00) downloads the graphics, font, voices and movie data from the [assets repository](https://github.com/generic-gamers/dq-heroes-i-ii-english-patch-assets) into `downloads/` and checks every part (parts already downloaded are not downloaded again), then rebuilds the English text from your own Japanese text files;
-3. writes the mod to `DQHeroes_EN_mod/`, next to `apply_patch.py` unless you give an output folder.
+3. downloads the graphics, font, voices and movie data from the [assets repository](https://github.com/generic-gamers/dq-heroes-i-ii-english-patch-assets) into `downloads/` and checks every part (parts already downloaded are not downloaded again), then rebuilds the English text from your own Japanese text files;
+4. writes the mod to `DQHeroes_EN_mod/`, next to `apply_patch.py` unless you give an output folder.
 
 | Option | Effect |
 |---|---|
@@ -227,9 +228,10 @@ python homemenu/make_home_menu_files.py control.nacp icon_Japanese.dat HomeMenu_
 
 ## Known issues
 
-- **Testing:** version 1.23 was tested as a series of test builds in emulators (mostly Eden, shorter runs in Ryujinx, Ryubing and Citron Neo): the first hours of both games, not the whole story, and not on a real Switch. The finished 1.23 files have the same content as the last test build. Not seen in the running game yet: most shops, the DQH1 world map, online play, the Switch-only lines whose line breaks changed, and the later Dub movies. Please report any crash or misplaced text.
-  - Version 1.26: the manual fix was seen in Eden (Undub): all nine DQ Heroes II manual sections open; the DQ Heroes I manual was checked too.
-  - Version 1.25: the text box fixes were seen in Eden in a test build with larger letters. The new pictures, the 33 changed lines and the finished 1.25 files have not been seen in the running game yet.
+- **Testing, version 2.00:** the installer was run from start to finish with the data downloaded from GitHub. Its output is the same as that of version 1.26, byte for byte (Undub, and Dub without the story movies). Not run: the step that puts the English audio into your own story movies (its audio data is the same as in 1.26). The finished 2.00 mod has not been started in an emulator or on a real Switch yet.
+- **Testing, earlier versions:** version 1.23 was tested as a series of test builds in emulators (mostly Eden, shorter runs in Ryujinx, Ryubing and Citron Neo): the first hours of both games, not the whole story, and not on a real Switch. The finished 1.23 files have the same content as the last test build. Not seen in the running game yet: most shops, the DQH1 world map, online play, the Switch-only lines whose line breaks changed, and the later Dub movies. Please report any crash or misplaced text.
+  - Version 1.26: the manual fix was seen in Eden (Undub, with the 1.25 data): the five DQ Heroes II manual sections that stopped the game open, and the DQ Heroes I manual works. The finished 1.26 files were checked with the installer, not in the running game; the Dub edition, Ryujinx and a real Switch were not tried.
+  - Version 1.25: the text box fixes were seen in Eden in a test build with larger letters. The finished 1.25 files were then run in Eden (Undub): logo, hero descriptions, long names, save list, settings help, the manual pages that were opened and the multiplayer pages are right. Not seen: "Level Up!", "Paused", the small round icons, "Attack 4", the online screens and the multiplayer agreement.
   - It was checked offline: every patched entry round-trips, text placeholders match the Japanese, every line fits its text box, and the installer was tested end to end.
   - In-game reports are still wanted for the DLC unlock, the Dub audio and the Ragnar episode.
 - **Graphics crash in emulators (not fixed):** on some PCs the emulator can stop with a Vulkan "device lost" error (picture freezes at 0 FPS) at random times. It also happened with the unpatched game in Ryujinx; the patch may make it more frequent. Save often.
@@ -260,7 +262,7 @@ python homemenu/make_home_menu_files.py control.nacp icon_Japanese.dat HomeMenu_
   - Long subtitles are split into two lines.
 - **Still in Japanese:** six DQH1 executable messages that only appear on PS4/PC.
 - **Text limits:**
-  - ç ß á ï display as plain letters.
+  - Up to version 1.23, ç ß á ï were shown as plain letters. Since version 1.24 they are shown with their accents.
   - Names, articles, plurals and he/she follow the PS4 forms since version 1.23. About ten messages still use a neutral form, because the Switch does not tell the text which character is meant.
 - **HOME menu:** the title and icon come from the game's Control NCA, which a mod folder can't replace, so the installer leaves them alone. An [optional tool](#optional-english-home-menu-title-and-icon) builds the English versions.
 
@@ -269,7 +271,7 @@ python homemenu/make_home_menu_files.py control.nacp icon_Japanese.dat HomeMenu_
 <details>
 <summary><b>The game crashes after the opening cutscene or on the DQH2 loading screen.</b></summary>
 
-A leftover `data/` folder from another download is mixed in. Extract the zip into an **empty** folder; `data/manifest.json` shows the version and edition. Ryujinx 1.1.x is recommended. Eden v0.2.1 can fail on the game's second movie even without the patch.
+A leftover `data/` folder from another download is mixed in. Extract the zip into an **empty** folder; `data/manifest.json` shows the version and edition. Ryujinx 1.1.x is recommended. Version 1.22 crashes in Ryujinx 1.1.x on the way to the DQH2 title (fixed in 1.23). Eden v0.2.1 can fail on the game's second movie even without the patch.
 </details>
 
 <details>
@@ -286,7 +288,7 @@ python apply_patch.py "D:\Dumps\DQH_romfs" "D:\Mods\DQHeroes_EN_mod"
 <summary><b>Why isn't the finished mod available for download?</b></summary>
 
 - **It contains the whole game data.** The mod holds full copies of the game's three `LINKDATA.BIN` archives, which are the publishers' content. Only the changes are distributed here.
-- **It is too large.** The finished Undub files total about 7.2 GB, with single files up to 3.8 GB, and the Dub edition adds about 19 GB of movies. The patch data is about 650 MB (Undub) or 1.7 GB (Dub), split into 25 MB parts.
+- **It is too large.** The finished Undub files total about 7.2 GB, with single files up to 3.8 GB, and the Dub edition adds about 19 GB of movies. The patch data is about 670 MB (Undub) or 1.8 GB (Dub), split into 25 MB parts; since version 2.00 the installer downloads it from the assets repository.
 - **It is built from your own copy.** The installer checks your dump first, so every player builds the mod from a game they own.
 
 `.gitignore` excludes `DQHeroes_EN_mod/`, `atmosphere/` and `mods/`, so game files can't be committed by accident.
@@ -300,7 +302,7 @@ Those lines were recorded only for the Switch release, so no English recording e
 
 ## Building from source
 
-Players don't need this; the Undub or Dub zip is enough. `DQH_English_Source.zip` in each release holds this repository without the built patch data. To rebuild `data/`, `data_dub/` and `exefs/` from the game files, see [tools/README.md](tools/README.md) (pipeline) and [tools/dub/README.md](tools/dub/README.md) (Dub audio). [docs/TECHNICAL.md](docs/TECHNICAL.md) describes the formats and how the patch works.
+Players don't need this; the Undub or Dub zip is enough. This repository holds the source code without the patch data. To rebuild the patch data and `exefs/` from the game files, see [tools/README.md](tools/README.md) (pipeline) and [tools/dub/README.md](tools/dub/README.md) (Dub audio). [docs/TECHNICAL.md](docs/TECHNICAL.md) describes the formats and how the patch works.
 
 <details>
 <summary><b>Repository layout</b></summary>
@@ -310,17 +312,19 @@ apply_patch.py              installer (stdlib only); reads the edition and versi
 textlib.py                  v2.00: rebuilds the English text entries from the user's Japanese entries and the text tables
 translation/text_tables_<edition>.json  v2.00: English strings of every changed text entry (release download)
 downloads/                  v2.00: game data downloaded by the installer (created at install time)
-apply_patch_switch.bat     drag-and-drop wrapper, Atmosphère layout
+apply_patch_switch.bat      drag-and-drop wrapper, Atmosphère layout
 apply_patch_emulator.bat    drag-and-drop wrapper, emulator layout
 mp4audio.py                 Dub release only: swaps the English audio into your own movie files at install time
-data/                       Undub patch data: new LINKDATA.IDX files, appended entries (25 MB parts), manifest
-data/loose/                 whole replacement files (English opening and prologue movies, zlib in parts)
-data_dub/                   Dub patch data (the Dub release ships it as data/), plus data_dub/dub/ movie audio
+data/manifest.json          Undub: list of the changed entries, with sizes, checksums and the files to download
+data_dub/manifest.json      the same for Dub (the Dub release ships it as data/manifest.json)
+                            (up to v1.26 these two folders also held the patch data itself; see the branch release-1.26)
 exefs/                      IPS32 executable patch for update 1.0.3
 translation/                Switch-only, previously unused and corrected lines (TSV/JSON, Switch control codes)
 homemenu/                   optional English HOME menu title and icon builder (needs your own control.nacp and icon)
-tools/                      build pipeline for data/, data_dub/ and exefs/
+tools/                      build pipeline for the patch data and exefs/
+tools/v2/                   makes the v2.00 release folders and the asset store from the v1.26 release
 tools/dub/                  Dub-only tools: voice banks, battle-shout wave banks, movie audio
+manifest.json, apply_patch_windows.bat (repository root)  left over from v1.16, not used any more
 docs/                       TECHNICAL.md, STYLE_RULES.md, RAGNAR_BROGUE_STYLE.md, Dub remaining-Japanese list
 ```
 </details>

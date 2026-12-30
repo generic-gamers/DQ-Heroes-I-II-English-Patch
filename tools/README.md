@@ -1,10 +1,10 @@
 # Build tools
 
-These tools build v1.20 of both editions. `VERSION` in `config.py` is shared; the edition comes from `DQH_VARIANT` (Undub, the default, writes `data/`; Dub writes `data_dub/`). The Dub-only steps are in `tools/dub/` (see its README); everything else is common to both.
+These tools build both editions; the current patch data are those of v1.26 (v2.00 delivers the same data in another way, see the last section). A normal update since v1.23 uses step 7b, not the complete pipeline. `VERSION` in `config.py` is shared; the edition comes from `DQH_VARIANT` (Undub, the default, writes `data/`; Dub writes `data_dub/`). The Dub-only steps are in `tools/dub/` (see its README); everything else is common to both.
 
 These scripts produce `data/`, `data_dub/` and `exefs/` from the game files and the translation sources. Players don't need them. The installer in the repository root is enough to apply the patch.
 
-A clean run of this pipeline reproduces the release files byte for byte (the prologue movie is copied from `DQH_PS4/movie/`).
+A clean run of this pipeline reproduced the release files byte for byte up to v1.20 (the prologue movie is copied from `DQH_PS4/movie/`). v1.23 to v1.26 were made with step 7b from the release before.
 
 ## Setup
 
@@ -46,7 +46,7 @@ Run the steps in this order from the `tools/` folder:
 | 7 | `assemble_patch.py` | KT-compresses the changed entries → `data/*.idx`, `data/*.add.NNN`, `data/manifest.json` |
 | 7b | `assemble_from_release.py OLD NEW` | instead of steps 1, 2, 4, 5 and 7 when only text and program changed: takes fonts, graphics, voices and movies from the previous release's data folder; `verify_release.py` compares the result with an installed test patch. When pictures changed too, run `gfx_update.py OLD_DATA PICTURE_FOLDER ...` for the same edition first (v1.25: Manual_Switch_Buttons, Interface_Sheets, Battle_Labels); `verify_release125.py` checks text, fonts and pictures entry by entry |
 | 8 | `verify.py`, `verify_text.py`, `verify_gfx.py` | round-trip checks (`verify.py` checks the edition set by `DQH_VARIANT`) |
-| 9 | `package_release.py <out>` | the release zip `DQH_English_<Edition>.zip` (one per edition, set by `DQH_VARIANT`); `package_release.py --source <out>` writes `DQH_English_Source.zip`; `package_release.py --parts <out>` writes split zips of under 95 MB for transfers |
+| 9 | `package_release.py <out>` | the release zip `DQH_English_<Edition>.zip` (one per edition, set by `DQH_VARIANT`); `package_release.py --source <out>` writes `DQH_English_Source.zip`; `package_release.py --parts <out>` writes split zips of under 95 MB for transfers. For v1.x only; the v2.00 release folders are made by `v2/make_v2.py` |
 
 For the Dub edition, run the `tools/dub/` steps first (see `tools/dub/README.md`), then steps 7–9 again with `DQH_VARIANT=Dub`. A text-only change needs steps 3 and 7–9 for both editions. A texture change also needs step 5.
 
@@ -83,4 +83,4 @@ Before building, check new or reworded lines against their text boxes with `fitc
 - Build order of the program: `namefmt/mk.sh`, `ps4kb/mk.sh`, `dqh2_ps4text/mk.sh`, `dqh2_ps4text/build17.py` (reads `$DQH_WORK/build/ascii_widths.json`).
 
 ## Version 2.00: release without game data
-Since v2.00 the repository and the release downloads hold no game data. `data/manifest.json` (Undub) and `data_dub/manifest.json` (Dub) list the changed entries; text is rebuilt from `translation/text_tables_<edition>.json` by `textlib.py`, everything else is downloaded by `apply_patch.py` from the public repository generic-gamers/dq-heroes-i-ii-english-patch-assets (branch v2.00, fixed commit 1c87ac9c2ce30ecd3ec1a3ccdaeccc8bf48390bb). `tools/v2/make_v2.py` makes both release folders and the asset store from a finished v1.x release (steps 1–7 above still build that release's data). The v1.x data (`data/*.add.*`, `data/loose/`, `data_dub/`) is in the history of this repository up to commit 4834fe4 (tag v1.25).
+Since v2.00 the repository and the release downloads hold no game data. `data/manifest.json` (Undub) and `data_dub/manifest.json` (Dub) list the changed entries; text is rebuilt from `translation/text_tables_<edition>.json` by `textlib.py`, everything else is downloaded by `apply_patch.py` from the public repository generic-gamers/dq-heroes-i-ii-english-patch-assets (branch v2.00, fixed commit 1c87ac9c2ce30ecd3ec1a3ccdaeccc8bf48390bb). `tools/v2/make_v2.py` makes both release folders and the asset store from a finished v1.x release (steps 1–7 above still build that release's data). The v1.x data (`data/*.add.*`, `data/loose/`, `data_dub/`) is in the history of this repository up to commit 4834fe4 (tag v1.25) and on the branch `release-1.26` (tag v1.26).

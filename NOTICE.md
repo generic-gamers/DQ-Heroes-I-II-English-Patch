@@ -4,7 +4,7 @@
 
 The **source code** in this repository is released under the GNU General Public License, version 3 or (at your option) any later version. The full text is in [LICENSE](LICENSE). The code is:
 
-- `apply_patch.py`, `apply_patch_switch.bat`, `apply_patch_emulator.bat`
+- `apply_patch.py`, `textlib.py`, `apply_patch_switch.bat`, `apply_patch_emulator.bat`
 - everything under `tools/`, including `tools/lib/`
 
 Each Python file carries an `SPDX-License-Identifier: GPL-3.0-or-later` header.
@@ -15,7 +15,9 @@ The game, its text, graphics, fonts and executable are the property of their cop
 
 Parts of these files are derived from that material:
 
-- `data/` (the appended archive entries contain English text, textures and font glyphs taken from or adapted from the official releases)
+- `data/` and `data_dub/` of versions 1.x (the appended archive entries contain English text, textures, font glyphs, voices and movie data taken from or adapted from the official releases); since version 2.00 these folders hold only lists and checksums
+- `translation/text_tables_Undub.json` and `translation/text_tables_Dub.json` (version 2.00: the English text)
+- the files in the separate [assets repository](https://github.com/generic-gamers/dq-heroes-i-ii-english-patch-assets) (version 2.00: graphics, font, voices and movie data)
 - `exefs/` (a binary patch of the game executable)
 - the lines in `translation/overrides.tsv` that correct official English text
 
